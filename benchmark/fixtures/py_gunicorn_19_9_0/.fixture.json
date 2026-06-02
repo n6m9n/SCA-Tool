@@ -1,0 +1,7 @@
+{
+  "label": "py_gunicorn_19_9_0",
+  "name": "gunicorn",
+  "version": "19.9.0",
+  "ecosystem": "python",
+  "clean": false
+}

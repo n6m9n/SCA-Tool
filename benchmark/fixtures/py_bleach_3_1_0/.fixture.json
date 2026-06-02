@@ -1,0 +1,7 @@
+{
+  "label": "py_bleach_3_1_0",
+  "name": "bleach",
+  "version": "3.1.0",
+  "ecosystem": "python",
+  "clean": false
+}

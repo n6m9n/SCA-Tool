@@ -1,0 +1,7 @@
+{
+  "label": "py_cryptography_2_7",
+  "name": "cryptography",
+  "version": "2.7",
+  "ecosystem": "python",
+  "clean": false
+}

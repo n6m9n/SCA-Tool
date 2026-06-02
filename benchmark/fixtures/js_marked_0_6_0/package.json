@@ -1,0 +1,7 @@
+{
+  "name": "js_marked_0_6_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "marked": "0.6.0"
+  }
+}

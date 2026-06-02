@@ -1,0 +1,58 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:56:18.559782+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/go_gorilla_ws_1_4_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "go.mod",
+      "Class": "lang-pkgs",
+      "Type": "lang-pkgs",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2020-27813",
+          "PkgName": "github.com/gorilla/websocket",
+          "InstalledVersion": "v1.4.0",
+          "FixedVersion": "1.4.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Integer overflow in github",
+          "Description": "An integer overflow vulnerability exists with the length of websocket frames received via a websocket connection. An attacker would use this flaw to cause a denial of service attack on an HTTP Server allowing websocket connections.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-27813",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2020-12-02T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-04T16:25:44.139Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "github.com/gorilla/websocket@v1.4.0",
+          "Name": "github.com/gorilla/websocket",
+          "Version": "v1.4.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 1,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

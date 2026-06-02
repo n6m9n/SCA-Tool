@@ -1,0 +1,101 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:47.534842+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_express_4_16_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-51999",
+          "PkgName": "express",
+          "InstalledVersion": "4.16.0",
+          "FixedVersion": "4.22.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Withdrawn Advisory: express improperly controls modification of query properties",
+          "Description": "Withdrawn Advisory: express improperly controls modification of query properties",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-51999",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-43796",
+          "PkgName": "express",
+          "InstalledVersion": "4.16.0",
+          "FixedVersion": "4.20.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "express vulnerable to XSS via response",
+          "Description": "Express.js minimalist web framework for node. In express < 4.20.0, passing untrusted user input - even after sanitizing it - to response.redirect() may execute untrusted code. This issue is patched in express 4.20.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-43796",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          },
+          "PublishedDate": "2024-09-10T14:36:27.380Z",
+          "LastModifiedDate": "2024-09-10T15:58:45.956Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-29041",
+          "PkgName": "express",
+          "InstalledVersion": "4.16.0",
+          "FixedVersion": "4.19.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Express",
+          "Description": "Express.js minimalist web framework for node. Versions of Express.js prior to 4.19.0 and all pre-release alpha and beta versions of 5.0 are affected by an open redirect vulnerability using malformed URLs. When a user of Express performs a redirect using a user-provided URL Express performs an encode [using `encodeurl`](https://github.com/pillarjs/encodeurl) on the contents before passing it to the `location` header. This can cause malformed URLs to be evaluated in unexpected ways by common redir",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-29041",
+          "CweIDs": [
+            "CWE-601",
+            "CWE-1286"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2024-03-25T20:20:06.205Z",
+          "LastModifiedDate": "2024-08-02T01:03:51.705Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "express@4.16.0",
+          "Name": "express",
+          "Version": "4.16.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 3,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 2,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_express_4_16_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

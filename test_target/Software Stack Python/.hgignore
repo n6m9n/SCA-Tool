@@ -1,0 +1,29 @@
+# ignoreing unneeded files, using glob syntax
+syntax: glob
+*.pyc
+*~
+*.pidaproject
+.svn
+*.DS_Store
+*.egg-info
+*.project
+*.pydevproject
+Downloads/*
+container/*
+Logs/*
+module/plugins/container/DLC_*.py
+failed_links.txt
+module/config/gui.xml
+module/config/core.xml
+module/config/plugin.xml
+links.txt
+module/links.pkl
+module/cookies.txt
+ssl.crt
+ssl.key
+cert.pem
+module/web/pyload.db
+webserver.pid
+*.svg
+*.prefs
+*.po

@@ -1,0 +1,11 @@
+version = 3
+
+[[package]]
+name = "rust_tokio_0_2_0"
+version = "0.1.0"
+dependencies = ["tokio"]
+
+[[package]]
+name = "tokio"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"

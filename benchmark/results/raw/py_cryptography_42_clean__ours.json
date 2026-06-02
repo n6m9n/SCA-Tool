@@ -1,0 +1,118 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:30.561518+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_cryptography_42_clean",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-12797",
+          "PkgName": "cryptography",
+          "InstalledVersion": "42.0.5",
+          "FixedVersion": "44.0.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Vulnerable OpenSSL included in cryptography wheels",
+          "Description": "Issue summary: Clients using RFC7250 Raw Public Keys (RPKs) to authenticate a\nserver may fail to notice that the server was not authenticated, because\nhandshakes don't abort as expected when the SSL_VERIFY_PEER verification mode\nis set.\n\nImpact summary: TLS and DTLS connections using raw public keys may be\nvulnerable to man-in-middle attacks when server authentication failure is not\ndetected by clients.\n\nRPKs are disabled by default in both TLS clients and TLS servers.  The issue\nonly arises whe",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-12797",
+          "CweIDs": [
+            "CWE-392"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2025-02-11T15:59:36.719Z",
+          "LastModifiedDate": "2025-02-18T14:01:55.140Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-h4gh-qq45-vh27",
+          "PkgName": "cryptography",
+          "InstalledVersion": "42.0.5",
+          "FixedVersion": "43.0.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "pyca/cryptography has a vulnerable OpenSSL included in cryptography wheels",
+          "Description": "pyca/cryptography has a vulnerable OpenSSL included in cryptography wheels",
+          "PrimaryURL": "https://github.com/advisories/GHSA-h4gh-qq45-vh27",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34073",
+          "PkgName": "cryptography",
+          "InstalledVersion": "42.0.5",
+          "FixedVersion": "46.0.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "cryptography has incomplete DNS name constraint enforcement on peer names",
+          "Description": "cryptography has incomplete DNS name constraint enforcement on peer names",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34073",
+          "CweIDs": [
+            "CWE-295"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2026-03-31T02:04:36.275Z",
+          "LastModifiedDate": "2026-03-31T13:52:00.999Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-26007",
+          "PkgName": "cryptography",
+          "InstalledVersion": "42.0.5",
+          "FixedVersion": "46.0.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "cryptography Vulnerable to a Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+          "Description": "cryptography Vulnerable to a Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-26007",
+          "CweIDs": [
+            "CWE-345"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2026-02-10T21:42:56.471Z",
+          "LastModifiedDate": "2026-02-11T21:28:47.345Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "cryptography@42.0.5",
+          "Name": "cryptography",
+          "Version": "42.0.5"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 4,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 2,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:40.406623+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_twisted_19_7_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-32gv-6cf3-wcmq",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "19.10.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "HTTP/2 DoS Attacks: Ping, Reset, and Settings Floods",
+          "Description": "HTTP/2 DoS Attacks: Ping, Reset, and Settings Floods",
+          "PrimaryURL": "https://github.com/advisories/GHSA-32gv-6cf3-wcmq",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-8r99-h8j2-rw64",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "20.3.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Twisted vulnerable to HTTP Request Smuggling Attacks",
+          "Description": "Twisted vulnerable to HTTP Request Smuggling Attacks",
+          "PrimaryURL": "https://github.com/advisories/GHSA-8r99-h8j2-rw64",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-21712",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "22.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Cookie and header exposure in twisted",
+          "Description": "twisted is an event-driven networking engine written in Python. In affected versions twisted exposes cookies and authorization headers when following cross-origin redirects. This issue is present in the `twited.web.RedirectAgent` and `twisted.web. BrowserLikeRedirectAgent` functions. Users are advised to upgrade. There are no known workarounds.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-21712",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-02-07T00:00:00.000Z",
+          "LastModifiedDate": "2025-04-23T19:07:10.732Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-24801",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "22.4.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Inconsistent Interpretation of HTTP Requests in twisted",
+          "Description": "Twisted is an event-based framework for internet applications, supporting Python 3.6+. Prior to version 22.4.0rc1, the Twisted Web HTTP 1.1 server, located in the `twisted.web.http` module, parsed several HTTP request constructs more leniently than permitted by RFC 7230. This non-conformant parsing can lead to desync if requests pass through multiple HTTP parsers, potentially resulting in HTTP request smuggling. Users who may be affected use Twisted Web's HTTP 1.1 server and/or proxy and also pa",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-24801",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2022-04-04T17:25:10.000Z",
+          "LastModifiedDate": "2025-04-23T18:42:04.506Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-41671",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "24.7.0rc1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "twisted",
+          "Description": "Twisted is an event-based framework for internet applications, supporting Python 3.6+. The HTTP 1.0 and 1.1 server provided by twisted.web could process pipelined HTTP requests out-of-order, possibly resulting in information disclosure. This vulnerability is fixed in 24.7.0rc1.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-41671",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.3
+            }
+          },
+          "PublishedDate": "2024-07-29T14:37:08.484Z",
+          "LastModifiedDate": "2025-11-03T22:00:59.620Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-41810",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "24.7.0rc1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Twisted vulnerable to HTML injection in HTTP redirect body",
+          "Description": "Twisted is an event-based framework for internet applications, supporting Python 3.6+. The `twisted.web.util.redirectTo` function contains an HTML injection vulnerability. If application code allows an attacker to control the redirect URL this vulnerability may result in Reflected Cross-Site Scripting (XSS) in the redirect response HTML body. This vulnerability is fixed in 24.7.0rc1.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-41810",
+          "CweIDs": [
+            "CWE-79",
+            "CWE-80"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2024-07-29T15:41:40.289Z",
+          "LastModifiedDate": "2025-11-03T22:01:01.094Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-42304",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "26.4.0rc2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Twisted has a Denial of Service (DoS) in twisted",
+          "Description": "Twisted has a Denial of Service (DoS) in twisted.names via Crafted DNS Compression Pointer Chains",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-42304",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-407"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-05-13T20:20:29.149Z",
+          "LastModifiedDate": "2026-05-13T20:20:29.149Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10108",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "20.3.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Improper Input Validation in Twisted",
+          "Description": "In Twisted Web through 19.10.0, there was an HTTP request splitting vulnerability. When presented with two content-length headers, it ignored the first header. When the second content-length value was set to zero, the request body was interpreted as a pipelined request.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10108",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2020-03-12T12:42:33.000Z",
+          "LastModifiedDate": "2024-08-04T10:50:57.819Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10109",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "20.3.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "HTTP Request Smuggling in Twisted",
+          "Description": "In Twisted Web through 19.10.0, there was an HTTP request splitting vulnerability. When presented with a content-length and a chunked encoding header, the content-length took precedence and the remainder of the request body was interpreted as a pipelined request.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10109",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2020-03-12T12:40:05.000Z",
+          "LastModifiedDate": "2024-08-04T10:50:57.900Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-39348",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "22.10.0rc1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Twisted vulnerable to NameVirtualHost Host header injection",
+          "Description": "Twisted is an event-based framework for internet applications. Started with version 0.9.4, when the host header does not match a configured host `twisted.web.vhost.NameVirtualHost` will return a `NoResource` resource which renders the Host header unescaped into the 404 response allowing HTML and script injection. In practice this should be very difficult to exploit as being able to modify the Host header of a normal HTTP request implies that one is already in a privileged position. This issue wa",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-39348",
+          "CweIDs": [
+            "CWE-80",
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.4
+            }
+          },
+          "PublishedDate": "2022-10-26T00:00:00.000Z",
+          "LastModifiedDate": "2025-11-03T21:46:32.067Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-46137",
+          "PkgName": "twisted",
+          "InstalledVersion": "19.7.0",
+          "FixedVersion": "23.10.0rc1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "twisted",
+          "Description": "Twisted is an event-based framework for internet applications. Prior to version 23.10.0rc1, when sending multiple HTTP requests in one TCP packet, twisted.web will process the requests asynchronously without guaranteeing the response order. If one of the endpoints is controlled by an attacker, the attacker can delay the response on purpose to manipulate the response of the second request when a victim launched two requests using HTTP pipeline. Version 23.10.0rc1 contains a patch for this issue.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-46137",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2023-10-25T20:56:27.320Z",
+          "LastModifiedDate": "2025-11-03T21:49:56.068Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "twisted@19.7.0",
+          "Name": "twisted",
+          "Version": "19.7.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 11,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 2,
+      "HIGH": 4,
+      "MEDIUM": 3,
+      "LOW": 0,
+      "UNKNOWN": 2
+    },
+    "ManualReview": []
+  }
+}

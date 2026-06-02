@@ -1,0 +1,7 @@
+{
+  "label": "js_ansi_regex_4_1_0",
+  "name": "ansi-regex",
+  "version": "4.1.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

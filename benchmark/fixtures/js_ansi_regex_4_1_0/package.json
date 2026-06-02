@@ -1,0 +1,7 @@
+{
+  "name": "js_ansi_regex_4_1_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "ansi-regex": "4.1.0"
+  }
+}

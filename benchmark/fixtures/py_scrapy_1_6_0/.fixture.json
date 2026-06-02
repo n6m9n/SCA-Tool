@@ -1,0 +1,7 @@
+{
+  "label": "py_scrapy_1_6_0",
+  "name": "scrapy",
+  "version": "1.6.0",
+  "ecosystem": "python",
+  "clean": false
+}

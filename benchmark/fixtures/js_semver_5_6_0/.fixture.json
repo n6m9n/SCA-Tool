@@ -1,0 +1,7 @@
+{
+  "label": "js_semver_5_6_0",
+  "name": "semver",
+  "version": "5.6.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

@@ -1,0 +1,7 @@
+{
+  "label": "py_urllib3_1_25_0",
+  "name": "urllib3",
+  "version": "1.25.0",
+  "ecosystem": "python",
+  "clean": false
+}

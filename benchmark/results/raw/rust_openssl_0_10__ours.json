@@ -1,0 +1,437 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:56:31.951424+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/rust_openssl_0_10",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "Cargo.lock",
+      "Class": "lang-pkgs",
+      "Type": "lang-pkgs",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-3gxf-9r58-2ghg",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.48",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`openssl` `X509NameBuilder::build` returned object is not thread safe",
+          "Description": "`openssl` `X509NameBuilder::build` returned object is not thread safe",
+          "PrimaryURL": "https://github.com/advisories/GHSA-3gxf-9r58-2ghg",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-6hcf-g6gr-hhcr",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.48",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`openssl` `X509Extension::new` and `X509Extension::new_nid` null pointer dereference",
+          "Description": "`openssl` `X509Extension::new` and `X509Extension::new_nid` null pointer dereference",
+          "PrimaryURL": "https://github.com/advisories/GHSA-6hcf-g6gr-hhcr",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-41678",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.78",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "rust-openssl has incorrect bounds assertion in aes key wrap",
+          "Description": "rust-openssl provides OpenSSL bindings for the Rust programming language.  From  to before 0.10.78, aes::unwrap_key() contains an incorrect assertion: it checks that out.len() + 8 <= in_.len(), but this condition is reversed. The intended invariant is out.len() >= in_.len() - 8, ensuring the output buffer is large enough. Because of the inverted check, the function only accepts buffers at or below the minimum required size and rejects larger ones. If a smaller buffer is provided the function wil",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-41678",
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2026-04-24T17:18:27.280Z",
+          "LastModifiedDate": "2026-04-24T18:33:14.697Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-9qwg-crg9-m2vc",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.48",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`openssl` `SubjectAlternativeName` and `ExtendedKeyUsage::other` allow arbitrary file read",
+          "Description": "`openssl` `SubjectAlternativeName` and `ExtendedKeyUsage::other` allow arbitrary file read",
+          "PrimaryURL": "https://github.com/advisories/GHSA-9qwg-crg9-m2vc",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-gw89-822v-8v8g",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.55",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Duplicate Advisory: `openssl` `X509VerifyParamRef::set_host` buffer over-read",
+          "Description": "Duplicate Advisory: `openssl` `X509VerifyParamRef::set_host` buffer over-read",
+          "PrimaryURL": "https://github.com/advisories/GHSA-gw89-822v-8v8g",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-41898",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.78",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "rust-openssl: Unchecked callback length in PSK/cookie trampolines leaks adjacent memory to peer",
+          "Description": "rust-openssl: Unchecked callback length in PSK/cookie trampolines leaks adjacent memory to peer",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-41898",
+          "CweIDs": [
+            "CWE-126",
+            "CWE-130"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.3
+            }
+          },
+          "PublishedDate": "2026-04-24T17:20:38.073Z",
+          "LastModifiedDate": "2026-04-24T18:01:47.877Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-41676",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.78",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "rust-openssl: Deriver::derive and PkeyCtxRef::derive can overflow short buffers on OpenSSL 1",
+          "Description": "rust-openssl: Deriver::derive and PkeyCtxRef::derive can overflow short buffers on OpenSSL 1.1.1",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-41676",
+          "CweIDs": [
+            "CWE-787",
+            "CWE-131"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2026-04-24T17:16:20.539Z",
+          "LastModifiedDate": "2026-04-24T17:43:20.693Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-q445-7m23-qrmw",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.66",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "openssl's `MemBio::get_buf` has undefined behavior with empty buffers",
+          "Description": "openssl's `MemBio::get_buf` has undefined behavior with empty buffers",
+          "PrimaryURL": "https://github.com/advisories/GHSA-q445-7m23-qrmw",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-24898",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.70",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "rust-openssl ssl::select_next_proto use after free",
+          "Description": "rust-openssl is a set of OpenSSL bindings for the Rust programming language. In affected versions `ssl::select_next_proto` can return a slice pointing into the `server` argument's buffer but with a lifetime bound to the `client` argument. In situations where the `sever` buffer's lifetime is shorter than the `client` buffer's, this can cause a use after free. This could cause the server to crash or to return arbitrary memory contents to the client. The crate`openssl` version 0.10.70 fixes the sig",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-24898",
+          "CweIDs": [
+            "CWE-416"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2025-02-03T17:57:39.558Z",
+          "LastModifiedDate": "2025-02-12T20:51:24.929Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-53159",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.55",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "`openssl` `X509VerifyParamRef::set_host` buffer over-read",
+          "Description": "The openssl crate before 0.10.55 for Rust allows an out-of-bounds read via an empty string to X509VerifyParamRef::set_host.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-53159",
+          "CweIDs": [
+            "CWE-126"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.5
+            }
+          },
+          "PublishedDate": "2025-07-28T00:00:00.000Z",
+          "LastModifiedDate": "2025-07-28T13:54:23.689Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-41677",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.78",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "rust-opennssl has an Out-of-bounds read in PEM password callback when returning an oversized length",
+          "Description": "rust-opennssl has an Out-of-bounds read in PEM password callback when returning an oversized length",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-41677",
+          "CweIDs": [
+            "CWE-125",
+            "CWE-1284"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 1.7
+            }
+          },
+          "PublishedDate": "2026-04-24T17:17:17.849Z",
+          "LastModifiedDate": "2026-04-24T18:02:27.756Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-42327",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.79",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "rust-openssl has undefined behavior in X509Ref::ocsp_responders for certificates with non-UTF-8 OCSP URLs",
+          "Description": "rust-openssl has undefined behavior in X509Ref::ocsp_responders for certificates with non-UTF-8 OCSP URLs",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-42327",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-xphf-cx8h-7q9g",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.60",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`openssl` `X509StoreRef::objects` is unsound",
+          "Description": "`openssl` `X509StoreRef::objects` is unsound",
+          "PrimaryURL": "https://github.com/advisories/GHSA-xphf-cx8h-7q9g",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-44662",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.79",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "rust-openssl vulnerable to heap buffer overflow when encrypting with AES key-wrap-with-padding",
+          "Description": "rust-openssl vulnerable to heap buffer overflow when encrypting with AES key-wrap-with-padding",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-44662",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "RUSTSEC-2023-0022",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.48",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`openssl` `X509NameBuilder::build` returned object is not thread safe",
+          "Description": "`openssl` `X509NameBuilder::build` returned object is not thread safe",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "RUSTSEC-2023-0023",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.48",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`openssl` `SubjectAlternativeName` and `ExtendedKeyUsage::other` allow arbitrary file read",
+          "Description": "`openssl` `SubjectAlternativeName` and `ExtendedKeyUsage::other` allow arbitrary file read",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "RUSTSEC-2023-0024",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.48",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`openssl` `X509Extension::new` and `X509Extension::new_nid` null pointer dereference",
+          "Description": "`openssl` `X509Extension::new` and `X509Extension::new_nid` null pointer dereference",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "RUSTSEC-2023-0072",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.60",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`openssl` `X509StoreRef::objects` is unsound",
+          "Description": "`openssl` `X509StoreRef::objects` is unsound",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "RUSTSEC-2024-0357",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "0.10.66",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`MemBio::get_buf` has undefined behavior with empty buffers",
+          "Description": "`MemBio::get_buf` has undefined behavior with empty buffers",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2010-4252",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "1.0.0b",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "OpenSSL before 1",
+          "Description": "OpenSSL before 1.0.0c, when J-PAKE is enabled, does not properly validate the public parameters in the J-PAKE protocol, which allows remote attackers to bypass the need for knowledge of the shared secret, and successfully authenticate, by sending crafted values in each round of the protocol.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2010-4252",
+          "CweIDs": [],
+          "PublishedDate": "2010-12-06T21:00:00.000Z",
+          "LastModifiedDate": "2024-08-07T03:34:37.850Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-4044",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "1.0.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Internally libssl in OpenSSL calls X509_verify_cert() on the client side to verify a certificate supplied by a server",
+          "Description": "Internally libssl in OpenSSL calls X509_verify_cert() on the client side to verify a certificate supplied by a server. That function may return a negative return value to indicate an internal error (for example out of memory). Such a negative return value is mishandled by OpenSSL and will cause an IO function (such as SSL_connect() or SSL_do_handshake()) to not indicate success and a subsequent call to SSL_get_error() to return the value SSL_ERROR_WANT_RETRY_VERIFY. This return value is only sup",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-4044",
+          "CweIDs": [],
+          "PublishedDate": "2021-12-14T18:40:11.901Z",
+          "LastModifiedDate": "2024-09-17T03:17:39.603Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2016-7798",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "2.0.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "The openssl gem for Ruby uses the same initialization vector (IV) in GCM Mode (aes-*-gcm) when the IV is set before the ",
+          "Description": "The openssl gem for Ruby uses the same initialization vector (IV) in GCM Mode (aes-*-gcm) when the IV is set before the key, which makes it easier for context-dependent attackers to bypass the encryption protection mechanism.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-7798",
+          "CweIDs": [],
+          "PublishedDate": "2017-01-30T22:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T02:04:56.020Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-16395",
+          "PkgName": "openssl",
+          "InstalledVersion": "0.10.30",
+          "FixedVersion": "2.1.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "An issue was discovered in the OpenSSL library in Ruby before 2",
+          "Description": "An issue was discovered in the OpenSSL library in Ruby before 2.3.8, 2.4.x before 2.4.5, 2.5.x before 2.5.2, and 2.6.x before 2.6.0-preview3. When two OpenSSL::X509::Name objects are compared using ==, depending on the ordering, non-equal objects may return true. When the first argument is one character longer than the second, or the second argument contains a character that is one less than a character in the same position of the first argument, the result of == will be true. This could be leve",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-16395",
+          "CweIDs": [],
+          "PublishedDate": "2018-11-16T18:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T10:24:32.106Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "rust_openssl_0_10@0.1.0",
+          "Name": "rust_openssl_0_10",
+          "Version": "0.1.0"
+        },
+        {
+          "ID": "openssl@0.10.30",
+          "Name": "openssl",
+          "Version": "0.10.30"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 23,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 3,
+      "MEDIUM": 4,
+      "LOW": 1,
+      "UNKNOWN": 15
+    },
+    "ManualReview": []
+  }
+}

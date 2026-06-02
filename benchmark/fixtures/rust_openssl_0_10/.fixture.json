@@ -1,0 +1,7 @@
+{
+  "label": "rust_openssl_0_10",
+  "name": "openssl",
+  "version": "0.10.30",
+  "ecosystem": "rust",
+  "clean": false
+}

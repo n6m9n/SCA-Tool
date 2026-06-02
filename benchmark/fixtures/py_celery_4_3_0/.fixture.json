@@ -1,0 +1,7 @@
+{
+  "label": "py_celery_4_3_0",
+  "name": "celery",
+  "version": "4.3.0",
+  "ecosystem": "python",
+  "clean": false
+}

@@ -1,0 +1,137 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:37.662325+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_paramiko_2_4_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2018-7750",
+          "PkgName": "paramiko",
+          "InstalledVersion": "2.4.0",
+          "FixedVersion": "2.0.8",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Paramiko not properly checking authentication before processing other requests",
+          "Description": "Paramiko not properly checking authentication before processing other requests",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-7750",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2018-03-13T18:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T06:37:58.928Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-1000805",
+          "PkgName": "paramiko",
+          "InstalledVersion": "2.4.0",
+          "FixedVersion": "2.4.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Paramiko Authentication Bypass vulnerability",
+          "Description": "Paramiko version 2.4.1, 2.3.2, 2.2.3, 2.1.5, 2.0.8, 1.18.5, 1.17.6 contains a Incorrect Access Control vulnerability in SSH server that can result in RCE. This attack appear to be exploitable via network connectivity.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-1000805",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2018-10-08T15:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T12:40:47.938Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-44405",
+          "PkgName": "paramiko",
+          "InstalledVersion": "2.4.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "LOW",
+          "Title": "Paramiko rsakey",
+          "Description": "In Paramiko through 4.0.0 before a448945, rsakey.py allows the SHA-1 algorithm.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-44405",
+          "CweIDs": [
+            "CWE-327"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.4
+            }
+          },
+          "PublishedDate": "2026-05-05T23:50:52.811Z",
+          "LastModifiedDate": "2026-05-06T12:54:17.468Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-24302",
+          "PkgName": "paramiko",
+          "InstalledVersion": "2.4.0",
+          "FixedVersion": "2.9.3",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "In Paramiko before 2",
+          "Description": "In Paramiko before 2.10.1, a race condition (between creation and chmod) in the write_private_key_file function could allow unauthorized information disclosure.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-24302",
+          "CweIDs": [],
+          "PublishedDate": "2022-03-17T21:02:10.000Z",
+          "LastModifiedDate": "2025-12-16T01:31:54.070Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-48795",
+          "PkgName": "paramiko",
+          "InstalledVersion": "2.4.0",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "The SSH transport protocol with certain OpenSSH extensions, found in OpenSSH before 9",
+          "Description": "The SSH transport protocol with certain OpenSSH extensions, found in OpenSSH before 9.6 and other products, allows remote attackers to bypass integrity checks such that some packets are omitted (from the extension negotiation message), and a client and server may consequently end up with a connection for which some security features have been downgraded or disabled, aka a Terrapin attack. This occurs because the SSH Binary Packet Protocol (BPP), implemented by these extensions, mishandles the ha",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-48795",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "PublishedDate": "2023-12-18T00:00:00.000Z",
+          "LastModifiedDate": "2026-05-12T11:02:25.905Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "paramiko@2.4.0",
+          "Name": "paramiko",
+          "Version": "2.4.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 5,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 1,
+      "HIGH": 1,
+      "MEDIUM": 1,
+      "LOW": 1,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

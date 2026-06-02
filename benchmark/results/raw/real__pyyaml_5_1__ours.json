@@ -1,0 +1,96 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:20:14.291728+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/pyyaml_5_1",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "source_imports",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-24049",
+          "PkgName": "wheel",
+          "InstalledVersion": "0.45.1",
+          "FixedVersion": "0.46.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Wheel Affected by Arbitrary File Permission Modification via Path Traversal in wheel unpack",
+          "Description": "Wheel Affected by Arbitrary File Permission Modification via Path Traversal in wheel unpack",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-24049",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-732"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2026-01-22T04:02:08.706Z",
+          "LastModifiedDate": "2026-01-27T14:58:36.933Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "test-all@unknown",
+          "Name": "test-all",
+          "Version": "unknown"
+        },
+        {
+          "ID": "wheel@0.45.1",
+          "Name": "wheel",
+          "Version": "0.45.1"
+        },
+        {
+          "ID": "-yaml@unknown",
+          "Name": "-yaml",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cython@unknown",
+          "Name": "cython",
+          "Version": "unknown"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 1,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 3,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": [
+      {
+        "PkgName": "test-all",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package uses specific imports and version checks that are common in versions 2.x and 3.x, but not across major versions."
+      },
+      {
+        "PkgName": "-yaml",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package `yaml` is imported and used in the snippets, indicating it is being utilized by the Python ecosystem. The specific version range `<2.0` suggests that this code is consistent with an older version of the `-yaml` package."
+      },
+      {
+        "PkgName": "cython",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      }
+    ]
+  }
+}

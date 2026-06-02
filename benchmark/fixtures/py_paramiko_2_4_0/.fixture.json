@@ -1,0 +1,7 @@
+{
+  "label": "py_paramiko_2_4_0",
+  "name": "paramiko",
+  "version": "2.4.0",
+  "ecosystem": "python",
+  "clean": false
+}

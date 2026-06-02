@@ -1,0 +1,1994 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:19:37.948606+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/django_2_2_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "source_imports",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2022-28108",
+          "PkgName": "selenium",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Selenium Server (Grid) before 4 allows CSRF because it permits non-JSON content types such as application/x-www-form-url",
+          "Description": "Selenium Server (Grid) before 4 allows CSRF because it permits non-JSON content types such as application/x-www-form-urlencoded, multipart/form-data, and text/plain.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-28108",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2022-04-19T02:55:37.000Z",
+          "LastModifiedDate": "2024-08-03T05:48:36.815Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows specific API calls and methods that are only present in versions <2.0 of Selenium."
+          }
+        },
+        {
+          "VulnerabilityID": "PYSEC-2023-101",
+          "PkgName": "selenium",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows specific API calls and methods that are only present in versions <2.0 of Selenium."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-5590",
+          "PkgName": "selenium",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.14.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "NULL Pointer Dereference in GitHub repository seleniumhq/selenium prior to 4",
+          "Description": "NULL Pointer Dereference in GitHub repository seleniumhq/selenium prior to 4.14.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-5590",
+          "CweIDs": [
+            "CWE-476"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-10-15T22:14:03.767Z",
+          "LastModifiedDate": "2024-09-16T20:00:02.076Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows specific API calls and methods that are only present in versions <2.0 of Selenium."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-2196",
+          "PkgName": "selenium",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.141.59",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Jenkins Selenium Plugin 3",
+          "Description": "Jenkins Selenium Plugin 3.141.59 and earlier has no CSRF protection for its HTTP endpoints, allowing attackers to perform all administrative actions provided by the plugin.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-2196",
+          "CweIDs": [],
+          "PublishedDate": "2020-06-03T12:40:25.000Z",
+          "LastModifiedDate": "2024-08-04T07:01:41.041Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows specific API calls and methods that are only present in versions <2.0 of Selenium."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-2533",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.1.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow buffer overflow in ImagingPcdDecode",
+          "Description": "Buffer overflow in the ImagingPcdDecode function in PcdDecode.c in Pillow before 3.1.1 and Python Imaging Library (PIL) 1.1.7 and earlier allows remote attackers to cause a denial of service (crash) via a crafted PhotoCD file.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-2533",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2016-04-13T16:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T23:32:20.626Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-50447",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "10.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary Code Execution in Pillow",
+          "Description": "Pillow through 10.1.0 allows PIL.ImageMath.eval Arbitrary Code Execution via the environment parameter, a different vulnerability than CVE-2022-22817 (which was about the expression parameter).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-50447",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2024-01-19T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-02T22:16:46.654Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-27922",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Uncontrolled Resource Consumption",
+          "Description": "Pillow before 8.1.2 allows attackers to cause a denial of service (memory consumption) because the reported size of a contained image is not properly checked for an ICNS container, and thus an attempted memory allocation can be very large.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-27922",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-03T08:41:50.000Z",
+          "LastModifiedDate": "2025-08-15T04:38:49.550Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10378",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "7.1.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Out-of-bounds read in Pillow",
+          "Description": "In libImaging/PcxDecode.c in Pillow before 7.1.0, an out-of-bounds read can occur when reading PCX files where state->shuffle is instructed to read beyond state->buffer.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10378",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2020-06-25T18:22:30.000Z",
+          "LastModifiedDate": "2024-08-04T10:58:40.510Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-11538",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "7.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Out-of-bounds read in Pillow",
+          "Description": "In libImaging/SgiRleDecode.c in Pillow through 7.0.0, a number of out-of-bounds reads exist in the parsing of SGI image files, a different issue than CVE-2020-5311.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-11538",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2020-06-25T18:32:06.000Z",
+          "LastModifiedDate": "2024-08-04T11:35:13.102Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-28219",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "10.3.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow buffer overflow vulnerability",
+          "Description": "In _imagingcms.c in Pillow before 10.3.0, a buffer overflow exists because strcpy is used instead of strncpy.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-28219",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.7
+            }
+          },
+          "PublishedDate": "2024-04-03T00:00:00.000Z",
+          "LastModifiedDate": "2025-11-04T18:30:27.655Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-4fx9-vc88-q2xc",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Infinite loop in Pillow",
+          "Description": "Infinite loop in Pillow",
+          "PrimaryURL": "https://github.com/advisories/GHSA-4fx9-vc88-q2xc",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-56pw-mpj4-fxww",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "10.0.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Duplicate Advisory: Bundled libwebp in Pillow vulnerable",
+          "Description": "Duplicate Advisory: Bundled libwebp in Pillow vulnerable",
+          "PrimaryURL": "https://github.com/advisories/GHSA-56pw-mpj4-fxww",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25289",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Out of bounds write in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.1.1. TiffDecode has a heap-based buffer overflow when decoding crafted YCbCr files because of certain interpretation conflicts with LibTIFF in RGBA mode. NOTE: this issue exists because of an incomplete fix for CVE-2020-35654.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25289",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-03-19T03:29:48.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.196Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2019-19911",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.2.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Uncontrolled Resource Consumption in Pillow",
+          "Description": "There is a DoS vulnerability in Pillow before 6.2.2 caused by FpxImagePlugin.py calling the range function on an unvalidated 32-bit integer if the number of bands is large. On Windows running 32-bit Python, this results in an OverflowError or MemoryError due to the 2 GB limit. However, on Linux running 64-bit Python this results in the process being terminated by the OOM killer.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-19911",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2020-01-05T21:57:24.000Z",
+          "LastModifiedDate": "2024-08-05T02:32:10.085Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-34552",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.3.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Buffer Overflow in Pillow",
+          "Description": "Pillow through 8.2.0 and PIL (aka Python Imaging Library) through 1.1.7 allow an attacker to pass controlled parameters directly into a convert function to trigger a buffer overflow in Convert.c.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-34552",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-07-13T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-04T00:12:50.456Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-28676",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Potential infinite loop in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.2.0. For FLI data, FliDecode did not properly check that the block advance was non-zero, potentially leading to an infinite loop on load.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-28676",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-06-02T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T21:47:33.080Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10379",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "7.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Buffer overflow in Pillow",
+          "Description": "In Pillow before 7.1.0, there are two Buffer Overflows in libImaging/TiffDecode.c.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10379",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.8
+            }
+          },
+          "PublishedDate": "2020-06-25T18:24:32.000Z",
+          "LastModifiedDate": "2024-08-04T10:58:40.541Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-44271",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "10.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Denial of Service vulnerability",
+          "Description": "An issue was discovered in Pillow before 10.0.0. It is a Denial of Service that uncontrollably allocates memory to process a given task, potentially causing a service to crash by having it run out of memory. This occurs for truetype in ImageFont when textlength in an ImageDraw instance operates on a long text argument.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-44271",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-11-03T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-02T19:59:51.982Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2014-3007",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.5.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Pillow command injection",
+          "Description": "Python Image Library (PIL) 1.1.7 and earlier and Pillow 2.3 might allow remote attackers to execute arbitrary commands via shell metacharacters in unspecified vectors related to CVE-2014-1932, possibly JpegImagePlugin.py.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2014-3007",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2014-04-27T20:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T02:06:15.551Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-22817",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Arbitrary expression injection in Pillow",
+          "Description": "PIL.ImageMath.eval in Pillow before 9.0.0 allows evaluation of arbitrary expressions, such as ones that use the Python exec method. A lambda expression could also be used.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-22817",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2022-01-07T00:00:00.000Z",
+          "LastModifiedDate": "2024-10-15T20:26:11.440Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25290",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Out-of-bounds Write in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.1.1. In TiffDecode.c, there is a negative-offset memcpy with an invalid size.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25290",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-19T03:29:57.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.089Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-0775",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.1.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow Buffer overflow in ImagingFliDecode",
+          "Description": "Buffer overflow in the ImagingFliDecode function in libImaging/FliDecode.c in Pillow before 3.1.1 allows remote attackers to cause a denial of service (crash) via a crafted FLI file.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-0775",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2016-04-13T16:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T22:30:04.755Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-27923",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+          "Description": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-27923",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-03T08:41:40.000Z",
+          "LastModifiedDate": "2025-08-15T04:40:08.382Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-24303",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Path traversal in Pillow",
+          "Description": "Pillow before 9.0.1 allows attackers to delete files because spaces in temporary pathnames are mishandled.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-24303",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2022-03-28T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T04:07:02.356Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2014-3589",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.3.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow denial of service via Crafted Block Size",
+          "Description": "PIL/IcnsImagePlugin.py in Python Imaging Library (PIL) and Pillow before 2.3.2 and 2.5.x before 2.5.2 allows remote attackers to cause a denial of service via a crafted block size.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2014-3589",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2014-08-25T14:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T10:50:17.238Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10177",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "7.1.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Out-of-bounds reads in Pillow",
+          "Description": "Pillow before 7.1.0 has multiple out-of-bounds reads in libImaging/FliDecode.c.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10177",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2020-06-25T18:33:15.000Z",
+          "LastModifiedDate": "2024-08-04T10:50:57.930Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-27921",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+          "Description": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-27921",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-03T08:41:57.000Z",
+          "LastModifiedDate": "2025-08-15T04:41:08.640Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-35653",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Out-of-bounds Read",
+          "Description": "In Pillow before 8.1.0, PcxDecode has a buffer over-read when decoding a crafted PCX file because the user-supplied stride value is trusted for buffer calculations.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-35653",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2021-01-12T08:02:35.000Z",
+          "LastModifiedDate": "2024-08-04T17:09:14.596Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-28675",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow denial of service",
+          "Description": "An issue was discovered in Pillow before 8.2.0. PSDImagePlugin.PsdImageFile lacked a sanity check on the number of input layers relative to the size of the data block. This could lead to a DoS on Image.open prior to Image.load.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-28675",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2021-06-02T14:29:12.000Z",
+          "LastModifiedDate": "2024-08-03T21:47:33.112Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2014-9601",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.7.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow denial of service via PNG bomb",
+          "Description": "Pillow before 2.7.0 allows remote attackers to cause a denial of service via a compressed text chunk in a PNG image that has a large size when it is decompressed.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2014-9601",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2015-01-16T16:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T13:47:41.668Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-0740",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.1.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow Buffer overflow in ImagingLibTiffDecode",
+          "Description": "Buffer overflow in the ImagingLibTiffDecode function in libImaging/TiffDecode.c in Pillow before 3.1.1 allows remote attackers to overwrite memory via a crafted TIFF file.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-0740",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2016-04-13T16:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T22:30:03.984Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-5313",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.2.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Out-of-bounds Read in Pillow",
+          "Description": "libImaging/FliDecode.c in Pillow before 6.2.2 has an FLI buffer overflow.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-5313",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2020-01-03T00:52:23.000Z",
+          "LastModifiedDate": "2024-08-04T08:22:09.137Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-4009",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.1.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Pillow Integer overflow in ImagingResampleHorizontal",
+          "Description": "Integer overflow in the ImagingResampleHorizontal function in libImaging/Resample.c in Pillow before 3.1.1 allows remote attackers to have unspecified impact via negative values of the new size, which triggers a heap-based buffer overflow.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-4009",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2016-04-13T16:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T00:17:30.835Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2014-3598",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.5.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow is vulnerable to Denial of Service (DOS) in the Jpeg2KImagePlugin",
+          "Description": "Pillow is vulnerable to Denial of Service (DOS) in the Jpeg2KImagePlugin",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2014-3598",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2015-05-01T15:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T10:50:17.052Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-4863",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "10.0.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "libwebp: OOB write in BuildHuffmanTable",
+          "Description": "Heap buffer overflow in libwebp in Google Chrome prior to 116.0.5845.187 and libwebp 1.3.2 allowed a remote attacker to perform an out of bounds memory write via a crafted HTML page. (Chromium security severity: Critical)",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-4863",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2023-09-12T14:24:59.275Z",
+          "LastModifiedDate": "2025-10-21T23:05:38.429Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2019-16865",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "DOS attack in Pillow when processing specially crafted image files",
+          "Description": "DOS attack in Pillow when processing specially crafted image files",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-16865",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2019-10-04T21:09:23.000Z",
+          "LastModifiedDate": "2024-08-05T01:24:48.558Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-jgpv-4h4c-xhw3",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Uncontrolled Resource Consumption in pillow",
+          "Description": "Uncontrolled Resource Consumption in pillow",
+          "PrimaryURL": "https://github.com/advisories/GHSA-jgpv-4h4c-xhw3",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-45198",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow vulnerable to Data Amplification attack",
+          "Description": "Pillow before 9.2.0 performs Improper Handling of Highly Compressed GIF Data (Data Amplification).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-45198",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-11-14T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T14:09:56.639Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25291",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Out of bounds read in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.1.1. In TiffDecode.c, there is an out-of-bounds read in TiffreadRGBATile via invalid tile boundaries.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25291",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-19T03:30:09.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.068Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-5312",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.2.2",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "PCX P mode buffer overflow in Pillow",
+          "Description": "libImaging/PcxDecode.c in Pillow before 6.2.2 has a PCX P mode buffer overflow.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-5312",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2020-01-03T00:52:34.000Z",
+          "LastModifiedDate": "2024-08-04T08:22:09.259Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-22815",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Improper Initialization in Pillow",
+          "Description": "path_getbbox in path.c in Pillow before 9.0.0 improperly initializes ImagePath.Path.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-22815",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2022-01-07T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T03:21:49.146Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-28677",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Uncontrolled Resource Consumption in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.2.0. For EPS data, the readline implementation used in EPSImageFile has to deal with any combination of \\r and \\n as line endings. It used an accidentally quadratic method of accumulating lines while looking for a line ending. A malicious EPS file could use this to perform a DoS of Pillow in the open phase, before an image was accepted for opening.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-28677",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-06-02T15:18:49.000Z",
+          "LastModifiedDate": "2024-08-03T21:47:33.133Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-5311",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.2.2",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Buffer Copy without Checking Size of Input in Pillow",
+          "Description": "libImaging/SgiRleDecode.c in Pillow before 6.2.2 has an SGI buffer overflow.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-5311",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2020-01-03T00:52:42.000Z",
+          "LastModifiedDate": "2024-08-04T08:22:09.146Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2014-1933",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.3.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow Temporary file name leakage",
+          "Description": "The (1) JpegImagePlugin.py and (2) EpsImagePlugin.py scripts in Python Image Library (PIL) 1.1.7 and earlier and Pillow before 2.3.1 uses the names of temporary files on the command line, which makes it easier for local users to conduct symlink attacks by listing the processes.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2014-1933",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.0
+            }
+          },
+          "PublishedDate": "2014-04-17T14:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T09:58:15.513Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-9189",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.3.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow Integer overflow in Map",
+          "Description": "Pillow before 3.3.2 allows context-dependent attackers to obtain sensitive information by using the \"crafted image file\" approach, related to an \"Integer Overflow\" issue affecting the Image.core.map_buffer in map.c component.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-9189",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2016-11-04T10:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T02:42:11.216Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-5310",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.2.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Integer overflow in Pillow",
+          "Description": "libImaging/TiffDecode.c in Pillow before 6.2.2 has a TIFF decoding integer overflow, related to realloc.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-5310",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2020-01-03T00:52:55.000Z",
+          "LastModifiedDate": "2024-08-04T08:22:09.147Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10994",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "7.1.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Out-of-bounds reads in Pillow",
+          "Description": "In libImaging/Jpeg2KDecode.c in Pillow before 7.1.0, there are multiple out-of-bounds reads via a crafted JP2 file.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10994",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2020-06-25T18:26:30.000Z",
+          "LastModifiedDate": "2024-08-04T11:21:14.612Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-35654",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Out-of-bounds Write",
+          "Description": "In Pillow before 8.1.0, TiffDecode has a heap-based buffer overflow when decoding crafted YCbCr files because of certain interpretation conflicts with LibTIFF in RGBA mode.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-35654",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2021-01-12T08:06:55.000Z",
+          "LastModifiedDate": "2024-08-04T17:09:14.408Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-9190",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.3.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary code using \"crafted image file\" approach affecting Pillow",
+          "Description": "Arbitrary code using \"crafted image file\" approach affecting Pillow",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-9190",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.8
+            }
+          },
+          "PublishedDate": "2016-11-04T10:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T02:42:11.192Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-42308",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "12.2.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow has an integer overflow when processing fonts",
+          "Description": "Pillow is a Python imaging library. Prior to version 12.2.0, if a font advances for each glyph by an exceeding large amount, when Pillow keeps track of the current position, it may lead to an integer overflow. This issue has been patched in version 12.2.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-42308",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2026-05-09T04:09:01.631Z",
+          "LastModifiedDate": "2026-05-11T15:03:00.916Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2014-1932",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.3.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "PIL and Pillow Vulnerable to Symlink Attack on Tmpfiles",
+          "Description": "The (1) load_djpeg function in JpegImagePlugin.py, (2) Ghostscript function in EpsImagePlugin.py, (3) load function in IptcImagePlugin.py, and (4) _copy function in Image.py in Python Image Library (PIL) 1.1.7 and earlier and Pillow before 2.3.1 do not properly create temporary files, which allow local users to overwrite arbitrary files and obtain sensitive information via a symlink attack on the temporary file.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2014-1932",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.7
+            }
+          },
+          "PublishedDate": "2014-04-17T14:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T09:58:14.507Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-22816",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Out-of-bounds Read in Pillow",
+          "Description": "path_getbbox in path.c in Pillow before 9.0.0 has a buffer over-read during initialization of ImagePath.Path.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-22816",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2022-01-07T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T03:21:49.162Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "PYSEC-2019-40",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.2.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "PYSEC-2020-191",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.2.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25287",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "An issue was discovered in Pillow before 8",
+          "Description": "An issue was discovered in Pillow before 8.2.0. There is an out-of-bounds read in J2kDecode, in j2ku_graya_la.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25287",
+          "CweIDs": [],
+          "PublishedDate": "2021-06-02T15:13:14.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.099Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25288",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "An issue was discovered in Pillow before 8",
+          "Description": "An issue was discovered in Pillow before 8.2.0. There is an out-of-bounds read in J2kDecode, in j2ku_gray_i.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25288",
+          "CweIDs": [],
+          "PublishedDate": "2021-06-02T15:13:28.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.084Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23437",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.3.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "The package pillow 5",
+          "Description": "The package pillow 5.2.0 and before 8.3.2 are vulnerable to Regular Expression Denial of Service (ReDoS) via the getrgb function.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23437",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-09-03T16:10:10.293Z",
+          "LastModifiedDate": "2024-09-16T20:47:41.102Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25292",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "An issue was discovered in Pillow before 8",
+          "Description": "An issue was discovered in Pillow before 8.1.1. The PDF parser allows a regular expression DoS (ReDoS) attack via a crafted PDF file because of a catastrophic backtracking regex.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25292",
+          "CweIDs": [],
+          "PublishedDate": "2021-03-19T03:30:39.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.180Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25293",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.1.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "An issue was discovered in Pillow before 8",
+          "Description": "An issue was discovered in Pillow before 8.1.1. There is an out-of-bounds read in SGIRleDecode.c.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25293",
+          "CweIDs": [],
+          "PublishedDate": "2021-03-19T03:30:46.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.179Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-28678",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "An issue was discovered in Pillow before 8",
+          "Description": "An issue was discovered in Pillow before 8.2.0. For BLP data, BlpImagePlugin did not properly check that reads (after jumping to file offsets) returned data. This could lead to a DoS where the decoder could be run a large number of times on empty data.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-28678",
+          "CweIDs": [],
+          "PublishedDate": "2021-06-02T15:16:23.000Z",
+          "LastModifiedDate": "2024-08-03T21:47:33.136Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "PYSEC-2023-175",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "10.0.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-45199",
+          "PkgName": "Pillow",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.3.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Pillow before 9",
+          "Description": "Pillow before 9.3.0 allows denial of service via SAMPLESPERPIXEL.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-45199",
+          "CweIDs": [],
+          "PublishedDate": "2022-11-14T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T14:09:56.981Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'Pillow' is used in the import statement, indicating that the version of Pillow being used is likely to be earlier than 3.x."
+          }
+        },
+        {
+          "VulnerabilityID": "MAL-2023-538",
+          "PkgName": "jquery.select2",
+          "InstalledVersion": "<3.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "Malicious code in jquery",
+          "Description": "Malicious code in jquery.select2 (npm)",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<3.0",
+            "Confidence": "high",
+            "Reasoning": "The package name and the provided snippets are consistent with jQuery Select2 version 3.x or later."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-257q-pv89-v3xv",
+          "PkgName": "jquery",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Duplicate Advisory: jQuery Cross Site Scripting vulnerability",
+          "Description": "Duplicate Advisory: jQuery Cross Site Scripting vulnerability",
+          "PrimaryURL": "https://github.com/advisories/GHSA-257q-pv89-v3xv",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of jQuery, which is typically included in versions <2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2019-11358",
+          "PkgName": "jquery",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "XSS in jQuery as used in Drupal, Backdrop CMS, and other products",
+          "Description": "XSS in jQuery as used in Drupal, Backdrop CMS, and other products",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-11358",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2019-04-19T00:00:00.000Z",
+          "LastModifiedDate": "2024-11-15T15:11:23.024Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of jQuery, which is typically included in versions <2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-11022",
+          "PkgName": "jquery",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Potential XSS vulnerability in jQuery",
+          "Description": "In jQuery starting with 1.12.0 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.9
+            }
+          },
+          "PublishedDate": "2020-04-29T00:00:00.000Z",
+          "LastModifiedDate": "2026-04-13T13:53:08.239Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of jQuery, which is typically included in versions <2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-11023",
+          "PkgName": "jquery",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Potential XSS vulnerability in jQuery",
+          "Description": "In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-11023",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.9
+            }
+          },
+          "PublishedDate": "2020-04-29T00:00:00.000Z",
+          "LastModifiedDate": "2025-10-21T23:35:45.230Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of jQuery, which is typically included in versions <2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2015-9251",
+          "PkgName": "jquery",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "1.12.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Cross-Site Scripting (XSS) in jquery",
+          "Description": "jQuery before 3.0.0 is vulnerable to Cross-site Scripting (XSS) attacks when a cross-domain Ajax request is performed without the dataType option, causing text/javascript responses to be executed.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2015-9251",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2018-01-18T23:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T08:43:41.697Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of jQuery, which is typically included in versions <2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-wv67-q8rr-grjp",
+          "PkgName": "jquery",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Duplicate Advisory: Prototype Pollution in jquery",
+          "Description": "Duplicate Advisory: Prototype Pollution in jquery",
+          "PrimaryURL": "https://github.com/advisories/GHSA-wv67-q8rr-grjp",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of jQuery, which is typically included in versions <2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2007-2379",
+          "PkgName": "jquery",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "The jQuery framework exchanges data using JavaScript Object Notation (JSON) without an associated protection scheme, whi",
+          "Description": "The jQuery framework exchanges data using JavaScript Object Notation (JSON) without an associated protection scheme, which allows remote attackers to obtain the data via a web page that retrieves the data through a URL in the SRC attribute of a SCRIPT element and captures the data using other JavaScript code, aka \"JavaScript Hijacking.\"",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2007-2379",
+          "CweIDs": [],
+          "PublishedDate": "2007-04-30T23:00:00.000Z",
+          "LastModifiedDate": "2024-08-07T13:33:29.050Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of jQuery, which is typically included in versions <2.0."
+          }
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "pywatchman@unknown",
+          "Name": "pywatchman",
+          "Version": "unknown"
+        },
+        {
+          "ID": "bpython@unknown",
+          "Name": "bpython",
+          "Version": "unknown"
+        },
+        {
+          "ID": "numpy@2.4.2",
+          "Name": "numpy",
+          "Version": "2.4.2"
+        },
+        {
+          "ID": "setuptools@81.0.0",
+          "Name": "setuptools",
+          "Version": "81.0.0"
+        },
+        {
+          "ID": "cx-oracle@unknown",
+          "Name": "cx-oracle",
+          "Version": "unknown"
+        },
+        {
+          "ID": "selenium@unknown",
+          "Name": "selenium",
+          "Version": "unknown"
+        },
+        {
+          "ID": "docutils@unknown",
+          "Name": "docutils",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pylibmc@unknown",
+          "Name": "pylibmc",
+          "Version": "unknown"
+        },
+        {
+          "ID": "mysqlclient@unknown",
+          "Name": "mysqlclient",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ipython@unknown",
+          "Name": "ipython",
+          "Version": "unknown"
+        },
+        {
+          "ID": "memcache@unknown",
+          "Name": "memcache",
+          "Version": "unknown"
+        },
+        {
+          "ID": "closure@unknown",
+          "Name": "closure",
+          "Version": "unknown"
+        },
+        {
+          "ID": "Pillow@unknown",
+          "Name": "Pillow",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pyyaml@6.0.3",
+          "Name": "pyyaml",
+          "Version": "6.0.3"
+        },
+        {
+          "ID": "psycopg2-binary@unknown",
+          "Name": "psycopg2-binary",
+          "Version": "unknown"
+        },
+        {
+          "ID": "string@unknown",
+          "Name": "string",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jquery.select2@unknown",
+          "Name": "jquery.select2",
+          "Version": "unknown"
+        },
+        {
+          "ID": "id@unknown",
+          "Name": "id",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jquery@unknown",
+          "Name": "jquery",
+          "Version": "unknown"
+        }
+      ]
+    },
+    {
+      "Target": "setup.py",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Packages": [
+        {
+          "ID": "pytz@unknown",
+          "Name": "pytz",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sqlparse@unknown",
+          "Name": "sqlparse",
+          "Version": "unknown"
+        }
+      ],
+      "Vulnerabilities": []
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 0,
+    "Tier2Inferred": 70,
+    "Tier3Unversioned": 14,
+    "BySeverity": {
+      "CRITICAL": 8,
+      "HIGH": 28,
+      "MEDIUM": 18,
+      "LOW": 0,
+      "UNKNOWN": 16
+    },
+    "ManualReview": [
+      {
+        "PkgName": "pytz",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'pytz' suggests it is a version-specific library, and the provided snippets are consistent with older versions of Pytz."
+      },
+      {
+        "PkgName": "sqlparse",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 7,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2024-4340",
+          "package_name": "sqlparse",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "sqlparse parsing heavily nested list leads to Denial of Service"
+        },
+        "WhyNoVersion": "The package name 'sqlparse' and the specific import statements indicate that the provided snippets are using an older version of sqlparse, likely before version 2.0."
+      },
+      {
+        "PkgName": "pywatchman",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'pywatchman' suggests it is a versioned library, and the code snippet shows usage of `import pywatchman` which implies compatibility with versions prior to 2.0 and from 3.0 onwards."
+      },
+      {
+        "PkgName": "bpython",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the import statement for bpython, which is a specific version of the package."
+      },
+      {
+        "PkgName": "cx-oracle",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      },
+      {
+        "PkgName": "docutils",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 2,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2009-5042",
+          "package_name": "docutils",
+          "severity": "CRITICAL",
+          "cvss_score": 9.1,
+          "description": "python-docutils allows insecure usage of temporary files"
+        },
+        "WhyNoVersion": "The code snippet shows the import statement for `docutils`, indicating that it is being used in a version of Python where this package was available but not updated to its latest version."
+      },
+      {
+        "PkgName": "pylibmc",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The import statement shows the package version as <2.0, and the code uses methods that are present in versions 2.x and 3.x."
+      },
+      {
+        "PkgName": "mysqlclient",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the import statement for MySQLdb, which is a dependency of mysqlclient. The version range is inferred based on the fact that it uses `MySQLdb.version_info` and checks for specific versions (1.3.14 and 5.7.5+). This suggests that the package was updated to support these features in its latest major release."
+      },
+      {
+        "PkgName": "ipython",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 16,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2014-3429",
+          "package_name": "ipython",
+          "severity": "CRITICAL",
+          "cvss_score": 9.8,
+          "description": "IPython Notebook vulnerable to improper validation of the origin of websocket requests "
+        },
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      },
+      {
+        "PkgName": "memcache",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of `pylibmc`, which is a versioned library for interacting with memcached servers. The specific import and method calls indicate that this package was updated to use `pylibmc` in versions 2.x or greater, but not necessarily in all major versions."
+      },
+      {
+        "PkgName": "closure",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet uses the `import closure` statement, which suggests it is using an older version of Closure (likely before v2) as it does not import a specific version number."
+      },
+      {
+        "PkgName": "psycopg2-binary",
+        "Ecosystem": "python",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows usage of `psycopg2` version 2.x and 3.x, with specific patterns indicating the use of features introduced in 3.x such as `ISOLATION_LEVEL_SERIALIZABLE`. The presence of `psycopg2.__version__` being mocked suggests that this is a testing environment where the actual version is not known. This indicates a medium confidence level based on common usage patterns and feature availability."
+      },
+      {
+        "PkgName": "string",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2017-16116",
+          "package_name": "string",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "Regular Expression Denial of Service in string package"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of ES6 template literals and arrow functions, which are features introduced in ECMAScript 6 (ES6). The version range is inferred based on these modern JavaScript features."
+      },
+      {
+        "PkgName": "id",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'id' suggests it is a versioned library, and the provided snippets are from an AMD module loader (requirejs) that includes specific versions of jQuery and Select2. The code snippet shows usage of `define` function with version-specific parameters (`amd`, `jquery`, `select2`). This indicates compatibility with older versions of these libraries."
+      }
+    ]
+  }
+}

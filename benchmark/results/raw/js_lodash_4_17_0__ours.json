@@ -1,0 +1,259 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:34.373945+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_lodash_4_17_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2020-28500",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Regular Expression Denial of Service (ReDoS) in lodash",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Regular Expression Denial of Service (ReDoS) via the toNumber, trim and trimEnd functions.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-28500",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-02-15T11:10:16.225Z",
+          "LastModifiedDate": "2024-09-16T22:15:52.206Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23337",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Command Injection in lodash",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Command Injection via the template function.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2021-02-15T12:15:14.715Z",
+          "LastModifiedDate": "2024-09-16T19:15:17.074Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-16487",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.17.11",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "A prototype pollution vulnerability was found in lodash <4.17.11 where the functions merge, mergeWith, and defaultsDeep can be tricked into adding or modifying properties of Object.prototype.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-16487",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "PublishedDate": "2019-02-01T18:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T10:24:32.702Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-2950",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.18.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "lodash vulnerable to Prototype Pollution via array path bypass in `_",
+          "Description": "lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-2950",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2026-03-31T19:18:35.796Z",
+          "LastModifiedDate": "2026-04-01T13:43:21.491Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-3721",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.17.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "lodash node module before 4.17.5 suffers from a Modification of Assumed-Immutable Data (MAID) vulnerability via defaultsDeep, merge, and mergeWith functions, which allows a malicious user to modify the prototype of \"Object\" via __proto__, causing the addition or modification of an existing property that will exist on all objects.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-3721",
+          "CweIDs": [
+            "CWE-471"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2018-06-07T02:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T22:34:54.590Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-10744",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.17.12",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "Versions of lodash lower than 4.17.12 are vulnerable to Prototype Pollution. The function defaultsDeep could be tricked into adding or modifying properties of Object.prototype using a constructor payload.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-10744",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2019-07-25T23:43:03.000Z",
+          "LastModifiedDate": "2024-08-04T22:32:01.271Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-8203",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.17.19",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "Prototype pollution attack when using _.zipObjectDeep in lodash before 4.17.20.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.4
+            }
+          },
+          "PublishedDate": "2020-07-15T16:10:27.000Z",
+          "LastModifiedDate": "2024-08-04T09:56:28.214Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-4800",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.18.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "lodash vulnerable to Code Injection via `_",
+          "Description": "lodash vulnerable to Code Injection via `_.template` imports key names",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-4800",
+          "CweIDs": [
+            "CWE-94"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2026-03-31T19:25:55.987Z",
+          "LastModifiedDate": "2026-03-31T20:37:03.964Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-1010266",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.17.11",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Regular Expression Denial of Service (ReDoS) in lodash",
+          "Description": "lodash prior to 4.17.11 is affected by: CWE-400: Uncontrolled Resource Consumption. The impact is: Denial of service. The component is: Date handler. The attack vector is: Attacker provides very long strings, which the library attempts to match using a regular expression. The fixed version is: 4.17.11.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-1010266",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2019-07-17T20:25:30.000Z",
+          "LastModifiedDate": "2024-08-05T03:07:18.476Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-13465",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.0",
+          "FixedVersion": "4.17.23",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Lodash has Prototype Pollution Vulnerability in `_",
+          "Description": "Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-13465",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2026-01-21T19:05:28.846Z",
+          "LastModifiedDate": "2026-01-21T19:43:38.268Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "lodash@4.17.0",
+          "Name": "lodash",
+          "Version": "4.17.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 10,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 1,
+      "HIGH": 3,
+      "MEDIUM": 5,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_lodash_4_17_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:56:26.734457+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/rust_tokio_0_2_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "Cargo.lock",
+      "Class": "lang-pkgs",
+      "Type": "lang-pkgs",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-4q83-7cq4-p6wg",
+          "PkgName": "tokio",
+          "InstalledVersion": "0.2.0",
+          "FixedVersion": "1.24.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`tokio::io::ReadHalf<T>::unsplit` is Unsound",
+          "Description": "`tokio::io::ReadHalf<T>::unsplit` is Unsound",
+          "PrimaryURL": "https://github.com/advisories/GHSA-4q83-7cq4-p6wg",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-45710",
+          "PkgName": "tokio",
+          "InstalledVersion": "0.2.0",
+          "FixedVersion": "1.8.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Race Condition in tokio",
+          "Description": "An issue was discovered in the tokio crate before 1.8.4, and 1.9.x through 1.13.x before 1.13.1, for Rust. In certain circumstances involving a closed oneshot channel, there is a data race and memory corruption.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-45710",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2021-12-26T21:47:20.000Z",
+          "LastModifiedDate": "2024-08-04T04:47:02.072Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "RUSTSEC-2023-0005",
+          "PkgName": "tokio",
+          "InstalledVersion": "0.2.0",
+          "FixedVersion": "1.18.5",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "`tokio::io::ReadHalf<T>::unsplit` is Unsound",
+          "Description": "`tokio::io::ReadHalf<T>::unsplit` is Unsound",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "rust_tokio_0_2_0@0.1.0",
+          "Name": "rust_tokio_0_2_0",
+          "Version": "0.1.0"
+        },
+        {
+          "ID": "tokio@0.2.0",
+          "Name": "tokio",
+          "Version": "0.2.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 3,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 2
+    },
+    "ManualReview": []
+  }
+}

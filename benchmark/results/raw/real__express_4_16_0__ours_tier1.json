@@ -1,0 +1,373 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:39:29.473626+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/express_4_16_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "source_imports",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Packages": [
+        {
+          "ID": "statuses@unknown",
+          "Name": "statuses",
+          "Version": "unknown"
+        },
+        {
+          "ID": "accepts@unknown",
+          "Name": "accepts",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie-signature@unknown",
+          "Name": "cookie-signature",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie@unknown",
+          "Name": "cookie",
+          "Version": "unknown"
+        },
+        {
+          "ID": "setprototypeof@unknown",
+          "Name": "setprototypeof",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ejs@unknown",
+          "Name": "ejs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "multiparty@unknown",
+          "Name": "multiparty",
+          "Version": "unknown"
+        },
+        {
+          "ID": "vary@unknown",
+          "Name": "vary",
+          "Version": "unknown"
+        },
+        {
+          "ID": "merge-descriptors@unknown",
+          "Name": "merge-descriptors",
+          "Version": "unknown"
+        },
+        {
+          "ID": "content-type@unknown",
+          "Name": "content-type",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie-parser@unknown",
+          "Name": "cookie-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "on-finished@unknown",
+          "Name": "on-finished",
+          "Version": "unknown"
+        },
+        {
+          "ID": "etag@unknown",
+          "Name": "etag",
+          "Version": "unknown"
+        },
+        {
+          "ID": "path-to-regexp@unknown",
+          "Name": "path-to-regexp",
+          "Version": "unknown"
+        },
+        {
+          "ID": "send@unknown",
+          "Name": "send",
+          "Version": "unknown"
+        },
+        {
+          "ID": "depd@unknown",
+          "Name": "depd",
+          "Version": "unknown"
+        },
+        {
+          "ID": "online@unknown",
+          "Name": "online",
+          "Version": "unknown"
+        },
+        {
+          "ID": "fresh@unknown",
+          "Name": "fresh",
+          "Version": "unknown"
+        },
+        {
+          "ID": "method-override@unknown",
+          "Name": "method-override",
+          "Version": "unknown"
+        },
+        {
+          "ID": "parseurl@unknown",
+          "Name": "parseurl",
+          "Version": "unknown"
+        },
+        {
+          "ID": "utils-merge@unknown",
+          "Name": "utils-merge",
+          "Version": "unknown"
+        },
+        {
+          "ID": "proxy-addr@unknown",
+          "Name": "proxy-addr",
+          "Version": "unknown"
+        },
+        {
+          "ID": "range-parser@unknown",
+          "Name": "range-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "after@unknown",
+          "Name": "after",
+          "Version": "unknown"
+        },
+        {
+          "ID": "body-parser@unknown",
+          "Name": "body-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express@unknown",
+          "Name": "express",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-session@unknown",
+          "Name": "express-session",
+          "Version": "unknown"
+        },
+        {
+          "ID": "vhost@unknown",
+          "Name": "vhost",
+          "Version": "unknown"
+        },
+        {
+          "ID": "methods@unknown",
+          "Name": "methods",
+          "Version": "unknown"
+        },
+        {
+          "ID": "redis@unknown",
+          "Name": "redis",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pbkdf2-password@unknown",
+          "Name": "pbkdf2-password",
+          "Version": "unknown"
+        },
+        {
+          "ID": "marked@unknown",
+          "Name": "marked",
+          "Version": "unknown"
+        },
+        {
+          "ID": "morgan@unknown",
+          "Name": "morgan",
+          "Version": "unknown"
+        },
+        {
+          "ID": "safe-buffer@unknown",
+          "Name": "safe-buffer",
+          "Version": "unknown"
+        },
+        {
+          "ID": "qs@unknown",
+          "Name": "qs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "finalhandler@unknown",
+          "Name": "finalhandler",
+          "Version": "unknown"
+        },
+        {
+          "ID": "connect-redis@unknown",
+          "Name": "connect-redis",
+          "Version": "unknown"
+        },
+        {
+          "ID": "should@unknown",
+          "Name": "should",
+          "Version": "unknown"
+        },
+        {
+          "ID": "content-disposition@unknown",
+          "Name": "content-disposition",
+          "Version": "unknown"
+        },
+        {
+          "ID": "debug@unknown",
+          "Name": "debug",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie-session@unknown",
+          "Name": "cookie-session",
+          "Version": "unknown"
+        },
+        {
+          "ID": "serve-static@unknown",
+          "Name": "serve-static",
+          "Version": "unknown"
+        },
+        {
+          "ID": "supertest@unknown",
+          "Name": "supertest",
+          "Version": "unknown"
+        },
+        {
+          "ID": "array-flatten@unknown",
+          "Name": "array-flatten",
+          "Version": "unknown"
+        },
+        {
+          "ID": "encodeurl@unknown",
+          "Name": "encodeurl",
+          "Version": "unknown"
+        },
+        {
+          "ID": "escape-html@unknown",
+          "Name": "escape-html",
+          "Version": "unknown"
+        },
+        {
+          "ID": "type-is@unknown",
+          "Name": "type-is",
+          "Version": "unknown"
+        }
+      ],
+      "Vulnerabilities": []
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 0,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "express",
+    "Version": "4.16.0",
+    "Findings": [
+      {
+        "VulnerabilityID": "CVE-1999-1033",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "4.72.3612.1700",
+        "Status": "fixed",
+        "Severity": "UNKNOWN",
+        "Title": "Microsoft Outlook Express before 4",
+        "Description": "Microsoft Outlook Express before 4.72.3612.1700 allows a malicious user to send a message that contains a .., which can inadvertently cause Outlook to re-enter POP3 command mode and cause the POP3 session to hang.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-1999-1033",
+        "CweIDs": [],
+        "PublishedDate": "2001-09-12T04:00:00.000Z",
+        "LastModifiedDate": "2024-08-01T16:55:29.428Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2022-24999",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "6.10.3",
+        "Status": "fixed",
+        "Severity": "HIGH",
+        "Title": "qs before 6",
+        "Description": "qs before 6.10.3, as used in Express before 4.17.3 and other products, allows attackers to cause a Node process hang for an Express application because an __ proto__ key can be used. In many typical Express use cases, an unauthenticated remote attacker can place the attack payload in the query string of the URL that is used to visit the application, such as a[__proto__]=b&a[__proto__]&a[length]=100000000. The fix was backported to qs 6.9.7, 6.8.3, 6.7.3, 6.6.1, 6.5.3, 6.4.1, 6.3.3, and 6.2.4 (an",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-24999",
+        "CweIDs": [],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 7.5
+          }
+        },
+        "PublishedDate": "2022-11-26T00:00:00.000Z",
+        "LastModifiedDate": "2025-04-29T13:56:42.673Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2024-29041",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "4.19.0",
+        "Status": "fixed",
+        "Severity": "MEDIUM",
+        "Title": "Express",
+        "Description": "Express.js minimalist web framework for node. Versions of Express.js prior to 4.19.0 and all pre-release alpha and beta versions of 5.0 are affected by an open redirect vulnerability using malformed URLs. When a user of Express performs a redirect using a user-provided URL Express performs an encode [using `encodeurl`](https://github.com/pillarjs/encodeurl) on the contents before passing it to the `location` header. This can cause malformed URLs to be evaluated in unexpected ways by common redir",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-29041",
+        "CweIDs": [
+          "CWE-601",
+          "CWE-1286"
+        ],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 6.1
+          }
+        },
+        "PublishedDate": "2024-03-25T20:20:06.205Z",
+        "LastModifiedDate": "2024-08-02T01:03:51.705Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2024-43796",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "4.20.0",
+        "Status": "fixed",
+        "Severity": "MEDIUM",
+        "Title": "Express",
+        "Description": "Express.js minimalist web framework for node. In express < 4.20.0, passing untrusted user input - even after sanitizing it - to response.redirect() may execute untrusted code. This issue is patched in express 4.20.0.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-43796",
+        "CweIDs": [
+          "CWE-79"
+        ],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 5.0
+          }
+        },
+        "PublishedDate": "2024-09-10T14:36:27.380Z",
+        "LastModifiedDate": "2024-09-10T15:58:45.956Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-32730",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "4.28.0",
+        "Status": "fixed",
+        "Severity": "HIGH",
+        "Title": "ApostropheCMS is an open-source content management framework",
+        "Description": "ApostropheCMS is an open-source content management framework. Prior to version 4.28.0, the bearer token authentication middleware in `@apostrophecms/express/index.js` (lines 386-389) contains an incorrect MongoDB query that allows incomplete login tokens \u2014 where the password was verified but TOTP/MFA requirements were NOT \u2014 to be used as fully authenticated bearer tokens. This completely bypasses multi-factor authentication for any ApostropheCMS deployment using `@apostrophecms/login-totp` or an",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-32730",
+        "CweIDs": [
+          "CWE-287",
+          "CWE-305"
+        ],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 8.1
+          }
+        },
+        "PublishedDate": "2026-03-18T22:00:14.612Z",
+        "LastModifiedDate": "2026-03-19T16:12:15.179Z",
+        "X-Tier": "HOST"
+      }
+    ]
+  }
+}

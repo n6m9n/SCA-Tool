@@ -1,0 +1,746 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:10.817725+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_pillow_8_0_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2023-50447",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "10.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary Code Execution in Pillow",
+          "Description": "Pillow through 10.1.0 allows PIL.ImageMath.eval Arbitrary Code Execution via the environment parameter, a different vulnerability than CVE-2022-22817 (which was about the expression parameter).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-50447",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2024-01-19T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-02T22:16:46.654Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-27922",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Uncontrolled Resource Consumption",
+          "Description": "Pillow before 8.1.2 allows attackers to cause a denial of service (memory consumption) because the reported size of a contained image is not properly checked for an ICNS container, and thus an attempted memory allocation can be very large.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-27922",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-03T08:41:50.000Z",
+          "LastModifiedDate": "2025-08-15T04:38:49.550Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-28219",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "10.3.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow buffer overflow vulnerability",
+          "Description": "In _imagingcms.c in Pillow before 10.3.0, a buffer overflow exists because strcpy is used instead of strncpy.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-28219",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.7
+            }
+          },
+          "PublishedDate": "2024-04-03T00:00:00.000Z",
+          "LastModifiedDate": "2025-11-04T18:30:27.655Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-4fx9-vc88-q2xc",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Infinite loop in Pillow",
+          "Description": "Infinite loop in Pillow",
+          "PrimaryURL": "https://github.com/advisories/GHSA-4fx9-vc88-q2xc",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-56pw-mpj4-fxww",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "10.0.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Duplicate Advisory: Bundled libwebp in Pillow vulnerable",
+          "Description": "Duplicate Advisory: Bundled libwebp in Pillow vulnerable",
+          "PrimaryURL": "https://github.com/advisories/GHSA-56pw-mpj4-fxww",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25289",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Out of bounds write in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.1.1. TiffDecode has a heap-based buffer overflow when decoding crafted YCbCr files because of certain interpretation conflicts with LibTIFF in RGBA mode. NOTE: this issue exists because of an incomplete fix for CVE-2020-35654.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25289",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-03-19T03:29:48.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.196Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-34552",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.3.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Buffer Overflow in Pillow",
+          "Description": "Pillow through 8.2.0 and PIL (aka Python Imaging Library) through 1.1.7 allow an attacker to pass controlled parameters directly into a convert function to trigger a buffer overflow in Convert.c.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-34552",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-07-13T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-04T00:12:50.456Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25287",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Out-of-bounds Read in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.2.0. There is an out-of-bounds read in J2kDecode, in j2ku_graya_la.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25287",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2021-06-02T15:13:14.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.099Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-28676",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Potential infinite loop in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.2.0. For FLI data, FliDecode did not properly check that the block advance was non-zero, potentially leading to an infinite loop on load.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-28676",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-06-02T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T21:47:33.080Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-44271",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "10.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Denial of Service vulnerability",
+          "Description": "An issue was discovered in Pillow before 10.0.0. It is a Denial of Service that uncontrollably allocates memory to process a given task, potentially causing a service to crash by having it run out of memory. This occurs for truetype in ImageFont when textlength in an ImageDraw instance operates on a long text argument.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-44271",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-11-03T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-02T19:59:51.982Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-22817",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "9.0.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Arbitrary expression injection in Pillow",
+          "Description": "PIL.ImageMath.eval in Pillow before 9.0.0 allows evaluation of arbitrary expressions, such as ones that use the Python exec method. A lambda expression could also be used.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-22817",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2022-01-07T00:00:00.000Z",
+          "LastModifiedDate": "2024-10-15T20:26:11.440Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25290",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Out-of-bounds Write in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.1.1. In TiffDecode.c, there is a negative-offset memcpy with an invalid size.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25290",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-19T03:29:57.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.089Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-27923",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+          "Description": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-27923",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-03T08:41:40.000Z",
+          "LastModifiedDate": "2025-08-15T04:40:08.382Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23437",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.3.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Uncontrolled Resource Consumption in pillow",
+          "Description": "The package pillow 5.2.0 and before 8.3.2 are vulnerable to Regular Expression Denial of Service (ReDoS) via the getrgb function.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23437",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-09-03T16:10:10.293Z",
+          "LastModifiedDate": "2024-09-16T20:47:41.102Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25292",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Regular Expression Denial of Service (ReDoS) in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.1.1. The PDF parser allows a regular expression DoS (ReDoS) attack via a crafted PDF file because of a catastrophic backtracking regex.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25292",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2021-03-19T03:30:39.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.180Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-24303",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "9.0.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Path traversal in Pillow",
+          "Description": "Pillow before 9.0.1 allows attackers to delete files because spaces in temporary pathnames are mishandled.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-24303",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2022-03-28T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T04:07:02.356Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-27921",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+          "Description": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-27921",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-03T08:41:57.000Z",
+          "LastModifiedDate": "2025-08-15T04:41:08.640Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-35653",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Out-of-bounds Read",
+          "Description": "In Pillow before 8.1.0, PcxDecode has a buffer over-read when decoding a crafted PCX file because the user-supplied stride value is trusted for buffer calculations.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-35653",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2021-01-12T08:02:35.000Z",
+          "LastModifiedDate": "2024-08-04T17:09:14.596Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-28675",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow denial of service",
+          "Description": "An issue was discovered in Pillow before 8.2.0. PSDImagePlugin.PsdImageFile lacked a sanity check on the number of input layers relative to the size of the data block. This could lead to a DoS on Image.open prior to Image.load.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-28675",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2021-06-02T14:29:12.000Z",
+          "LastModifiedDate": "2024-08-03T21:47:33.112Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-35655",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow Out-of-bounds Read",
+          "Description": "In Pillow before 8.1.0, SGIRleDecode has a 4-byte buffer over-read when decoding crafted SGI RLE image files because offsets and length tables are mishandled.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-35655",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.4
+            }
+          },
+          "PublishedDate": "2021-01-12T08:08:47.000Z",
+          "LastModifiedDate": "2024-08-04T17:09:14.831Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-28678",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Insufficient Verification of Data Authenticity in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.2.0. For BLP data, BlpImagePlugin did not properly check that reads (after jumping to file offsets) returned data. This could lead to a DoS where the decoder could be run a large number of times on empty data.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-28678",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2021-06-02T15:16:23.000Z",
+          "LastModifiedDate": "2024-08-03T21:47:33.136Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-4863",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "10.0.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "libwebp: OOB write in BuildHuffmanTable",
+          "Description": "Heap buffer overflow in libwebp in Google Chrome prior to 116.0.5845.187 and libwebp 1.3.2 allowed a remote attacker to perform an out of bounds memory write via a crafted HTML page. (Chromium security severity: Critical)",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-4863",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2023-09-12T14:24:59.275Z",
+          "LastModifiedDate": "2025-10-21T23:05:38.429Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-jgpv-4h4c-xhw3",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Uncontrolled Resource Consumption in pillow",
+          "Description": "Uncontrolled Resource Consumption in pillow",
+          "PrimaryURL": "https://github.com/advisories/GHSA-jgpv-4h4c-xhw3",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-45198",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "9.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow vulnerable to Data Amplification attack",
+          "Description": "Pillow before 9.2.0 performs Improper Handling of Highly Compressed GIF Data (Data Amplification).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-45198",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-11-14T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T14:09:56.639Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25291",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Out of bounds read in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.1.1. In TiffDecode.c, there is an out-of-bounds read in TiffreadRGBATile via invalid tile boundaries.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25291",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-19T03:30:09.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.068Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25293",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Out of bounds read in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.1.1. There is an out-of-bounds read in SGIRleDecode.c.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25293",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-03-19T03:30:46.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.179Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-22815",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Improper Initialization in Pillow",
+          "Description": "path_getbbox in path.c in Pillow before 9.0.0 improperly initializes ImagePath.Path.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-22815",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2022-01-07T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T03:21:49.146Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-28677",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Uncontrolled Resource Consumption in Pillow",
+          "Description": "An issue was discovered in Pillow before 8.2.0. For EPS data, the readline implementation used in EPSImageFile has to deal with any combination of \\r and \\n as line endings. It used an accidentally quadratic method of accumulating lines while looking for a line ending. A malicious EPS file could use this to perform a DoS of Pillow in the open phase, before an image was accepted for opening.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-28677",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-06-02T15:18:49.000Z",
+          "LastModifiedDate": "2024-08-03T21:47:33.133Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-42310",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "12.2.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)",
+          "Description": "Pillow is a Python imaging library. From version 4.2.0 to before version 12.2.0, an attacker can supply a malicious PDF that causes the process to hang indefinitely, consuming 100% CPU and making the application unresponsive. This issue has been patched in version 12.2.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-42310",
+          "CweIDs": [
+            "CWE-835"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2026-05-09T04:10:48.395Z",
+          "LastModifiedDate": "2026-05-12T18:31:10.271Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-25288",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.2.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Pillow Out-of-bounds Read vulnerability",
+          "Description": "An issue was discovered in Pillow before 8.2.0. There is an out-of-bounds read in J2kDecode, in j2ku_gray_i.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25288",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2021-06-02T15:13:28.000Z",
+          "LastModifiedDate": "2024-08-03T19:56:11.084Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-35654",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "8.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Pillow Out-of-bounds Write",
+          "Description": "In Pillow before 8.1.0, TiffDecode has a heap-based buffer overflow when decoding crafted YCbCr files because of certain interpretation conflicts with LibTIFF in RGBA mode.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-35654",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2021-01-12T08:06:55.000Z",
+          "LastModifiedDate": "2024-08-04T17:09:14.408Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-42308",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "12.2.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pillow has an integer overflow when processing fonts",
+          "Description": "Pillow is a Python imaging library. Prior to version 12.2.0, if a font advances for each glyph by an exceeding large amount, when Pillow keeps track of the current position, it may lead to an integer overflow. This issue has been patched in version 12.2.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-42308",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2026-05-09T04:09:01.631Z",
+          "LastModifiedDate": "2026-05-11T15:03:00.916Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-22816",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Out-of-bounds Read in Pillow",
+          "Description": "path_getbbox in path.c in Pillow before 9.0.0 has a buffer over-read during initialization of ImagePath.Path.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-22816",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2022-01-07T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T03:21:49.162Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2023-175",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "10.0.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-45199",
+          "PkgName": "pillow",
+          "InstalledVersion": "8.0.0",
+          "FixedVersion": "9.3.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Pillow before 9",
+          "Description": "Pillow before 9.3.0 allows denial of service via SAMPLESPERPIXEL.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-45199",
+          "CweIDs": [],
+          "PublishedDate": "2022-11-14T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T14:09:56.981Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "pillow@8.0.0",
+          "Name": "pillow",
+          "Version": "8.0.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 35,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 6,
+      "HIGH": 16,
+      "MEDIUM": 9,
+      "LOW": 0,
+      "UNKNOWN": 4
+    },
+    "ManualReview": []
+  }
+}

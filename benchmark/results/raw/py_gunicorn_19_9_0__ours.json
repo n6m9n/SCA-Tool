@@ -1,0 +1,81 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:58.392953+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_gunicorn_19_9_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-6827",
+          "PkgName": "gunicorn",
+          "InstalledVersion": "19.9.0",
+          "FixedVersion": "22.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Gunicorn HTTP Request/Response Smuggling vulnerability",
+          "Description": "Gunicorn version 21.2.0 does not properly validate the value of the 'Transfer-Encoding' header as specified in the RFC standards, which leads to the default fallback method of 'Content-Length,' making it vulnerable to TE.CL request smuggling. This vulnerability can lead to cache poisoning, data exposure, session manipulation, SSRF, XSS, DoS, data integrity compromise, security bypass, information leakage, and business logic abuse.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-6827",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2025-03-20T10:09:55.725Z",
+          "LastModifiedDate": "2025-10-15T12:50:33.638Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-1135",
+          "PkgName": "gunicorn",
+          "InstalledVersion": "19.9.0",
+          "FixedVersion": "22.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Request smuggling leading to endpoint restriction bypass in Gunicorn",
+          "Description": "Request smuggling leading to endpoint restriction bypass in Gunicorn",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-1135",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2024-04-16T00:00:14.938Z",
+          "LastModifiedDate": "2025-02-13T17:27:34.444Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "gunicorn@19.9.0",
+          "Name": "gunicorn",
+          "Version": "19.9.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 2,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 2,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

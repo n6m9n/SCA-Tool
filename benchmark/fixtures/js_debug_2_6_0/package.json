@@ -1,0 +1,7 @@
+{
+  "name": "js_debug_2_6_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "debug": "2.6.0"
+  }
+}

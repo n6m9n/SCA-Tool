@@ -1,0 +1,822 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:48.284813+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_ansible_2_9_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2021-3583",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.9.23rc1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Improper Input Validation and Command Injection in Ansible",
+          "Description": "A flaw was found in Ansible, where a user's controller is vulnerable to template injection. This issue can occur through facts used in the template if the user is trying to put templates in multi-line YAML strings and the facts being handled do not routinely include special template characters. This flaw allows attackers to perform command injection, which discloses sensitive information. The highest threat from this vulnerability is to confidentiality and integrity.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3583",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2021-09-22T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T17:01:07.381Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10691",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.9.7",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Path Traversal in Ansible",
+          "Description": "An archive traversal flaw was found in all ansible-engine versions 2.9.x prior to 2.9.7, when running ansible-galaxy collection install. When extracting a collection .tar.gz file, the directory is created without sanitizing the filename. An attacker could take advantage to overwrite any file within the system.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10691",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.2
+            }
+          },
+          "PublishedDate": "2020-04-30T16:23:36.000Z",
+          "LastModifiedDate": "2024-08-04T11:06:11.130Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-14864",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.15",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Inclusion of Sensitive Information in Log Files and Improper Output Neutralization for Logs in Ansible",
+          "Description": "Inclusion of Sensitive Information in Log Files and Improper Output Neutralization for Logs in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-14864",
+          "CweIDs": [
+            "CWE-117",
+            "CWE-532"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2020-01-02T14:23:56.000Z",
+          "LastModifiedDate": "2024-08-05T00:26:39.116Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-3620",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.9.27",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Ansible discloses sensitive information in traceback error message",
+          "Description": "Ansible discloses sensitive information in traceback error message",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3620",
+          "CweIDs": [
+            "CWE-209"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2022-03-03T18:23:38.000Z",
+          "LastModifiedDate": "2025-02-13T16:28:25.255Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-20228",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.10.6rc1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Ansible Exposes Sensitive Information",
+          "Description": "A flaw was found in the Ansible Engine 2.9.18, where sensitive info is not masked by default and is not protected by the no_log feature when using the sub-option feature of the basic.py module. This flaw allows an attacker to obtain sensitive information. The highest threat from this vulnerability is to confidentiality.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-20228",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-04-29T15:34:08.000Z",
+          "LastModifiedDate": "2024-08-03T17:30:07.863Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10685",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.17",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Exposure of Resource to Wrong Sphere and Insecure Temporary File in Ansible",
+          "Description": "Exposure of Resource to Wrong Sphere and Insecure Temporary File in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10685",
+          "CweIDs": [
+            "CWE-459"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2020-05-11T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-04T11:06:10.628Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-14330",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.10.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Improper Output Neutralization and Improper Encoding or Escaping of Output for Logs in ansible",
+          "Description": "Improper Output Neutralization and Improper Encoding or Escaping of Output for Logs in ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-14330",
+          "CweIDs": [
+            "CWE-532"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2020-09-11T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-04T12:39:36.412Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1753",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.18",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Insertion of Sensitive Information into Log File, Invocation of Process Using Visible Sensitive Information, and \tExposu",
+          "Description": "Insertion of Sensitive Information into Log File, Invocation of Process Using Visible Sensitive Information, and \tExposure of Sensitive Information to an Unauthorized Actor in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1753",
+          "CweIDs": [
+            "CWE-200",
+            "CWE-214",
+            "CWE-532"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2020-03-16T14:37:21.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.868Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1737",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.8.9",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Path Traversal in Ansible",
+          "Description": "A flaw was found in Ansible 2.7.17 and prior, 2.8.9 and prior, and 2.9.6 and prior when using the Extract-Zip function from the win_unzip module as the extracted file(s) are not checked if they belong to the destination folder. An attacker could take advantage of this flaw by crafting an archive anywhere in the file system, using a path traversal. This issue is fixed in 2.10.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1737",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.8
+            }
+          },
+          "PublishedDate": "2020-03-09T15:11:38.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.898Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-20191",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.9.18rc1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Insertion of Sensitive Information into Log File in ansible",
+          "Description": "A flaw was found in ansible. Credentials, such as secrets, are being disclosed in console log by default and not protected by no_log feature when using those modules. An attacker can take advantage of this information to steal those credentials. The highest threat from this vulnerability is to data confidentiality. Versions before ansible 2.9.18 are affected.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-20191",
+          "CweIDs": [
+            "CWE-532"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2021-05-26T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T17:30:07.571Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-14010",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "12.2.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Ansible Community General Collection is vulnerable to exposure of sensitive information",
+          "Description": "Ansible Community General Collection is vulnerable to exposure of sensitive information",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-14010",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2025-12-04T09:51:55.868Z",
+          "LastModifiedDate": "2026-05-06T16:49:09.459Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1739",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.17",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Exposure of Sensitive Information to an Unauthorized Actor in Ansible",
+          "Description": "Exposure of Sensitive Information to an Unauthorized Actor in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1739",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.9
+            }
+          },
+          "PublishedDate": "2020-03-12T17:47:19.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.852Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-3697",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "7.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Ansible leaks password to logs",
+          "Description": "A flaw was found in Ansible in the amazon.aws collection when using the tower_callback parameter from the amazon.aws.ec2_instance module. This flaw allows an attacker to take advantage of this issue as the module is handling the parameter insecurely, leading to the password leaking in the logs.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-3697",
+          "CweIDs": [
+            "CWE-233"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-10-28T00:00:00.000Z",
+          "LastModifiedDate": "2025-02-13T16:32:52.283Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-25635",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.10.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Ansible does not collect garbage after playbook run",
+          "Description": "A flaw was found in Ansible Base when using the aws_ssm connection plugin as garbage collector is not happening after playbook run is completed. Files would remain in the bucket exposing the data. This issue affects directly data confidentiality.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-25635",
+          "CweIDs": [
+            "CWE-212"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          },
+          "PublishedDate": "2020-10-05T13:23:33.000Z",
+          "LastModifiedDate": "2024-08-04T15:40:36.458Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1738",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "LOW",
+          "Title": "Argument Injection in Ansible",
+          "Description": "A flaw was found in Ansible Engine when the module package or service is used and the parameter 'use' is not specified. If a previous task is executed with a malicious user, the module sent can be selected by the attacker using the ansible facts file. All versions in 2.7.x, 2.8.x and 2.9.x branches are believed to be vulnerable.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1738",
+          "CweIDs": [
+            "CWE-88"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.9
+            }
+          },
+          "PublishedDate": "2020-03-16T15:08:03.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:31.069Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-20180",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.8.19",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Insertion of Sensitive Information into Log File in ansible",
+          "Description": "A flaw was found in ansible module where credentials are disclosed in the console log by default and not protected by the security feature when using the bitbucket_pipeline_variable module. This flaw allows an attacker to steal bitbucket_pipeline credentials. The highest threat from this vulnerability is to confidentiality.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-20180",
+          "CweIDs": [
+            "CWE-532"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2022-03-16T14:12:30.000Z",
+          "LastModifiedDate": "2024-08-03T17:30:07.435Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-14905",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.16",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Externally Controlled Reference to a Resource in Another Sphere, Improper Input Validation, and External Control of File",
+          "Description": "Externally Controlled Reference to a Resource in Another Sphere, Improper Input Validation, and External Control of File Name or Path in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-14905",
+          "CweIDs": [
+            "CWE-20",
+            "CWE-73"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.6
+            }
+          },
+          "PublishedDate": "2020-03-31T16:20:41.000Z",
+          "LastModifiedDate": "2024-08-05T00:34:52.317Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1733",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.17",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Ansible vulnerable to Exposure of Resource to Wrong Sphere and Insecure Temporary File",
+          "Description": "Ansible vulnerable to Exposure of Resource to Wrong Sphere and Insecure Temporary File",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1733",
+          "CweIDs": [
+            "CWE-377"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          },
+          "PublishedDate": "2020-03-11T18:47:40.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.850Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1735",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.18",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Path Traversal in Ansible",
+          "Description": "A flaw was found in the Ansible Engine when the fetch module is used. An attacker could intercept the module, inject a new path, and then choose a new destination path on the controller node. All versions in 2.7.x, 2.8.x and 2.9.x branches are believed to be vulnerable.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1735",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.6
+            }
+          },
+          "PublishedDate": "2020-03-16T15:05:04.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.837Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-14904",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.16",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "OS Command Injection and Improper Input Validation in ansible",
+          "Description": "OS Command Injection and Improper Input Validation in ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-14904",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.3
+            }
+          },
+          "PublishedDate": "2020-08-25T23:21:47.000Z",
+          "LastModifiedDate": "2024-08-05T00:26:39.194Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1734",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.10.0rc1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "OS Command Injection in ansible",
+          "Description": "A flaw was found in the pipe lookup plugin of ansible. Arbitrary commands can be run, when the pipe lookup plugin uses subprocess.Popen() with shell=True, by overwriting ansible facts and the variable is not escaped by quote plugin. An attacker could take advantage and run arbitrary commands by overwriting the ansible facts.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1734",
+          "CweIDs": [
+            "CWE-78"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.4
+            }
+          },
+          "PublishedDate": "2020-03-03T21:23:15.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.815Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1746",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.8.11",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Exposure of Sensitive Information to an Unauthorized Actor in ansible",
+          "Description": "Exposure of Sensitive Information to an Unauthorized Actor in ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1746",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          },
+          "PublishedDate": "2020-05-12T17:30:47.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:31.070Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-14332",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.8.14",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Insertion of Sensitive Information into Log File and Improper Output Neutralization for Logs in ansible",
+          "Description": "Insertion of Sensitive Information into Log File and Improper Output Neutralization for Logs in ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-14332",
+          "CweIDs": [
+            "CWE-117"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2020-09-11T17:59:30.000Z",
+          "LastModifiedDate": "2024-08-04T12:39:36.318Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-5115",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "8.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Ansible symlink attack vulnerability",
+          "Description": "An absolute path traversal attack exists in the Ansible automation platform. This flaw allows an attacker to craft a malicious Ansible role and make the victim execute the role. A symlink can be used to overwrite a file outside of the extraction path.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-5115",
+          "CweIDs": [
+            "CWE-36"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2023-12-18T13:43:07.791Z",
+          "LastModifiedDate": "2025-11-20T17:29:54.523Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-14365",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.8.15",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Improper Verification of Cryptographic Signature in ansible",
+          "Description": "A flaw was found in the Ansible Engine, in ansible-engine 2.8.x before 2.8.15 and ansible-engine 2.9.x before 2.9.13, when installing packages using the dnf module. GPG signatures are ignored during installation even when disable_gpg_check is set to False, which is the default behavior. This flaw leads to malicious packages being installed on the system and arbitrary code executed via package installation scripts. The highest threat from this vulnerability is to integrity and system availability",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-14365",
+          "CweIDs": [
+            "CWE-347"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2020-09-23T12:25:47.000Z",
+          "LastModifiedDate": "2024-08-04T12:46:33.762Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10684",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.17",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Code Injection, Race Condition, and Execution with Unnecessary Privileges in Ansible",
+          "Description": "Code Injection, Race Condition, and Execution with Unnecessary Privileges in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10684",
+          "CweIDs": [
+            "CWE-94",
+            "CWE-862",
+            "CWE-362"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2020-03-24T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-04T11:06:10.659Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10729",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.9.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Insufficiently random values in Ansible",
+          "Description": "A flaw was found in the use of insufficiently random values in Ansible. Two random password lookups of the same length generate the equal value as the template caching action for the same file since no re-evaluation happens. The highest threat from this vulnerability would be that all passwords are exposed at once for the file. This flaw affects Ansible Engine versions before 2.9.6.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10729",
+          "CweIDs": [
+            "CWE-330"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          },
+          "PublishedDate": "2021-05-27T18:46:12.000Z",
+          "LastModifiedDate": "2024-08-04T11:14:14.897Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1740",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.17",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Exposure of Sensitive Information to an Unauthorized Actor and Insecure Temporary File in Ansible",
+          "Description": "Exposure of Sensitive Information to an Unauthorized Actor and Insecure Temporary File in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1740",
+          "CweIDs": [
+            "CWE-377"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.7
+            }
+          },
+          "PublishedDate": "2020-03-16T15:07:11.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.903Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-10744",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.10.0rc1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Exposure of Resource to Wrong Sphere and Insecure Temporary File in Ansible",
+          "Description": "Exposure of Resource to Wrong Sphere and Insecure Temporary File in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-10744",
+          "CweIDs": [
+            "CWE-377"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          },
+          "PublishedDate": "2020-05-15T13:44:33.000Z",
+          "LastModifiedDate": "2024-08-04T11:14:15.623Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-20178",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.9.18",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Insertion of Sensitive Information into Log File in ansible",
+          "Description": "A flaw was found in ansible module where credentials are disclosed in the console log by default and not protected by the security feature when using the bitbucket_pipeline_variable module. This flaw allows an attacker to steal bitbucket_pipeline credentials. The highest threat from this vulnerability is to confidentiality.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-20178",
+          "CweIDs": [
+            "CWE-532"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2021-05-26T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T17:30:07.440Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1736",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "LOW",
+          "Title": "Incorrect Permission Assignment for Critical Resource in Ansible",
+          "Description": "Incorrect Permission Assignment for Critical Resource in Ansible",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1736",
+          "CweIDs": [
+            "CWE-732"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.3
+            }
+          },
+          "PublishedDate": "2020-03-16T15:03:52.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.890Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2020-179",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.15",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2020-180",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "2.7.15",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2020-221",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2021-125",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-3533",
+          "PkgName": "ansible",
+          "InstalledVersion": "2.9.0",
+          "FixedVersion": "3.0.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3533",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "ansible@2.9.0",
+          "Name": "ansible",
+          "Version": "2.9.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 36,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 8,
+      "MEDIUM": 20,
+      "LOW": 3,
+      "UNKNOWN": 5
+    },
+    "ManualReview": []
+  }
+}

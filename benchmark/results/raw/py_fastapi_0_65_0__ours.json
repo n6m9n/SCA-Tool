@@ -1,0 +1,81 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:45.616380+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_fastapi_0_65_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2021-32677",
+          "PkgName": "fastapi",
+          "InstalledVersion": "0.65.0",
+          "FixedVersion": "0.65.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Cross-Site Request Forgery (CSRF) in FastAPI",
+          "Description": "FastAPI is a web framework for building APIs with Python 3.6+ based on standard Python type hints. FastAPI versions lower than 0.65.2 that used cookies for authentication in path operations that received JSON payloads sent by browsers were vulnerable to a Cross-Site Request Forgery (CSRF) attack. In versions lower than 0.65.2, FastAPI would try to read the request payload as JSON even if the content-type header sent was not set to application/json or a compatible JSON media type (e.g. applicatio",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-32677",
+          "CweIDs": [
+            "CWE-352"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2021-06-09T17:30:12.000Z",
+          "LastModifiedDate": "2024-08-03T23:25:31.094Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-24762",
+          "PkgName": "fastapi",
+          "InstalledVersion": "0.65.0",
+          "FixedVersion": "0.109.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Duplicate Advisory: FastAPI Content-Type Header ReDoS",
+          "Description": "`python-multipart` is a streaming multipart parser for Python. When using form data, `python-multipart` uses a Regular Expression to parse the HTTP `Content-Type` header, including options. An attacker could send a custom-made `Content-Type` option that is very difficult for the RegEx to process, consuming CPU resources and stalling indefinitely (minutes or more) while holding the main event loop. This means that process can't handle any more requests, leading to regular expression denial of ser",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-24762",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-02-05T14:33:06.481Z",
+          "LastModifiedDate": "2025-05-09T16:32:50.015Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "fastapi@0.65.0",
+          "Name": "fastapi",
+          "Version": "0.65.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 2,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 2,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

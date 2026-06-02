@@ -1,0 +1,378 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:03.472342+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_scrapy_1_6_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-23j4-mw76-5v7h",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Scrapy allows redirect following in protocols other than HTTP",
+          "Description": "Scrapy allows redirect following in protocols other than HTTP",
+          "PrimaryURL": "https://github.com/advisories/GHSA-23j4-mw76-5v7h",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-6176",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.13.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Scrapy is vulnerable to a denial of service (DoS) attack due to flaws in brotli decompression implementation",
+          "Description": "Scrapy is vulnerable to a denial of service (DoS) attack due to flaws in brotli decompression implementation",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-6176",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2025-10-31T00:00:21.219Z",
+          "LastModifiedDate": "2025-10-31T16:21:32.237Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-4q82-j5c2-g2c5",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Duplicate Advisory: Scrapy authorization header leakage on cross-domain redirect",
+          "Description": "Duplicate Advisory: Scrapy authorization header leakage on cross-domain redirect",
+          "PrimaryURL": "https://github.com/advisories/GHSA-4q82-j5c2-g2c5",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-1968",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Scrapy leaks the authorization header on same-domain but cross-origin redirects",
+          "Description": "Scrapy leaks the authorization header on same-domain but cross-origin redirects",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-1968",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "PublishedDate": "2024-05-20T08:03:43.129Z",
+          "LastModifiedDate": "2024-08-01T18:56:22.474Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-7c9g-vj9m-8pm6",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Duplicate Advisory: ReDos vulnerability of XMLFeedSpider",
+          "Description": "Duplicate Advisory: ReDos vulnerability of XMLFeedSpider",
+          "PrimaryURL": "https://github.com/advisories/GHSA-7c9g-vj9m-8pm6",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-3572",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Scrapy decompression bomb vulnerability",
+          "Description": "The scrapy/scrapy project is vulnerable to XML External Entity (XXE) attacks due to the use of lxml.etree.fromstring for parsing untrusted XML data without proper validation. This vulnerability allows attackers to perform denial of service attacks, access local files, generate network connections, or circumvent firewalls by submitting specially crafted XML data. ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-3572",
+          "CweIDs": [
+            "CWE-409"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-04-16T00:00:14.499Z",
+          "LastModifiedDate": "2024-08-01T20:12:07.961Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-9x8m-2xpf-crp3",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "1.8.3",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Scrapy before 2",
+          "Description": "Scrapy before 2.6.2 and 1.8.3 vulnerable to one proxy sending credentials to another",
+          "PrimaryURL": "https://github.com/advisories/GHSA-9x8m-2xpf-crp3",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-1892",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Scrapy vulnerable to ReDoS via XMLFeedSpider",
+          "Description": "A Regular Expression Denial of Service (ReDoS) vulnerability exists in the XMLFeedSpider class of the scrapy/scrapy project, specifically in the parsing of XML content. By crafting malicious XML content that exploits inefficient regular expression complexity used in the parsing process, an attacker can cause a denial-of-service (DoS) condition. This vulnerability allows for the system to hang and consume significant resources, potentially rendering services that utilize Scrapy for XML processing",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-1892",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-02-28T00:00:14.092Z",
+          "LastModifiedDate": "2024-08-11T14:28:49.917Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-cg34-w3fm-82h3",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Duplicate Advisory: Scrapy leaks the authorization header on same-domain but cross-origin redirects ",
+          "Description": "Duplicate Advisory: Scrapy leaks the authorization header on same-domain but cross-origin redirects ",
+          "PrimaryURL": "https://github.com/advisories/GHSA-cg34-w3fm-82h3",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-0577",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "1.8.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Incorrect Authorization and Exposure of Sensitive Information to an Unauthorized Actor in scrapy",
+          "Description": "Incorrect Authorization and Exposure of Sensitive Information to an Unauthorized Actor in scrapy",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-0577",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2022-03-02T04:05:10.000Z",
+          "LastModifiedDate": "2024-08-02T23:32:46.259Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-3574",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Scrapy authorization header leakage on cross-domain redirect",
+          "Description": "Scrapy authorization header leakage on cross-domain redirect",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-3574",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-04-16T00:00:15.109Z",
+          "LastModifiedDate": "2024-08-01T20:12:08.239Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-cwxj-rr6w-m6w7",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.14.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Scrapy: Arbitrary Module Import via Referrer-Policy Header in RefererMiddleware",
+          "Description": "Scrapy: Arbitrary Module Import via Referrer-Policy Header in RefererMiddleware",
+          "PrimaryURL": "https://github.com/advisories/GHSA-cwxj-rr6w-m6w7",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-14158",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "Scrapy denial of service vulnerability",
+          "Description": "Scrapy 1.4 allows remote attackers to cause a denial of service (memory consumption) via large files because arbitrarily many files are read into memory, which is especially problematic if the files are then individually written in a separate thread to a slow storage resource, as demonstrated by interaction between dataReceived (in core/downloader/handlers/http11.py) and S3FilesStore.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-14158",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2017-09-05T17:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T19:20:41.277Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-jm3v-qxmh-hxwv",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Scrapy's redirects ignoring scheme-specific proxy settings",
+          "Description": "Scrapy's redirects ignoring scheme-specific proxy settings",
+          "PrimaryURL": "https://github.com/advisories/GHSA-jm3v-qxmh-hxwv",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.3
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-41125",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "1.8.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Scrapy HTTP authentication credentials potentially leaked to target websites ",
+          "Description": "Scrapy HTTP authentication credentials potentially leaked to target websites ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-41125",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.7
+            }
+          },
+          "PublishedDate": "2021-10-06T17:15:13.000Z",
+          "LastModifiedDate": "2024-08-04T02:59:31.432Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-mfjm-vh54-3f96",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "1.8.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Scrapy cookie-setting is not restricted based on the public suffix list",
+          "Description": "Scrapy cookie-setting is not restricted based on the public suffix list",
+          "PrimaryURL": "https://github.com/advisories/GHSA-mfjm-vh54-3f96",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-rmqv-7v3j-mr7p",
+          "PkgName": "scrapy",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "2.11.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Duplicate Advisory: Scrapy decompression bomb vulnerability",
+          "Description": "Duplicate Advisory: Scrapy decompression bomb vulnerability",
+          "PrimaryURL": "https://github.com/advisories/GHSA-rmqv-7v3j-mr7p",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "scrapy@1.6.0",
+          "Name": "scrapy",
+          "Version": "1.6.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 17,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 10,
+      "MEDIUM": 5,
+      "LOW": 0,
+      "UNKNOWN": 2
+    },
+    "ManualReview": []
+  }
+}

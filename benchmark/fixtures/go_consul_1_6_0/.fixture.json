@@ -1,0 +1,7 @@
+{
+  "label": "go_consul_1_6_0",
+  "name": "github.com/hashicorp/consul",
+  "version": "v1.6.0",
+  "ecosystem": "go",
+  "clean": false
+}

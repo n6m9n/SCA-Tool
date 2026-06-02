@@ -1,0 +1,300 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:25.604717+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_nltk_3_4_5",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2021-3828",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.6.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "NLTK Vulnerable to REDoS",
+          "Description": "nltk is vulnerable to Inefficient Regular Expression Complexity",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3828",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-09-27T12:25:30.000Z",
+          "LastModifiedDate": "2024-08-03T17:09:09.516Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33236",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "NLTK has a Downloader Path Traversal Vulnerability (AFO) - Arbitrary File Overwrite",
+          "Description": "NLTK has a Downloader Path Traversal Vulnerability (AFO) - Arbitrary File Overwrite",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33236",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2026-03-20T22:47:10.308Z",
+          "LastModifiedDate": "2026-03-23T16:46:42.554Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-0847",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "NLTK has a Path Traversal issue",
+          "Description": "A vulnerability in NLTK versions up to and including 3.9.2 allows arbitrary file read via path traversal in multiple CorpusReader classes, including WordListCorpusReader, TaggedCorpusReader, and BracketParseCorpusReader. These classes fail to properly sanitize or validate file paths, enabling attackers to traverse directories and access sensitive files on the server. This issue is particularly critical in scenarios where user-controlled file inputs are processed, such as in machine learning APIs",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-0847",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.6
+            }
+          },
+          "PublishedDate": "2026-03-04T18:25:30.240Z",
+          "LastModifiedDate": "2026-03-04T18:49:55.238Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-14009",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.9.3",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "NLTK has a Zip Slip Vulnerability",
+          "Description": "A critical vulnerability exists in the NLTK downloader component of nltk/nltk, affecting all versions. The _unzip_iter function in nltk/downloader.py uses zipfile.extractall() without performing path validation or security checks. This allows attackers to craft malicious zip packages that, when downloaded and extracted by NLTK, can execute arbitrary code. The vulnerability arises because NLTK assumes all downloaded packages are trusted and extracts them without validation. If a malicious package",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-14009",
+          "CweIDs": [
+            "CWE-94"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 10.0
+            }
+          },
+          "PublishedDate": "2026-02-18T17:45:17.573Z",
+          "LastModifiedDate": "2026-02-26T14:44:16.118Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-39705",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.9",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "ntlk unsafe deserialization vulnerability",
+          "Description": "NLTK through 3.8.1 allows remote code execution if untrusted packages have pickled Python code, and the integrated data package download functionality is used. This affects, for example, averaged_perceptron_tagger and punkt.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-39705",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-06-27T00:00:00.000Z",
+          "LastModifiedDate": "2024-09-15T19:27:36.034Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-43854",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.6.6",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Inefficient Regular Expression Complexity in nltk (word_tokenize, sent_tokenize)",
+          "Description": "Inefficient Regular Expression Complexity in nltk (word_tokenize, sent_tokenize)",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-43854",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-12-23T17:55:11.000Z",
+          "LastModifiedDate": "2024-08-04T04:10:16.281Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33230",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.9.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in nltk",
+          "Description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in nltk",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33230",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2026-03-20T22:43:39.621Z",
+          "LastModifiedDate": "2026-03-24T02:07:12.001Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-0846",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.9.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "NLTK has Arbitrary File Read via Absolute Path Input in nltk",
+          "Description": "NLTK has Arbitrary File Read via Absolute Path Input in nltk.util.filestring()",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-0846",
+          "CweIDs": [
+            "CWE-36"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.6
+            }
+          },
+          "PublishedDate": "2026-03-09T19:19:09.464Z",
+          "LastModifiedDate": "2026-03-12T14:48:25.181Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33231",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.9.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Unauthenticated remote shutdown in nltk",
+          "Description": "NLTK (Natural Language Toolkit) is a suite of open source Python modules, data sets, and tutorials supporting research and development in Natural Language Processing. In versions 3.9.3 and prior, `nltk.app.wordnet_app` allows unauthenticated remote shutdown of the local WordNet Browser HTTP server when it is started in its default mode. A simple `GET /SHUTDOWN%20THE%20SERVER` request causes the process to terminate immediately via `os._exit(0)`, resulting in a denial of service. Commit bbaae83db",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33231",
+          "CweIDs": [
+            "CWE-306"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-03-20T22:45:40.784Z",
+          "LastModifiedDate": "2026-03-25T13:43:45.724Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-rf74-v2fm-23pw",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "Natural Language Toolkit (NLTK) has unbounded recursion in JSONTaggedDecoder",
+          "Description": "Natural Language Toolkit (NLTK) has unbounded recursion in JSONTaggedDecoder.decode_obj() may cause DoS",
+          "PrimaryURL": "https://github.com/advisories/GHSA-rf74-v2fm-23pw",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-3842",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.6.6",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "NLTK Vulnerable to REDoS",
+          "Description": "nltk is vulnerable to Inefficient Regular Expression Complexity",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3842",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-01-04T14:50:09.000Z",
+          "LastModifiedDate": "2024-08-03T17:09:09.531Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-0848",
+          "PkgName": "nltk",
+          "InstalledVersion": "3.4.5",
+          "FixedVersion": "3.9.3",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "NLTK versions <=3",
+          "Description": "NLTK versions <=3.9.2 are vulnerable to arbitrary code execution due to improper input validation in the StanfordSegmenter module. The module dynamically loads external Java .jar files without verification or sandboxing. An attacker can supply or replace the JAR file, enabling the execution of arbitrary Java bytecode at import time. This vulnerability can be exploited through methods such as model poisoning, MITM attacks, or dependency poisoning, leading to remote code execution. The issue arise",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-0848",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 10.0
+            }
+          },
+          "PublishedDate": "2026-03-05T20:48:05.364Z",
+          "LastModifiedDate": "2026-03-06T16:31:01.105Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "nltk@3.4.5",
+          "Name": "nltk",
+          "Version": "3.4.5"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 12,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 2,
+      "HIGH": 8,
+      "MEDIUM": 1,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

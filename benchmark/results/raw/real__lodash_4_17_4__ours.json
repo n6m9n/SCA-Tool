@@ -1,0 +1,4993 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:18:19.200716+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/lodash_4_17_4",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "yarn.lock",
+      "Class": "lang-pkgs",
+      "Type": "yarn",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-7fhm-mqm4-2wp7",
+          "PkgName": "acorn",
+          "InstalledVersion": "3.3.0",
+          "FixedVersion": "5.7.4",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Withdrawn: ESLint dependencies are vulnerable (ReDoS and Prototype Pollution)",
+          "Description": "Withdrawn: ESLint dependencies are vulnerable (ReDoS and Prototype Pollution)",
+          "PrimaryURL": "https://github.com/advisories/GHSA-7fhm-mqm4-2wp7",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-45133",
+          "PkgName": "babel-traverse",
+          "InstalledVersion": "6.21.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "CRITICAL",
+          "Title": "Babel vulnerable to arbitrary code execution when compiling specifically crafted malicious code",
+          "Description": "Babel vulnerable to arbitrary code execution when compiling specifically crafted malicious code",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-45133",
+          "CweIDs": [
+            "CWE-184"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.3
+            }
+          },
+          "PublishedDate": "2023-10-12T16:17:08.624Z",
+          "LastModifiedDate": "2025-02-13T17:13:48.413Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-8244",
+          "PkgName": "bl",
+          "InstalledVersion": "0.9.5",
+          "FixedVersion": "1.2.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Remote Memory Exposure in bl",
+          "Description": "A buffer over-read vulnerability exists in bl <4.0.3, <3.0.1, <2.2.1, and <1.2.3 which could allow an attacker to supply user input (even typed) that if it ends up in consume() argument and can become negative, the BufferList state can be corrupted, tricking it into exposing uninitialized memory via regular .slice() calls.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-8244",
+          "CweIDs": [
+            "CWE-126"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2020-08-30T13:43:55.000Z",
+          "LastModifiedDate": "2024-08-04T09:56:28.050Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-18077",
+          "PkgName": "brace-expansion",
+          "InstalledVersion": "1.1.6",
+          "FixedVersion": "1.1.7",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "ReDoS in brace-expansion",
+          "Description": "index.js in brace-expansion before 1.1.7 is vulnerable to Regular Expression Denial of Service (ReDoS) attacks, as demonstrated by an expand argument containing many comma characters.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-18077",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2018-01-27T12:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T00:56:19.603Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33750",
+          "PkgName": "brace-expansion",
+          "InstalledVersion": "1.1.6",
+          "FixedVersion": "5.0.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+          "Description": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33750",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2026-03-27T14:04:52.297Z",
+          "LastModifiedDate": "2026-03-27T14:48:06.779Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-5889",
+          "PkgName": "brace-expansion",
+          "InstalledVersion": "1.1.6",
+          "FixedVersion": "2.0.2",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "brace-expansion Regular Expression Denial of Service vulnerability",
+          "Description": "brace-expansion Regular Expression Denial of Service vulnerability",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-5889",
+          "CweIDs": [
+            "CWE-1333",
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.1
+            }
+          },
+          "PublishedDate": "2025-06-09T18:16:01.889Z",
+          "LastModifiedDate": "2025-06-11T10:39:58.114Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-g95f-p29q-9xw4",
+          "PkgName": "braces",
+          "InstalledVersion": "1.8.5",
+          "FixedVersion": "2.3.1",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Duplicate Advisory: Regular Expression Denial of Service in braces",
+          "Description": "Duplicate Advisory: Regular Expression Denial of Service in braces",
+          "PrimaryURL": "https://github.com/advisories/GHSA-g95f-p29q-9xw4",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.7
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-4068",
+          "PkgName": "braces",
+          "InstalledVersion": "1.8.5",
+          "FixedVersion": "3.0.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Uncontrolled resource consumption in braces",
+          "Description": "The NPM package `braces`, versions prior to 3.0.3, fails to limit the number of characters it can handle, which could lead to Memory Exhaustion. In `lib/parse.js,` if a malicious user sends \"imbalanced braces\" as input, the parsing will enter a loop, which will cause the program to start allocating heap memory without freeing it at any moment of the loop. Eventually, the JavaScript heap limit is reached, and the program will crash.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-4068",
+          "CweIDs": [
+            "CWE-1050"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-05-13T10:06:38.152Z",
+          "LastModifiedDate": "2024-11-06T13:10:11.179Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-21538",
+          "PkgName": "cross-spawn",
+          "InstalledVersion": "5.0.1",
+          "FixedVersion": "7.0.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Regular Expression Denial of Service (ReDoS) in cross-spawn",
+          "Description": "Versions of the package cross-spawn before 6.0.6, from 7.0.0 and before 7.0.5 are vulnerable to Regular Expression Denial of Service (ReDoS) due to improper input sanitization. An attacker can increase the CPU usage and crash the program by crafting a very large and well crafted string.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-21538",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-11-08T05:00:04.695Z",
+          "LastModifiedDate": "2025-05-20T14:38:35.942Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-21222",
+          "PkgName": "css-what",
+          "InstalledVersion": "2.1.0",
+          "FixedVersion": "2.1.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "css-what vulnerable to ReDoS due to use of insecure regular expression",
+          "Description": "css-what vulnerable to ReDoS due to use of insecure regular expression",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-21222",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-09-30T05:05:11.059Z",
+          "LastModifiedDate": "2025-05-20T16:04:07.202Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-20165",
+          "PkgName": "debug",
+          "InstalledVersion": "2.5.1",
+          "FixedVersion": "3.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "debug Inefficient Regular Expression Complexity vulnerability",
+          "Description": "debug Inefficient Regular Expression Complexity vulnerability",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-20165",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-01-09T09:33:18.561Z",
+          "LastModifiedDate": "2024-08-05T21:45:26.031Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-16137",
+          "PkgName": "debug",
+          "InstalledVersion": "2.5.1",
+          "FixedVersion": "2.6.9",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Regular Expression Denial of Service in debug",
+          "Description": "The debug module is vulnerable to regular expression denial of service when untrusted user input is passed into the o formatter. It takes around 50k characters to block for 2 seconds making this a low severity issue.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-16137",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.7
+            }
+          },
+          "PublishedDate": "2018-06-07T02:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T19:00:36.638Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-3750",
+          "PkgName": "deep-extend",
+          "InstalledVersion": "0.4.1",
+          "FixedVersion": "0.5.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype Pollution in deep-extend",
+          "Description": "The utilities function in all versions <= 0.5.0 of the deep-extend node module can be tricked into modifying the prototype of Object when the attacker can control part of the structure passed to this function. This can let an attacker add or modify existing properties that will exist on all objects.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-3750",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2018-07-03T21:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T02:05:32.183Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2010-2273",
+          "PkgName": "dojo",
+          "InstalledVersion": "1.12.1",
+          "FixedVersion": "1.13.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Cross-Site Scripting in dojo",
+          "Description": "Multiple cross-site scripting (XSS) vulnerabilities in Dojo 1.0.x before 1.0.3, 1.1.x before 1.1.2, 1.2.x before 1.2.4, 1.3.x before 1.3.3, and 1.4.x before 1.4.2 allow remote attackers to inject arbitrary web script or HTML via unspecified vectors, possibly related to dojo/resources/iframe_history.html, dojox/av/FLAudio.js, dojox/av/FLVideo.js, dojox/av/resources/audio.swf, dojox/av/resources/video.swf, util/buildscripts/jslib/build.js, and util/buildscripts/jslib/buildUtil.js, as demonstrated ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2010-2273",
+          "CweIDs": [],
+          "PublishedDate": "2010-06-14T19:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T16:28:07.132Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-5258",
+          "PkgName": "dojo",
+          "InstalledVersion": "1.12.1",
+          "FixedVersion": "1.11.10",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype pollution in dojo",
+          "Description": "In affected versions of dojo (NPM package), the deepCopy method is vulnerable to Prototype Pollution. Prototype Pollution refers to the ability to inject properties into existing JavaScript language construct prototypes, such as objects. An attacker manipulates these attributes to overwrite, or pollute, a JavaScript application object prototype of the base object by injecting other values. This has been patched in versions 1.12.8, 1.13.7, 1.14.6, 1.15.3 and 1.16.2",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-5258",
+          "CweIDs": [
+            "CWE-94"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.7
+            }
+          },
+          "PublishedDate": "2020-03-10T17:50:20.000Z",
+          "LastModifiedDate": "2024-08-04T08:22:09.130Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23450",
+          "PkgName": "dojo",
+          "InstalledVersion": "1.12.1",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in dojo",
+          "Description": "All versions of package dojo are vulnerable to Prototype Pollution via the setObject function.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23450",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-12-17T20:05:19.155Z",
+          "LastModifiedDate": "2024-09-16T20:53:01.107Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-9q64-mpxx-87fg",
+          "PkgName": "ecstatic",
+          "InstalledVersion": "2.1.0",
+          "FixedVersion": "2.2.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Open Redirect in ecstatic",
+          "Description": "Open Redirect in ecstatic",
+          "PrimaryURL": "https://github.com/advisories/GHSA-9q64-mpxx-87fg",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-10775",
+          "PkgName": "ecstatic",
+          "InstalledVersion": "2.1.0",
+          "FixedVersion": "4.1.3",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Denial of Service in ecstatic",
+          "Description": "ecstatic have a denial of service vulnerability. Successful exploitation could lead to crash of an application.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-10775",
+          "CweIDs": [],
+          "PublishedDate": "2020-01-02T14:51:29.000Z",
+          "LastModifiedDate": "2024-08-04T22:32:01.651Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-x4rf-4mqf-cm8w",
+          "PkgName": "ecstatic",
+          "InstalledVersion": "2.1.0",
+          "FixedVersion": "2.2.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Open Redirect in ecstatic",
+          "Description": "Open Redirect in ecstatic",
+          "PrimaryURL": "https://github.com/advisories/GHSA-x4rf-4mqf-cm8w",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-16492",
+          "PkgName": "extend",
+          "InstalledVersion": "3.0.0",
+          "FixedVersion": "3.0.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Prototype Pollution in extend",
+          "Description": "A prototype pollution vulnerability was found in module extend <2.0.2, ~<3.0.2 that allows an attacker to inject arbitrary properties onto Object.prototype.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-16492",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "PublishedDate": "2019-02-01T18:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T10:24:32.840Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-7783",
+          "PkgName": "form-data",
+          "InstalledVersion": "0.1.4",
+          "FixedVersion": "2.5.4",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "form-data uses unsafe random function in form-data for choosing boundary",
+          "Description": "form-data uses unsafe random function in form-data for choosing boundary",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-7783",
+          "CweIDs": [
+            "CWE-330"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.4
+            }
+          },
+          "PublishedDate": "2025-07-18T16:34:44.889Z",
+          "LastModifiedDate": "2025-11-03T20:07:41.307Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-45311",
+          "PkgName": "fsevents",
+          "InstalledVersion": "1.0.15",
+          "FixedVersion": "1.2.11",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Code injection in fsevents",
+          "Description": "fsevents before 1.2.11 depends on the https://fsevents-binaries.s3-us-west-2.amazonaws.com URL, which might allow an adversary to execute arbitrary code if any JavaScript project (that depends on fsevents) distributes code that was obtained from that URL at a time when it was controlled by an adversary. NOTE: some sources feel that this means that no version is affected any longer, because the URL is not controlled by an adversary.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-45311",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2023-10-06T00:00:00.000Z",
+          "LastModifiedDate": "2024-11-26T21:45:11.260Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "MAL-2023-462",
+          "PkgName": "fsevents",
+          "InstalledVersion": "1.0.15",
+          "FixedVersion": "1.2.11",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Malicious code in fsevents (npm)",
+          "Description": "Malicious code in fsevents (npm)",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-13173",
+          "PkgName": "fstream",
+          "InstalledVersion": "1.0.10",
+          "FixedVersion": "1.0.12",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary File Overwrite in fstream",
+          "Description": "fstream before 1.0.12 is vulnerable to Arbitrary File Overwrite. Extracting tarballs containing a hardlink to a file that already exists in the system, and a file that matches the hardlink, will overwrite the system's file with the contents of the extracted file. The fstream.DirWriter() function is vulnerable.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-13173",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2019-07-02T19:26:05.000Z",
+          "LastModifiedDate": "2024-08-04T23:41:10.702Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-2cf5-4w76-r9qv",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "3.0.8",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary Code Execution in handlebars",
+          "Description": "Arbitrary Code Execution in handlebars",
+          "PrimaryURL": "https://github.com/advisories/GHSA-2cf5-4w76-r9qv",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.3
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33916",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.9",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Handlebars",
+          "Description": "Handlebars.js has Prototype Pollution Leading to XSS through Partial Template Injection",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33916",
+          "CweIDs": [
+            "CWE-79",
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.7
+            }
+          },
+          "PublishedDate": "2026-03-27T21:00:48.624Z",
+          "LastModifiedDate": "2026-03-30T15:41:36.977Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33937",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.9",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Handlebars",
+          "Description": "Handlebars.js has JavaScript Injection via AST Type Confusion",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33937",
+          "CweIDs": [
+            "CWE-843",
+            "CWE-94"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2026-03-27T21:03:46.748Z",
+          "LastModifiedDate": "2026-04-01T03:55:43.931Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-20920",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "3.0.8",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary Code Execution in Handlebars",
+          "Description": "Handlebars before 3.0.8 and 4.x before 4.5.3 is vulnerable to Arbitrary Code Execution. The lookup helper fails to properly validate templates, allowing attackers to submit templates that execute arbitrary JavaScript. This can be used to run arbitrary code on a server processing Handlebars templates or in a victim's browser (effectively serving as XSS).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-20920",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2020-09-30T12:30:56.000Z",
+          "LastModifiedDate": "2024-08-05T03:00:18.770Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33938",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.9",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Handlebars",
+          "Description": "Handlebars.js has JavaScript Injection via AST Type Confusion by tampering @partial-block",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33938",
+          "CweIDs": [
+            "CWE-94",
+            "CWE-843"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2026-03-27T21:05:42.485Z",
+          "LastModifiedDate": "2026-04-01T03:55:42.796Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-442j-39wm-28r2",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.9",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Handlebars",
+          "Description": "Handlebars.js has a Property Access Validation Bypass in container.lookup",
+          "PrimaryURL": "https://github.com/advisories/GHSA-442j-39wm-28r2",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.7
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-20922",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.4.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Regular Expression Denial of Service in Handlebars",
+          "Description": "Handlebars before 4.4.5 allows Regular Expression Denial of Service (ReDoS) because of eager matching. The parser may be forced into an endless loop while processing crafted templates. This may allow attackers to exhaust system resources.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-20922",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2020-09-30T12:30:22.000Z",
+          "LastModifiedDate": "2024-08-05T03:00:18.954Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-6r5x-hmgg-7h53",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.1.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Remote code execution in Handlebars",
+          "Description": "Remote code execution in Handlebars.js",
+          "PrimaryURL": "https://github.com/advisories/GHSA-6r5x-hmgg-7h53",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23383",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.7",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype Pollution in handlebars",
+          "Description": "The package handlebars before 4.7.7 are vulnerable to Prototype Pollution when selecting certain compiling options to compile templates coming from an untrusted source.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23383",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-05-04T08:35:21.209Z",
+          "LastModifiedDate": "2024-09-16T19:15:14.519Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33939",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.9",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Handlebars",
+          "Description": "Handlebars.js has Denial of Service via Malformed Decorator Syntax in Template Compilation",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33939",
+          "CweIDs": [
+            "CWE-754"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-03-27T21:08:24.664Z",
+          "LastModifiedDate": "2026-03-30T18:52:24.142Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23369",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.7",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Remote code execution in handlebars when compiling templates",
+          "Description": "Remote code execution in handlebars when compiling templates",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23369",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-04-12T13:10:28.403Z",
+          "LastModifiedDate": "2024-09-16T22:46:07.677Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-f52g-6jhx-586p",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.4.5",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Denial of Service in handlebars",
+          "Description": "Denial of Service in handlebars",
+          "PrimaryURL": "https://github.com/advisories/GHSA-f52g-6jhx-586p",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-g9r4-xpmj-mj65",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "3.0.8",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Prototype Pollution in handlebars",
+          "Description": "Prototype Pollution in handlebars",
+          "PrimaryURL": "https://github.com/advisories/GHSA-g9r4-xpmj-mj65",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-q2c6-c6pm-g3gh",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "3.0.8",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Arbitrary Code Execution in handlebars",
+          "Description": "Arbitrary Code Execution in handlebars",
+          "PrimaryURL": "https://github.com/advisories/GHSA-q2c6-c6pm-g3gh",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-q42p-pg8m-cqh6",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.1.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in handlebars",
+          "Description": "Prototype Pollution in handlebars",
+          "PrimaryURL": "https://github.com/advisories/GHSA-q42p-pg8m-cqh6",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.3
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-19919",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.3.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype Pollution in handlebars",
+          "Description": "Versions of handlebars prior to 4.3.0 are vulnerable to Prototype Pollution leading to Remote Code Execution. Templates may alter an Object's __proto__ and __defineGetter__ properties, which may allow an attacker to execute arbitrary code through crafted payloads.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-19919",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2019-12-20T22:50:39.000Z",
+          "LastModifiedDate": "2024-08-05T02:32:09.526Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33940",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.9",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Handlebars",
+          "Description": "Handlebars.js has JavaScript Injection via AST Type Confusion when passing an object as dynamic partial",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33940",
+          "CweIDs": [
+            "CWE-94",
+            "CWE-843"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2026-03-27T21:11:10.719Z",
+          "LastModifiedDate": "2026-04-01T03:55:41.422Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-33941",
+          "PkgName": "handlebars",
+          "InstalledVersion": "4.0.6",
+          "FixedVersion": "4.7.9",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Handlebars",
+          "Description": "Handlebars.js has JavaScript Injection in CLI Precompiler via Unescaped Names and Options",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-33941",
+          "CweIDs": [
+            "CWE-79",
+            "CWE-94",
+            "CWE-116"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2026-03-27T21:13:15.437Z",
+          "LastModifiedDate": "2026-04-01T03:55:37.742Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-29167",
+          "PkgName": "hawk",
+          "InstalledVersion": "3.1.3",
+          "FixedVersion": "9.0.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Uncontrolled Resource Consumption in Hawk",
+          "Description": "Hawk is an HTTP authentication scheme providing mechanisms for making authenticated HTTP requests with partial cryptographic verification of the request and response, covering the HTTP method, request URI, host, and optionally the request payload. Hawk used a regular expression to parse `Host` HTTP header (`Hawk.utils.parseHost()`), which was subject to regular expression DoS attack - meaning each added character in the attacker's input increases the computation time exponentially. `parseHost()`",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-29167",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.4
+            }
+          },
+          "PublishedDate": "2022-05-05T22:55:10.000Z",
+          "LastModifiedDate": "2025-04-23T18:30:44.456Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-36604",
+          "PkgName": "hoek",
+          "InstalledVersion": "0.9.1",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "hoek subject to prototype pollution via the clone function",
+          "Description": "hoek before 8.5.1 and 9.x before 9.0.3 allows prototype poisoning in the clone function.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-36604",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2022-09-23T05:28:11.000Z",
+          "LastModifiedDate": "2025-05-27T14:48:14.234Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-3728",
+          "PkgName": "hoek",
+          "InstalledVersion": "0.9.1",
+          "FixedVersion": "5.0.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in hoek",
+          "Description": "hoek node module before 4.2.0 and 5.0.x before 5.0.3 suffers from a Modification of Assumed-Immutable Data (MAID) vulnerability via 'merge' and 'applyToDefaults' functions, which allows a malicious user to modify the prototype of \"Object\" via __proto__, causing the addition or modification of an existing property that will exist on all objects.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-3728",
+          "CweIDs": [
+            "CWE-471"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2018-03-30T19:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T04:50:30.655Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23362",
+          "PkgName": "hosted-git-info",
+          "InstalledVersion": "2.1.5",
+          "FixedVersion": "2.8.9",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Regular Expression Denial of Service in hosted-git-info",
+          "Description": "The package hosted-git-info before 3.0.8 are vulnerable to Regular Expression Denial of Service (ReDoS) via regular expression shortcutMatch in the fromUrl function in index.js. The affected regular expression exhibits polynomial worst-case time complexity.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23362",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-03-23T16:20:14.854Z",
+          "LastModifiedDate": "2024-09-17T03:02:03.337Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-3820",
+          "PkgName": "i",
+          "InstalledVersion": "0.3.5",
+          "FixedVersion": "0.3.7",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "inflect vulnerable to Inefficient Regular Expression Complexity",
+          "Description": "inflect vulnerable to Inefficient Regular Expression Complexity",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3820",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-09-27T12:25:26.000Z",
+          "LastModifiedDate": "2024-08-03T17:09:09.527Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-7788",
+          "PkgName": "ini",
+          "InstalledVersion": "1.3.4",
+          "FixedVersion": "1.3.6",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "ini before 1",
+          "Description": "ini before 1.3.6 vulnerable to Prototype Pollution via ini.parse",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-7788",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.3
+            }
+          },
+          "PublishedDate": "2020-12-11T10:45:14.077Z",
+          "LastModifiedDate": "2024-09-16T23:41:44.616Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-1107",
+          "PkgName": "is-my-json-valid",
+          "InstalledVersion": "2.15.0",
+          "FixedVersion": "2.17.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Regular expression deinal of service (ReDoS) in is-my-json-valid",
+          "Description": "Regular expression deinal of service (ReDoS) in is-my-json-valid",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-1107",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-03-30T01:48:27.000Z",
+          "LastModifiedDate": "2024-08-05T03:51:48.538Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-4x7c-cx64-49w8",
+          "PkgName": "is-my-json-valid",
+          "InstalledVersion": "2.15.0",
+          "FixedVersion": "2.17.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Regular Expression Denial of Service in is-my-json-valid",
+          "Description": "Regular Expression Denial of Service in is-my-json-valid",
+          "PrimaryURL": "https://github.com/advisories/GHSA-4x7c-cx64-49w8",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-257q-pv89-v3xv",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.1.1",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Duplicate Advisory: jQuery Cross Site Scripting vulnerability",
+          "Description": "Duplicate Advisory: jQuery Cross Site Scripting vulnerability",
+          "PrimaryURL": "https://github.com/advisories/GHSA-257q-pv89-v3xv",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-11358",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.1.1",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "XSS in jQuery as used in Drupal, Backdrop CMS, and other products",
+          "Description": "XSS in jQuery as used in Drupal, Backdrop CMS, and other products",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-11358",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2019-04-19T00:00:00.000Z",
+          "LastModifiedDate": "2024-11-15T15:11:23.024Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-11022",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.1.1",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Potential XSS vulnerability in jQuery",
+          "Description": "In jQuery starting with 1.12.0 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.9
+            }
+          },
+          "PublishedDate": "2020-04-29T00:00:00.000Z",
+          "LastModifiedDate": "2026-04-13T13:53:08.239Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-11023",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.1.1",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Potential XSS vulnerability in jQuery",
+          "Description": "In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-11023",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.9
+            }
+          },
+          "PublishedDate": "2020-04-29T00:00:00.000Z",
+          "LastModifiedDate": "2025-10-21T23:35:45.230Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-wv67-q8rr-grjp",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.1.1",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Duplicate Advisory: Prototype Pollution in jquery",
+          "Description": "Duplicate Advisory: Prototype Pollution in jquery",
+          "PrimaryURL": "https://github.com/advisories/GHSA-wv67-q8rr-grjp",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2007-2379",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.1.1",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "The jQuery framework exchanges data using JavaScript Object Notation (JSON) without an associated protection scheme, whi",
+          "Description": "The jQuery framework exchanges data using JavaScript Object Notation (JSON) without an associated protection scheme, which allows remote attackers to obtain the data via a web page that retrieves the data through a URL in the SRC attribute of a SCRIPT element and captures the data using other JavaScript code, aka \"JavaScript Hijacking.\"",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2007-2379",
+          "CweIDs": [],
+          "PublishedDate": "2007-04-30T23:00:00.000Z",
+          "LastModifiedDate": "2024-08-07T13:33:29.050Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "GHSA-2pr6-76vf-7546",
+          "PkgName": "js-yaml",
+          "InstalledVersion": "3.4.6",
+          "FixedVersion": "3.13.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Denial of Service in js-yaml",
+          "Description": "Denial of Service in js-yaml",
+          "PrimaryURL": "https://github.com/advisories/GHSA-2pr6-76vf-7546",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-8j8c-7jfh-h6hx",
+          "PkgName": "js-yaml",
+          "InstalledVersion": "3.4.6",
+          "FixedVersion": "3.13.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Code Injection in js-yaml",
+          "Description": "Code Injection in js-yaml",
+          "PrimaryURL": "https://github.com/advisories/GHSA-8j8c-7jfh-h6hx",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-64718",
+          "PkgName": "js-yaml",
+          "InstalledVersion": "3.4.6",
+          "FixedVersion": "4.1.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "js-yaml has prototype pollution in merge (<<)",
+          "Description": "js-yaml is a JavaScript YAML parser and dumper. In js-yaml before 4.1.1 and 3.14.2, it's possible for an attacker to modify the prototype of the result of a parsed yaml document via prototype pollution (`__proto__`). All users who parse untrusted yaml documents may be impacted. The problem is patched in js-yaml 4.1.1 and 3.14.2. Users can protect against this kind of attack on the server by using `node --disable-proto=delete` or `deno` (in Deno, pollution protection is on by default).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-64718",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2025-11-13T15:32:44.634Z",
+          "LastModifiedDate": "2026-01-29T22:08:30.431Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-3918",
+          "PkgName": "json-schema",
+          "InstalledVersion": "0.2.3",
+          "FixedVersion": "0.4.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "json-schema is vulnerable to Prototype Pollution",
+          "Description": "json-schema is vulnerable to Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution')",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3918",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-11-13T00:00:00.000Z",
+          "LastModifiedDate": "2025-01-17T20:02:47.966Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-46175",
+          "PkgName": "json5",
+          "InstalledVersion": "0.5.1",
+          "FixedVersion": "2.2.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in JSON5 via Parse Method",
+          "Description": "JSON5 is an extension to the popular JSON file format that aims to be easier to write and maintain by hand (e.g. for config files). The `parse` method of the JSON5 library before and including versions 1.0.1 and 2.2.1 does not restrict parsing of keys named `__proto__`, allowing specially crafted strings to pollute the prototype of the resulting object. This vulnerability pollutes the prototype of the object returned by `JSON5.parse` and not the global Object prototype, which is the commonly und",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-46175",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2022-12-24T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T14:24:03.459Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23807",
+          "PkgName": "jsonpointer",
+          "InstalledVersion": "4.0.1",
+          "FixedVersion": "5.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Prototype Pollution in node-jsonpointer",
+          "Description": "This affects the package jsonpointer before 5.0.0. A type confusion vulnerability can lead to a bypass of a previous Prototype Pollution fix when the pointer components are arrays.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23807",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.6
+            }
+          },
+          "PublishedDate": "2021-11-03T17:20:29.421Z",
+          "LastModifiedDate": "2024-09-16T23:25:55.568Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-37601",
+          "PkgName": "loader-utils",
+          "InstalledVersion": "0.2.16",
+          "FixedVersion": "2.0.3",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype pollution in webpack loader-utils",
+          "Description": "Prototype pollution vulnerability in function parseQuery in parseQuery.js in webpack loader-utils via the name variable in parseQuery.js. This affects all versions prior to 1.4.1 and 2.0.3.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-37601",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2022-10-12T00:00:00.000Z",
+          "LastModifiedDate": "2024-10-28T19:41:38.297Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-2m96-9w4j-wgv7",
+          "PkgName": "lodash.merge",
+          "InstalledVersion": "4.6.0",
+          "FixedVersion": "4.6.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "Prototype Pollution in lodash.merge",
+          "PrimaryURL": "https://github.com/advisories/GHSA-2m96-9w4j-wgv7",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-h726-x36v-rx45",
+          "PkgName": "lodash.merge",
+          "InstalledVersion": "4.6.0",
+          "FixedVersion": "4.6.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "Prototype Pollution in lodash.merge",
+          "PrimaryURL": "https://github.com/advisories/GHSA-h726-x36v-rx45",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-8203",
+          "PkgName": "lodash.pick",
+          "InstalledVersion": "4.4.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "Prototype pollution attack when using _.zipObjectDeep in lodash before 4.17.20.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.4
+            }
+          },
+          "PublishedDate": "2020-07-15T16:10:27.000Z",
+          "LastModifiedDate": "2024-08-04T09:56:28.214Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23337",
+          "PkgName": "lodash",
+          "InstalledVersion": "3.10.1",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Command Injection in lodash",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Command Injection via the template function.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2021-02-15T12:15:14.715Z",
+          "LastModifiedDate": "2024-09-16T19:15:17.074Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-16487",
+          "PkgName": "lodash",
+          "InstalledVersion": "3.10.1",
+          "FixedVersion": "4.17.11",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "A prototype pollution vulnerability was found in lodash <4.17.11 where the functions merge, mergeWith, and defaultsDeep can be tricked into adding or modifying properties of Object.prototype.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-16487",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "PublishedDate": "2019-02-01T18:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T10:24:32.702Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-2950",
+          "PkgName": "lodash",
+          "InstalledVersion": "3.10.1",
+          "FixedVersion": "4.18.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "lodash vulnerable to Prototype Pollution via array path bypass in `_",
+          "Description": "lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-2950",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2026-03-31T19:18:35.796Z",
+          "LastModifiedDate": "2026-04-01T13:43:21.491Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-3721",
+          "PkgName": "lodash",
+          "InstalledVersion": "3.10.1",
+          "FixedVersion": "4.17.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "lodash node module before 4.17.5 suffers from a Modification of Assumed-Immutable Data (MAID) vulnerability via defaultsDeep, merge, and mergeWith functions, which allows a malicious user to modify the prototype of \"Object\" via __proto__, causing the addition or modification of an existing property that will exist on all objects.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-3721",
+          "CweIDs": [
+            "CWE-471"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2018-06-07T02:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T22:34:54.590Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-10744",
+          "PkgName": "lodash",
+          "InstalledVersion": "3.10.1",
+          "FixedVersion": "4.17.12",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "Versions of lodash lower than 4.17.12 are vulnerable to Prototype Pollution. The function defaultsDeep could be tricked into adding or modifying properties of Object.prototype using a constructor payload.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-10744",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2019-07-25T23:43:03.000Z",
+          "LastModifiedDate": "2024-08-04T22:32:01.271Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-8203",
+          "PkgName": "lodash",
+          "InstalledVersion": "3.10.1",
+          "FixedVersion": "4.17.19",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "Prototype pollution attack when using _.zipObjectDeep in lodash before 4.17.20.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.4
+            }
+          },
+          "PublishedDate": "2020-07-15T16:10:27.000Z",
+          "LastModifiedDate": "2024-08-04T09:56:28.214Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-1010266",
+          "PkgName": "lodash",
+          "InstalledVersion": "3.10.1",
+          "FixedVersion": "4.17.11",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "lodash prior to 4",
+          "Description": "lodash prior to 4.17.11 is affected by: CWE-400: Uncontrolled Resource Consumption. The impact is: Denial of service. The component is: Date handler. The attack vector is: Attacker provides very long strings, which the library attempts to match using a regular expression. The fixed version is: 4.17.11.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-1010266",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "PublishedDate": "2019-07-17T20:25:30.000Z",
+          "LastModifiedDate": "2024-08-05T03:07:18.476Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-28500",
+          "PkgName": "lodash",
+          "InstalledVersion": "3.10.1",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Lodash versions prior to 4",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Regular Expression Denial of Service (ReDoS) via the toNumber, trim and trimEnd functions.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-28500",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-02-15T11:10:16.225Z",
+          "LastModifiedDate": "2024-09-16T22:15:52.206Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-4067",
+          "PkgName": "micromatch",
+          "InstalledVersion": "2.3.11",
+          "FixedVersion": "4.0.8",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Regular Expression Denial of Service (ReDoS) in micromatch",
+          "Description": "The NPM package `micromatch` prior to 4.0.8 is vulnerable to Regular Expression Denial of Service (ReDoS). The vulnerability occurs in `micromatch.braces()` in `index.js` because the pattern `.*` will greedily match anything. By passing a malicious payload, the pattern matching will keep backtracking to the input while it doesn't find the closing bracket. As the input size increases, the consumption time will also increase until it causes the application to hang or slow down. There was a merged ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-4067",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2024-05-13T10:04:42.886Z",
+          "LastModifiedDate": "2024-09-17T19:47:41.783Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-16138",
+          "PkgName": "mime",
+          "InstalledVersion": "1.3.4",
+          "FixedVersion": "2.0.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "mime Regular Expression Denial of Service when MIME lookup performed on untrusted user input",
+          "Description": "mime Regular Expression Denial of Service when MIME lookup performed on untrusted user input",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-16138",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2018-06-07T02:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T19:01:13.031Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-27904",
+          "PkgName": "minimatch",
+          "InstalledVersion": "3.0.3",
+          "FixedVersion": "10.2.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
+          "Description": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-27904",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-02-26T01:07:42.693Z",
+          "LastModifiedDate": "2026-02-26T19:21:39.006Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-26996",
+          "PkgName": "minimatch",
+          "InstalledVersion": "3.0.3",
+          "FixedVersion": "10.2.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
+          "Description": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-26996",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.7
+            }
+          },
+          "PublishedDate": "2026-02-20T03:05:21.105Z",
+          "LastModifiedDate": "2026-02-20T15:34:15.151Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-27903",
+          "PkgName": "minimatch",
+          "InstalledVersion": "3.0.3",
+          "FixedVersion": "10.2.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
+          "Description": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-27903",
+          "CweIDs": [
+            "CWE-407"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-02-26T01:06:32.856Z",
+          "LastModifiedDate": "2026-02-26T19:20:51.517Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-3517",
+          "PkgName": "minimatch",
+          "InstalledVersion": "3.0.3",
+          "FixedVersion": "3.0.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "minimatch ReDoS vulnerability",
+          "Description": "A vulnerability was found in the minimatch package. This flaw allows a Regular Expression Denial of Service (ReDoS) when calling the braceExpand function with specific arguments, resulting in a Denial of Service.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-3517",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-10-17T00:00:00.000Z",
+          "LastModifiedDate": "2025-05-13T13:41:10.565Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-7fhm-mqm4-2wp7",
+          "PkgName": "minimist",
+          "InstalledVersion": "1.2.0",
+          "FixedVersion": "1.2.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Withdrawn: ESLint dependencies are vulnerable (ReDoS and Prototype Pollution)",
+          "Description": "Withdrawn: ESLint dependencies are vulnerable (ReDoS and Prototype Pollution)",
+          "PrimaryURL": "https://github.com/advisories/GHSA-7fhm-mqm4-2wp7",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-7598",
+          "PkgName": "minimist",
+          "InstalledVersion": "1.2.0",
+          "FixedVersion": "0.2.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Prototype Pollution in minimist",
+          "Description": "minimist before 1.2.2 could be tricked into adding or modifying properties of Object.prototype using a \"constructor\" or \"__proto__\" payload.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-7598",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.6
+            }
+          },
+          "PublishedDate": "2020-03-11T21:40:09.000Z",
+          "LastModifiedDate": "2024-08-04T09:33:19.947Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-44906",
+          "PkgName": "minimist",
+          "InstalledVersion": "1.2.0",
+          "FixedVersion": "1.2.6",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype Pollution in minimist",
+          "Description": "Minimist <=1.2.5 is vulnerable to Prototype Pollution via file index.js, function setKey() (lines 69-95).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-44906",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2022-03-17T13:05:57.000Z",
+          "LastModifiedDate": "2024-08-04T04:32:13.585Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-20162",
+          "PkgName": "ms",
+          "InstalledVersion": "0.7.1",
+          "FixedVersion": "2.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Vercel ms Inefficient Regular Expression Complexity vulnerability",
+          "Description": "Vercel ms Inefficient Regular Expression Complexity vulnerability",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-20162",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2023-01-05T11:49:24.249Z",
+          "LastModifiedDate": "2025-11-03T21:44:01.250Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-3803",
+          "PkgName": "nth-check",
+          "InstalledVersion": "1.0.1",
+          "FixedVersion": "2.0.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Inefficient Regular Expression Complexity in nth-check",
+          "Description": "nth-check is vulnerable to Inefficient Regular Expression Complexity",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3803",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-09-17T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T17:09:08.622Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-7751",
+          "PkgName": "pathval",
+          "InstalledVersion": "0.1.1",
+          "FixedVersion": "1.1.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype pollution in pathval",
+          "Description": "pathval before version 1.1.1 is vulnerable to prototype pollution.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-7751",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2020-10-25T15:55:14.667Z",
+          "LastModifiedDate": "2024-09-16T19:30:09.875Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-15284",
+          "PkgName": "qs",
+          "InstalledVersion": "1.2.2",
+          "FixedVersion": "6.14.1",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+          "Description": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-15284",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.7
+            }
+          },
+          "PublishedDate": "2025-12-29T22:56:45.240Z",
+          "LastModifiedDate": "2026-02-10T20:06:42.111Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-1000048",
+          "PkgName": "qs",
+          "InstalledVersion": "1.2.2",
+          "FixedVersion": "6.0.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution Protection Bypass in qs",
+          "Description": "the web framework using ljharb's qs module older than v6.3.2, v6.2.3, v6.1.2, and v6.0.4 is vulnerable to a DoS. A malicious user can send a evil request to cause the web framework crash.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-1000048",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2017-07-13T20:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T21:53:06.342Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-24999",
+          "PkgName": "qs",
+          "InstalledVersion": "1.2.2",
+          "FixedVersion": "6.10.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "qs vulnerable to Prototype Pollution",
+          "Description": "qs before 6.10.3, as used in Express before 4.17.3 and other products, allows attackers to cause a Node process hang for an Express application because an __ proto__ key can be used. In many typical Express use cases, an unauthenticated remote attacker can place the attack payload in the query string of the URL that is used to visit the application, such as a[__proto__]=b&a[__proto__]&a[length]=100000000. The fix was backported to qs 6.9.7, 6.8.3, 6.7.3, 6.6.1, 6.5.3, 6.4.1, 6.3.3, and 6.2.4 (an",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-24999",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-11-26T00:00:00.000Z",
+          "LastModifiedDate": "2025-04-29T13:56:42.673Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-16028",
+          "PkgName": "randomatic",
+          "InstalledVersion": "1.1.6",
+          "FixedVersion": "3.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Cryptographically Weak PRNG in randomatic",
+          "Description": "react-native-meteor-oauth is a library for Oauth2 login to a Meteor server in React Native. The oauth Random Token is generated using a non-cryptographically strong RNG (Math.random()).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-16028",
+          "CweIDs": [
+            "CWE-330"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2018-06-04T19:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T02:06:18.622Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-28155",
+          "PkgName": "request",
+          "InstalledVersion": "2.79.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "MEDIUM",
+          "Title": "Server-Side Request Forgery in Request",
+          "Description": "The Request package through 2.88.1 for Node.js allows a bypass of SSRF mitigations via an attacker-controller server that does a cross-protocol redirect (HTTP to HTTPS, or HTTPS to HTTP). NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-28155",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2023-03-16T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-02T12:30:24.515Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-38999",
+          "PkgName": "requirejs",
+          "InstalledVersion": "2.3.2",
+          "FixedVersion": "2.3.7",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "jrburke requirejs vulnerable to prototype pollution",
+          "Description": "jrburke requirejs v2.3.6 was discovered to contain a prototype pollution via the function s.contexts._.configure. This vulnerability allows attackers to execute arbitrary code or cause a Denial of Service (DoS) via injecting arbitrary properties.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-38999",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 10.0
+            }
+          },
+          "PublishedDate": "2024-07-01T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-02T04:19:20.589Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-25883",
+          "PkgName": "semver",
+          "InstalledVersion": "5.3.0",
+          "FixedVersion": "7.5.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "semver vulnerable to Regular Expression Denial of Service",
+          "Description": "Versions of the package semver before 7.5.2 are vulnerable to Regular Expression Denial of Service (ReDoS) via the function new Range, when untrusted user data is provided as a range.\r\r\r",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-25883",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-06-21T05:00:03.352Z",
+          "LastModifiedDate": "2024-12-06T16:55:09.228Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-9288",
+          "PkgName": "sha.js",
+          "InstalledVersion": "2.2.6",
+          "FixedVersion": "2.4.12",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "sha",
+          "Description": "sha.js is missing type checks leading to hash rewind and passing on crafted data",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-9288",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2025-08-20T21:59:44.728Z",
+          "LastModifiedDate": "2025-11-03T18:14:17.994Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-3737",
+          "PkgName": "sshpk",
+          "InstalledVersion": "1.10.1",
+          "FixedVersion": "1.13.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Regular Expression Denial of Service in sshpk",
+          "Description": "sshpk is vulnerable to ReDoS when parsing crafted invalid public keys.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-3737",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2018-06-07T02:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T03:42:53.453Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-wx84-69jh-jjp2",
+          "PkgName": "sshpk",
+          "InstalledVersion": "1.10.1",
+          "FixedVersion": "1.13.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Withdrawn",
+          "Description": "Withdrawn",
+          "PrimaryURL": "https://github.com/advisories/GHSA-wx84-69jh-jjp2",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-21270",
+          "PkgName": "stringstream",
+          "InstalledVersion": "0.0.5",
+          "FixedVersion": "0.0.6",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Out-of-bounds Read in stringstream",
+          "Description": "Versions less than 0.0.6 of the Node.js stringstream module are vulnerable to an out-of-bounds read because of allocation of uninitialized buffers when a number is passed in the input stream (when using Node.js 4.x).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-21270",
+          "CweIDs": [],
+          "PublishedDate": "2020-12-03T21:00:45.000Z",
+          "LastModifiedDate": "2024-08-05T12:26:39.596Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-qpw2-xchm-655q",
+          "PkgName": "stringstream",
+          "InstalledVersion": "0.0.5",
+          "FixedVersion": "0.0.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Out-of-Bounds read in stringstream",
+          "Description": "Out-of-Bounds read in stringstream",
+          "PrimaryURL": "https://github.com/advisories/GHSA-qpw2-xchm-655q",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-24842",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "7.5.7",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
+          "Description": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-24842",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-59"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2026-01-28T00:20:13.261Z",
+          "LastModifiedDate": "2026-01-28T14:56:10.317Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-32804",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "3.2.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary File Creation/Overwrite due to insufficient absolute path sanitization",
+          "Description": "Arbitrary File Creation/Overwrite due to insufficient absolute path sanitization",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-32804",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2021-08-03T19:10:12.000Z",
+          "LastModifiedDate": "2024-08-03T23:33:56.070Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-37713",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "4.4.18",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary File Creation/Overwrite on Windows via insufficient relative path sanitization",
+          "Description": "Arbitrary File Creation/Overwrite on Windows via insufficient relative path sanitization",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-37713",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2021-08-31T16:50:09.000Z",
+          "LastModifiedDate": "2024-08-04T01:23:01.533Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-26960",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "7.5.8",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction",
+          "Description": "Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-26960",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2026-02-20T01:07:52.979Z",
+          "LastModifiedDate": "2026-02-20T15:35:27.586Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-23745",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "7.5.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization",
+          "Description": "node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-23745",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2026-01-16T22:00:08.769Z",
+          "LastModifiedDate": "2026-01-20T14:53:24.513Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-31802",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "7.5.11",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
+          "Description": "node-tar is a full-featured Tar for Node.js. Prior to version 7.5.11, tar (npm) can be tricked into creating a symlink that points outside the extraction directory by using a drive-relative symlink target such as C:../../../target.txt, which enables file overwrite outside cwd during normal tar.x() extraction. This vulnerability is fixed in 7.5.11.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-31802",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2026-03-09T21:11:56.668Z",
+          "LastModifiedDate": "2026-03-10T14:56:35.229Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-28863",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "6.2.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Denial of service while parsing a tar file due to lack of folders count validation",
+          "Description": "Denial of service while parsing a tar file due to lack of folders count validation",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-28863",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2024-03-21T22:10:23.603Z",
+          "LastModifiedDate": "2025-02-13T17:47:34.618Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2018-20834",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "4.4.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Arbitrary File Overwrite in tar",
+          "Description": "A vulnerability was found in node-tar before version 4.4.2 (excluding version 2.2.2). An Arbitrary File Overwrite issue exists when extracting a tarball containing a hardlink to a file that already exists on the system, in conjunction with a later plain file with the same name as the hardlink. This plain file content replaces the existing file content. A patch has been applied to node-tar v2.2.2).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-20834",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2019-04-30T18:01:58.000Z",
+          "LastModifiedDate": "2024-08-05T12:12:27.376Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-29786",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "7.5.10",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "tar has Hardlink Path Traversal via Drive-Relative Linkpath",
+          "Description": "node-tar is a full-featured Tar for Node.js. Prior to version 7.5.10, tar can be tricked into creating a hardlink that points outside the extraction directory by using a drive-relative link target such as C:../target.txt, which enables file overwrite outside cwd during normal tar.x() extraction. This issue has been patched in version 7.5.10.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-29786",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-59"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2026-03-07T15:32:22.748Z",
+          "LastModifiedDate": "2026-03-09T18:26:34.057Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-23950",
+          "PkgName": "tar",
+          "InstalledVersion": "2.2.1",
+          "FixedVersion": "7.5.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
+          "Description": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-23950",
+          "CweIDs": [
+            "CWE-176",
+            "CWE-352",
+            "CWE-367"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.8
+            }
+          },
+          "PublishedDate": "2026-01-20T00:40:48.510Z",
+          "LastModifiedDate": "2026-01-21T20:15:57.278Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-26136",
+          "PkgName": "tough-cookie",
+          "InstalledVersion": "2.3.2",
+          "FixedVersion": "4.1.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "tough-cookie Prototype Pollution vulnerability",
+          "Description": "Versions of the package tough-cookie before 4.1.3 are vulnerable to Prototype Pollution due to improper handling of Cookies when using CookieJar in rejectPublicSuffixes=false mode. This issue arises from the manner in which the objects are initialized.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-26136",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2023-07-01T05:00:01.115Z",
+          "LastModifiedDate": "2025-08-27T20:32:53.151Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-15010",
+          "PkgName": "tough-cookie",
+          "InstalledVersion": "2.3.2",
+          "FixedVersion": "2.3.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Regular Expression Denial of Service in tough-cookie",
+          "Description": "A ReDoS (regular expression denial of service) flaw was found in the tough-cookie module before 2.3.3 for Node.js. An attacker that is able to make an HTTP request using a specially crafted cookie may cause the application to consume an excessive amount of CPU.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-15010",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2017-10-03T16:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T19:42:22.357Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-xc7v-wxcw-j472",
+          "PkgName": "tunnel-agent",
+          "InstalledVersion": "0.4.3",
+          "FixedVersion": "0.6.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Memory Exposure in tunnel-agent",
+          "Description": "Memory Exposure in tunnel-agent",
+          "PrimaryURL": "https://github.com/advisories/GHSA-xc7v-wxcw-j472",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23358",
+          "PkgName": "underscore",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "1.12.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Arbitrary Code Execution in underscore",
+          "Description": "The package underscore from 1.13.0-0 and before 1.13.0-2, from 1.3.2 and before 1.12.1 are vulnerable to Arbitrary Code Injection via the template function, particularly when a variable property is passed as an argument as it is not sanitized.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23358",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-03-29T13:15:34.770Z",
+          "LastModifiedDate": "2025-11-03T21:44:35.654Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-27601",
+          "PkgName": "underscore",
+          "InstalledVersion": "1.6.0",
+          "FixedVersion": "1.13.8",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Underscore has unlimited recursion in _",
+          "Description": "Underscore has unlimited recursion in _.flatten and _.isEqual, potential for DoS attack",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-27601",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "PublishedDate": "2026-03-03T22:38:38.955Z",
+          "LastModifiedDate": "2026-03-04T16:44:40.856Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-qmq6-f8pr-cx5x",
+          "PkgName": "uuid",
+          "InstalledVersion": "2.0.3",
+          "FixedVersion": "14.0.0",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Duplicate Advisory: uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+          "Description": "Duplicate Advisory: uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+          "PrimaryURL": "https://github.com/advisories/GHSA-qmq6-f8pr-cx5x",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.2
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-41907",
+          "PkgName": "uuid",
+          "InstalledVersion": "2.0.3",
+          "FixedVersion": "11.1.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+          "Description": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-41907",
+          "CweIDs": [
+            "CWE-823",
+            "CWE-787"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-04-24T18:09:24.744Z",
+          "LastModifiedDate": "2026-04-27T13:35:34.363Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-7774",
+          "PkgName": "y18n",
+          "InstalledVersion": "3.2.1",
+          "FixedVersion": "3.2.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in y18n",
+          "Description": "The package y18n before 3.2.2, 4.0.1 and 5.0.5, is vulnerable to Prototype Pollution.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-7774",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.3
+            }
+          },
+          "PublishedDate": "2020-11-17T12:30:20.482Z",
+          "LastModifiedDate": "2024-09-16T20:13:29.664Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-7608",
+          "PkgName": "yargs-parser",
+          "InstalledVersion": "4.2.0",
+          "FixedVersion": "13.1.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "yargs-parser Vulnerable to Prototype Pollution",
+          "Description": "yargs-parser could be tricked into adding or modifying properties of Object.prototype using a \"__proto__\" payload.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-7608",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2020-03-16T19:49:49.000Z",
+          "LastModifiedDate": "2024-08-04T09:33:19.972Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "abbrev@1.0.9",
+          "Name": "abbrev",
+          "Version": "1.0.9"
+        },
+        {
+          "ID": "acorn@3.3.0",
+          "Name": "acorn",
+          "Version": "3.3.0"
+        },
+        {
+          "ID": "align-text@0.1.4",
+          "Name": "align-text",
+          "Version": "0.1.4"
+        },
+        {
+          "ID": "amdefine@1.0.1",
+          "Name": "amdefine",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "ansi-regex@2.0.0",
+          "Name": "ansi-regex",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "ansi-styles@2.2.1",
+          "Name": "ansi-styles",
+          "Version": "2.2.1"
+        },
+        {
+          "ID": "anymatch@1.3.0",
+          "Name": "anymatch",
+          "Version": "1.3.0"
+        },
+        {
+          "ID": "aproba@1.0.4",
+          "Name": "aproba",
+          "Version": "1.0.4"
+        },
+        {
+          "ID": "are-we-there-yet@1.1.2",
+          "Name": "are-we-there-yet",
+          "Version": "1.1.2"
+        },
+        {
+          "ID": "argparse@1.0.9",
+          "Name": "argparse",
+          "Version": "1.0.9"
+        },
+        {
+          "ID": "arr-diff@2.0.0",
+          "Name": "arr-diff",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "arr-flatten@1.0.1",
+          "Name": "arr-flatten",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "array-unique@0.2.1",
+          "Name": "array-unique",
+          "Version": "0.2.1"
+        },
+        {
+          "ID": "arrify@1.0.1",
+          "Name": "arrify",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "asn1@0.2.3",
+          "Name": "asn1",
+          "Version": "0.2.3"
+        },
+        {
+          "ID": "assert-plus@0.1.5",
+          "Name": "assert-plus",
+          "Version": "0.1.5"
+        },
+        {
+          "ID": "assert@1.4.1",
+          "Name": "assert",
+          "Version": "1.4.1"
+        },
+        {
+          "ID": "async-each@1.0.1",
+          "Name": "async-each",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "async@0.9.2",
+          "Name": "async",
+          "Version": "0.9.2"
+        },
+        {
+          "ID": "asynckit@0.4.0",
+          "Name": "asynckit",
+          "Version": "0.4.0"
+        },
+        {
+          "ID": "aws-sign2@0.5.0",
+          "Name": "aws-sign2",
+          "Version": "0.5.0"
+        },
+        {
+          "ID": "aws4@1.5.0",
+          "Name": "aws4",
+          "Version": "1.5.0"
+        },
+        {
+          "ID": "babel-code-frame@6.20.0",
+          "Name": "babel-code-frame",
+          "Version": "6.20.0"
+        },
+        {
+          "ID": "babel-core@6.21.0",
+          "Name": "babel-core",
+          "Version": "6.21.0"
+        },
+        {
+          "ID": "babel-generator@6.21.0",
+          "Name": "babel-generator",
+          "Version": "6.21.0"
+        },
+        {
+          "ID": "babel-helper-bindify-decorators@6.18.0",
+          "Name": "babel-helper-bindify-decorators",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-builder-binary-assignment-operator-visitor@6.18.0",
+          "Name": "babel-helper-builder-binary-assignment-operator-visitor",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-call-delegate@6.18.0",
+          "Name": "babel-helper-call-delegate",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-define-map@6.18.0",
+          "Name": "babel-helper-define-map",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-explode-assignable-expression@6.18.0",
+          "Name": "babel-helper-explode-assignable-expression",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-explode-class@6.18.0",
+          "Name": "babel-helper-explode-class",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-function-name@6.18.0",
+          "Name": "babel-helper-function-name",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-get-function-arity@6.18.0",
+          "Name": "babel-helper-get-function-arity",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-hoist-variables@6.18.0",
+          "Name": "babel-helper-hoist-variables",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-optimise-call-expression@6.18.0",
+          "Name": "babel-helper-optimise-call-expression",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-regex@6.18.0",
+          "Name": "babel-helper-regex",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helper-remap-async-to-generator@6.20.3",
+          "Name": "babel-helper-remap-async-to-generator",
+          "Version": "6.20.3"
+        },
+        {
+          "ID": "babel-helper-replace-supers@6.18.0",
+          "Name": "babel-helper-replace-supers",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-helpers@6.16.0",
+          "Name": "babel-helpers",
+          "Version": "6.16.0"
+        },
+        {
+          "ID": "babel-messages@6.8.0",
+          "Name": "babel-messages",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-check-es2015-constants@6.8.0",
+          "Name": "babel-plugin-check-es2015-constants",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-async-functions@6.13.0",
+          "Name": "babel-plugin-syntax-async-functions",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-async-generators@6.13.0",
+          "Name": "babel-plugin-syntax-async-generators",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-class-constructor-call@6.18.0",
+          "Name": "babel-plugin-syntax-class-constructor-call",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-class-properties@6.13.0",
+          "Name": "babel-plugin-syntax-class-properties",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-decorators@6.13.0",
+          "Name": "babel-plugin-syntax-decorators",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-do-expressions@6.13.0",
+          "Name": "babel-plugin-syntax-do-expressions",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-dynamic-import@6.18.0",
+          "Name": "babel-plugin-syntax-dynamic-import",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-exponentiation-operator@6.13.0",
+          "Name": "babel-plugin-syntax-exponentiation-operator",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-export-extensions@6.13.0",
+          "Name": "babel-plugin-syntax-export-extensions",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-function-bind@6.13.0",
+          "Name": "babel-plugin-syntax-function-bind",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-object-rest-spread@6.13.0",
+          "Name": "babel-plugin-syntax-object-rest-spread",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-syntax-trailing-function-commas@6.20.0",
+          "Name": "babel-plugin-syntax-trailing-function-commas",
+          "Version": "6.20.0"
+        },
+        {
+          "ID": "babel-plugin-transform-async-generator-functions@6.17.0",
+          "Name": "babel-plugin-transform-async-generator-functions",
+          "Version": "6.17.0"
+        },
+        {
+          "ID": "babel-plugin-transform-async-to-generator@6.16.0",
+          "Name": "babel-plugin-transform-async-to-generator",
+          "Version": "6.16.0"
+        },
+        {
+          "ID": "babel-plugin-transform-class-constructor-call@6.18.0",
+          "Name": "babel-plugin-transform-class-constructor-call",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-transform-class-properties@6.19.0",
+          "Name": "babel-plugin-transform-class-properties",
+          "Version": "6.19.0"
+        },
+        {
+          "ID": "babel-plugin-transform-decorators@6.13.0",
+          "Name": "babel-plugin-transform-decorators",
+          "Version": "6.13.0"
+        },
+        {
+          "ID": "babel-plugin-transform-do-expressions@6.8.0",
+          "Name": "babel-plugin-transform-do-expressions",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-arrow-functions@6.8.0",
+          "Name": "babel-plugin-transform-es2015-arrow-functions",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-block-scoped-functions@6.8.0",
+          "Name": "babel-plugin-transform-es2015-block-scoped-functions",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-block-scoping@6.21.0",
+          "Name": "babel-plugin-transform-es2015-block-scoping",
+          "Version": "6.21.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-classes@6.18.0",
+          "Name": "babel-plugin-transform-es2015-classes",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-computed-properties@6.8.0",
+          "Name": "babel-plugin-transform-es2015-computed-properties",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-destructuring@6.19.0",
+          "Name": "babel-plugin-transform-es2015-destructuring",
+          "Version": "6.19.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-duplicate-keys@6.8.0",
+          "Name": "babel-plugin-transform-es2015-duplicate-keys",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-for-of@6.18.0",
+          "Name": "babel-plugin-transform-es2015-for-of",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-function-name@6.9.0",
+          "Name": "babel-plugin-transform-es2015-function-name",
+          "Version": "6.9.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-literals@6.8.0",
+          "Name": "babel-plugin-transform-es2015-literals",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-modules-amd@6.18.0",
+          "Name": "babel-plugin-transform-es2015-modules-amd",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-modules-commonjs@6.18.0",
+          "Name": "babel-plugin-transform-es2015-modules-commonjs",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-modules-systemjs@6.19.0",
+          "Name": "babel-plugin-transform-es2015-modules-systemjs",
+          "Version": "6.19.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-modules-umd@6.18.0",
+          "Name": "babel-plugin-transform-es2015-modules-umd",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-object-super@6.8.0",
+          "Name": "babel-plugin-transform-es2015-object-super",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-parameters@6.21.0",
+          "Name": "babel-plugin-transform-es2015-parameters",
+          "Version": "6.21.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-shorthand-properties@6.18.0",
+          "Name": "babel-plugin-transform-es2015-shorthand-properties",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-spread@6.8.0",
+          "Name": "babel-plugin-transform-es2015-spread",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-sticky-regex@6.8.0",
+          "Name": "babel-plugin-transform-es2015-sticky-regex",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-template-literals@6.8.0",
+          "Name": "babel-plugin-transform-es2015-template-literals",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-typeof-symbol@6.18.0",
+          "Name": "babel-plugin-transform-es2015-typeof-symbol",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-plugin-transform-es2015-unicode-regex@6.11.0",
+          "Name": "babel-plugin-transform-es2015-unicode-regex",
+          "Version": "6.11.0"
+        },
+        {
+          "ID": "babel-plugin-transform-exponentiation-operator@6.8.0",
+          "Name": "babel-plugin-transform-exponentiation-operator",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-export-extensions@6.8.0",
+          "Name": "babel-plugin-transform-export-extensions",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-function-bind@6.8.0",
+          "Name": "babel-plugin-transform-function-bind",
+          "Version": "6.8.0"
+        },
+        {
+          "ID": "babel-plugin-transform-object-rest-spread@6.20.2",
+          "Name": "babel-plugin-transform-object-rest-spread",
+          "Version": "6.20.2"
+        },
+        {
+          "ID": "babel-plugin-transform-regenerator@6.21.0",
+          "Name": "babel-plugin-transform-regenerator",
+          "Version": "6.21.0"
+        },
+        {
+          "ID": "babel-plugin-transform-strict-mode@6.18.0",
+          "Name": "babel-plugin-transform-strict-mode",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-preset-es2015@6.18.0",
+          "Name": "babel-preset-es2015",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-preset-stage-0@6.16.0",
+          "Name": "babel-preset-stage-0",
+          "Version": "6.16.0"
+        },
+        {
+          "ID": "babel-preset-stage-1@6.16.0",
+          "Name": "babel-preset-stage-1",
+          "Version": "6.16.0"
+        },
+        {
+          "ID": "babel-preset-stage-2@6.18.0",
+          "Name": "babel-preset-stage-2",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-preset-stage-3@6.17.0",
+          "Name": "babel-preset-stage-3",
+          "Version": "6.17.0"
+        },
+        {
+          "ID": "babel-register@6.18.0",
+          "Name": "babel-register",
+          "Version": "6.18.0"
+        },
+        {
+          "ID": "babel-runtime@6.20.0",
+          "Name": "babel-runtime",
+          "Version": "6.20.0"
+        },
+        {
+          "ID": "babel-template@6.16.0",
+          "Name": "babel-template",
+          "Version": "6.16.0"
+        },
+        {
+          "ID": "babel-traverse@6.21.0",
+          "Name": "babel-traverse",
+          "Version": "6.21.0"
+        },
+        {
+          "ID": "babel-types@6.21.0",
+          "Name": "babel-types",
+          "Version": "6.21.0"
+        },
+        {
+          "ID": "babylon@6.14.1",
+          "Name": "babylon",
+          "Version": "6.14.1"
+        },
+        {
+          "ID": "balanced-match@0.4.2",
+          "Name": "balanced-match",
+          "Version": "0.4.2"
+        },
+        {
+          "ID": "base64-js@1.2.0",
+          "Name": "base64-js",
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "bcrypt-pbkdf@1.0.0",
+          "Name": "bcrypt-pbkdf",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "benchmark@2.1.3",
+          "Name": "benchmark",
+          "Version": "2.1.3"
+        },
+        {
+          "ID": "big.js@3.1.3",
+          "Name": "big.js",
+          "Version": "3.1.3"
+        },
+        {
+          "ID": "binary-extensions@1.8.0",
+          "Name": "binary-extensions",
+          "Version": "1.8.0"
+        },
+        {
+          "ID": "bl@0.9.5",
+          "Name": "bl",
+          "Version": "0.9.5"
+        },
+        {
+          "ID": "block-stream@0.0.9",
+          "Name": "block-stream",
+          "Version": "0.0.9"
+        },
+        {
+          "ID": "boolbase@1.0.0",
+          "Name": "boolbase",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "boom@0.4.2",
+          "Name": "boom",
+          "Version": "0.4.2"
+        },
+        {
+          "ID": "brace-expansion@1.1.6",
+          "Name": "brace-expansion",
+          "Version": "1.1.6"
+        },
+        {
+          "ID": "braces@1.8.5",
+          "Name": "braces",
+          "Version": "1.8.5"
+        },
+        {
+          "ID": "browserify-aes@0.4.0",
+          "Name": "browserify-aes",
+          "Version": "0.4.0"
+        },
+        {
+          "ID": "browserify-zlib@0.1.4",
+          "Name": "browserify-zlib",
+          "Version": "0.1.4"
+        },
+        {
+          "ID": "buffer-shims@1.0.0",
+          "Name": "buffer-shims",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "buffer@4.9.1",
+          "Name": "buffer",
+          "Version": "4.9.1"
+        },
+        {
+          "ID": "builtin-modules@1.1.1",
+          "Name": "builtin-modules",
+          "Version": "1.1.1"
+        },
+        {
+          "ID": "builtin-status-codes@2.0.0",
+          "Name": "builtin-status-codes",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "camelcase@1.2.1",
+          "Name": "camelcase",
+          "Version": "1.2.1"
+        },
+        {
+          "ID": "caseless@0.11.0",
+          "Name": "caseless",
+          "Version": "0.11.0"
+        },
+        {
+          "ID": "center-align@0.1.3",
+          "Name": "center-align",
+          "Version": "0.1.3"
+        },
+        {
+          "ID": "chalk@1.1.3",
+          "Name": "chalk",
+          "Version": "1.1.3"
+        },
+        {
+          "ID": "cheerio@0.22.0",
+          "Name": "cheerio",
+          "Version": "0.22.0"
+        },
+        {
+          "ID": "chokidar@1.6.1",
+          "Name": "chokidar",
+          "Version": "1.6.1"
+        },
+        {
+          "ID": "cli-table@0.3.1",
+          "Name": "cli-table",
+          "Version": "0.3.1"
+        },
+        {
+          "ID": "cliui@2.1.0",
+          "Name": "cliui",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "clone@1.0.2",
+          "Name": "clone",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "code-point-at@1.1.0",
+          "Name": "code-point-at",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "codecov.io@0.1.6",
+          "Name": "codecov.io",
+          "Version": "0.1.6"
+        },
+        {
+          "ID": "colors@0.6.2",
+          "Name": "colors",
+          "Version": "0.6.2"
+        },
+        {
+          "ID": "combined-stream@1.0.5",
+          "Name": "combined-stream",
+          "Version": "1.0.5"
+        },
+        {
+          "ID": "commander@2.9.0",
+          "Name": "commander",
+          "Version": "2.9.0"
+        },
+        {
+          "ID": "comment-parser@0.3.1",
+          "Name": "comment-parser",
+          "Version": "0.3.1"
+        },
+        {
+          "ID": "concat-map@0.0.1",
+          "Name": "concat-map",
+          "Version": "0.0.1"
+        },
+        {
+          "ID": "console-browserify@1.1.0",
+          "Name": "console-browserify",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "console-control-strings@1.1.0",
+          "Name": "console-control-strings",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "constants-browserify@1.0.0",
+          "Name": "constants-browserify",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "convert-source-map@1.3.0",
+          "Name": "convert-source-map",
+          "Version": "1.3.0"
+        },
+        {
+          "ID": "core-js@2.4.1",
+          "Name": "core-js",
+          "Version": "2.4.1"
+        },
+        {
+          "ID": "core-util-is@1.0.2",
+          "Name": "core-util-is",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "coveralls@2.11.15",
+          "Name": "coveralls",
+          "Version": "2.11.15"
+        },
+        {
+          "ID": "cross-spawn@5.0.1",
+          "Name": "cross-spawn",
+          "Version": "5.0.1"
+        },
+        {
+          "ID": "cryptiles@0.2.2",
+          "Name": "cryptiles",
+          "Version": "0.2.2"
+        },
+        {
+          "ID": "crypto-browserify@3.3.0",
+          "Name": "crypto-browserify",
+          "Version": "3.3.0"
+        },
+        {
+          "ID": "css-select@1.2.0",
+          "Name": "css-select",
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "css-what@2.1.0",
+          "Name": "css-what",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "cst@0.4.9",
+          "Name": "cst",
+          "Version": "0.4.9"
+        },
+        {
+          "ID": "ctype@0.5.3",
+          "Name": "ctype",
+          "Version": "0.5.3"
+        },
+        {
+          "ID": "curl-amd@0.8.12",
+          "Name": "curl-amd",
+          "Version": "0.8.12"
+        },
+        {
+          "ID": "cycle@1.0.3",
+          "Name": "cycle",
+          "Version": "1.0.3"
+        },
+        {
+          "ID": "dashdash@1.14.1",
+          "Name": "dashdash",
+          "Version": "1.14.1"
+        },
+        {
+          "ID": "date-now@0.1.4",
+          "Name": "date-now",
+          "Version": "0.1.4"
+        },
+        {
+          "ID": "debug@2.5.1",
+          "Name": "debug",
+          "Version": "2.5.1"
+        },
+        {
+          "ID": "decamelize@1.2.0",
+          "Name": "decamelize",
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "deep-equal@1.0.1",
+          "Name": "deep-equal",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "deep-extend@0.4.1",
+          "Name": "deep-extend",
+          "Version": "0.4.1"
+        },
+        {
+          "ID": "deep-is@0.1.3",
+          "Name": "deep-is",
+          "Version": "0.1.3"
+        },
+        {
+          "ID": "defined@0.0.0",
+          "Name": "defined",
+          "Version": "0.0.0"
+        },
+        {
+          "ID": "delayed-stream@1.0.0",
+          "Name": "delayed-stream",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "delegates@1.0.0",
+          "Name": "delegates",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "detect-indent@4.0.0",
+          "Name": "detect-indent",
+          "Version": "4.0.0"
+        },
+        {
+          "ID": "docdown@0.7.2",
+          "Name": "docdown",
+          "Version": "0.7.2"
+        },
+        {
+          "ID": "doctrine@2.0.0",
+          "Name": "doctrine",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "dojo@1.12.1",
+          "Name": "dojo",
+          "Version": "1.12.1"
+        },
+        {
+          "ID": "dom-serializer@0.1.0",
+          "Name": "dom-serializer",
+          "Version": "0.1.0"
+        },
+        {
+          "ID": "domain-browser@1.1.7",
+          "Name": "domain-browser",
+          "Version": "1.1.7"
+        },
+        {
+          "ID": "domelementtype@1.3.0",
+          "Name": "domelementtype",
+          "Version": "1.3.0"
+        },
+        {
+          "ID": "domhandler@2.3.0",
+          "Name": "domhandler",
+          "Version": "2.3.0"
+        },
+        {
+          "ID": "domutils@1.5.1",
+          "Name": "domutils",
+          "Version": "1.5.1"
+        },
+        {
+          "ID": "duplexer@0.1.1",
+          "Name": "duplexer",
+          "Version": "0.1.1"
+        },
+        {
+          "ID": "ecc-jsbn@0.1.1",
+          "Name": "ecc-jsbn",
+          "Version": "0.1.1"
+        },
+        {
+          "ID": "ecstatic@2.1.0",
+          "Name": "ecstatic",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "emojis-list@2.1.0",
+          "Name": "emojis-list",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "enhanced-resolve@0.9.1",
+          "Name": "enhanced-resolve",
+          "Version": "0.9.1"
+        },
+        {
+          "ID": "entities@1.1.1",
+          "Name": "entities",
+          "Version": "1.1.1"
+        },
+        {
+          "ID": "errno@0.1.4",
+          "Name": "errno",
+          "Version": "0.1.4"
+        },
+        {
+          "ID": "error-ex@1.3.0",
+          "Name": "error-ex",
+          "Version": "1.3.0"
+        },
+        {
+          "ID": "escape-string-regexp@1.0.5",
+          "Name": "escape-string-regexp",
+          "Version": "1.0.5"
+        },
+        {
+          "ID": "escodegen@1.8.1",
+          "Name": "escodegen",
+          "Version": "1.8.1"
+        },
+        {
+          "ID": "esprima@2.7.3",
+          "Name": "esprima",
+          "Version": "2.7.3"
+        },
+        {
+          "ID": "estraverse@1.9.3",
+          "Name": "estraverse",
+          "Version": "1.9.3"
+        },
+        {
+          "ID": "esutils@2.0.2",
+          "Name": "esutils",
+          "Version": "2.0.2"
+        },
+        {
+          "ID": "events@1.1.1",
+          "Name": "events",
+          "Version": "1.1.1"
+        },
+        {
+          "ID": "exit@0.1.2",
+          "Name": "exit",
+          "Version": "0.1.2"
+        },
+        {
+          "ID": "expand-brackets@0.1.5",
+          "Name": "expand-brackets",
+          "Version": "0.1.5"
+        },
+        {
+          "ID": "expand-range@1.8.2",
+          "Name": "expand-range",
+          "Version": "1.8.2"
+        },
+        {
+          "ID": "extend@3.0.0",
+          "Name": "extend",
+          "Version": "3.0.0"
+        },
+        {
+          "ID": "extglob@0.3.2",
+          "Name": "extglob",
+          "Version": "0.3.2"
+        },
+        {
+          "ID": "extsprintf@1.0.2",
+          "Name": "extsprintf",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "eyes@0.1.8",
+          "Name": "eyes",
+          "Version": "0.1.8"
+        },
+        {
+          "ID": "fast-levenshtein@2.0.5",
+          "Name": "fast-levenshtein",
+          "Version": "2.0.5"
+        },
+        {
+          "ID": "filename-regex@2.0.0",
+          "Name": "filename-regex",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "fill-range@2.2.3",
+          "Name": "fill-range",
+          "Version": "2.2.3"
+        },
+        {
+          "ID": "find-up@1.1.2",
+          "Name": "find-up",
+          "Version": "1.1.2"
+        },
+        {
+          "ID": "for-in@0.1.6",
+          "Name": "for-in",
+          "Version": "0.1.6"
+        },
+        {
+          "ID": "for-own@0.1.4",
+          "Name": "for-own",
+          "Version": "0.1.4"
+        },
+        {
+          "ID": "forever-agent@0.5.2",
+          "Name": "forever-agent",
+          "Version": "0.5.2"
+        },
+        {
+          "ID": "form-data@0.1.4",
+          "Name": "form-data",
+          "Version": "0.1.4"
+        },
+        {
+          "ID": "fs-extra@1.0.0",
+          "Name": "fs-extra",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "fs.realpath@1.0.0",
+          "Name": "fs.realpath",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "fsevents@1.0.15",
+          "Name": "fsevents",
+          "Version": "1.0.15"
+        },
+        {
+          "ID": "fstream-ignore@1.0.5",
+          "Name": "fstream-ignore",
+          "Version": "1.0.5"
+        },
+        {
+          "ID": "fstream@1.0.10",
+          "Name": "fstream",
+          "Version": "1.0.10"
+        },
+        {
+          "ID": "gauge@2.7.2",
+          "Name": "gauge",
+          "Version": "2.7.2"
+        },
+        {
+          "ID": "generate-function@2.0.0",
+          "Name": "generate-function",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "generate-object-property@1.2.0",
+          "Name": "generate-object-property",
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "get-caller-file@1.0.2",
+          "Name": "get-caller-file",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "getpass@0.1.6",
+          "Name": "getpass",
+          "Version": "0.1.6"
+        },
+        {
+          "ID": "glob-base@0.3.0",
+          "Name": "glob-base",
+          "Version": "0.3.0"
+        },
+        {
+          "ID": "glob-parent@2.0.0",
+          "Name": "glob-parent",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "glob@5.0.15",
+          "Name": "glob",
+          "Version": "5.0.15"
+        },
+        {
+          "ID": "globals@9.14.0",
+          "Name": "globals",
+          "Version": "9.14.0"
+        },
+        {
+          "ID": "graceful-fs@4.1.11",
+          "Name": "graceful-fs",
+          "Version": "4.1.11"
+        },
+        {
+          "ID": "graceful-readlink@1.0.1",
+          "Name": "graceful-readlink",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "handlebars@4.0.6",
+          "Name": "handlebars",
+          "Version": "4.0.6"
+        },
+        {
+          "ID": "har-validator@2.0.6",
+          "Name": "har-validator",
+          "Version": "2.0.6"
+        },
+        {
+          "ID": "has-ansi@2.0.0",
+          "Name": "has-ansi",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "has-color@0.1.7",
+          "Name": "has-color",
+          "Version": "0.1.7"
+        },
+        {
+          "ID": "has-flag@1.0.0",
+          "Name": "has-flag",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "has-unicode@2.0.1",
+          "Name": "has-unicode",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "hawk@3.1.3",
+          "Name": "hawk",
+          "Version": "3.1.3"
+        },
+        {
+          "ID": "he@0.5.0",
+          "Name": "he",
+          "Version": "0.5.0"
+        },
+        {
+          "ID": "hoek@0.9.1",
+          "Name": "hoek",
+          "Version": "0.9.1"
+        },
+        {
+          "ID": "home-or-tmp@2.0.0",
+          "Name": "home-or-tmp",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "hosted-git-info@2.1.5",
+          "Name": "hosted-git-info",
+          "Version": "2.1.5"
+        },
+        {
+          "ID": "htmlparser2@3.9.2",
+          "Name": "htmlparser2",
+          "Version": "3.9.2"
+        },
+        {
+          "ID": "http-signature@0.10.1",
+          "Name": "http-signature",
+          "Version": "0.10.1"
+        },
+        {
+          "ID": "https-browserify@0.0.1",
+          "Name": "https-browserify",
+          "Version": "0.0.1"
+        },
+        {
+          "ID": "i@0.3.5",
+          "Name": "i",
+          "Version": "0.3.5"
+        },
+        {
+          "ID": "ieee754@1.1.8",
+          "Name": "ieee754",
+          "Version": "1.1.8"
+        },
+        {
+          "ID": "indexof@0.0.1",
+          "Name": "indexof",
+          "Version": "0.0.1"
+        },
+        {
+          "ID": "inflight@1.0.6",
+          "Name": "inflight",
+          "Version": "1.0.6"
+        },
+        {
+          "ID": "inherit@2.2.6",
+          "Name": "inherit",
+          "Version": "2.2.6"
+        },
+        {
+          "ID": "inherits@2.0.3",
+          "Name": "inherits",
+          "Version": "2.0.3"
+        },
+        {
+          "ID": "ini@1.3.4",
+          "Name": "ini",
+          "Version": "1.3.4"
+        },
+        {
+          "ID": "interpret@0.6.6",
+          "Name": "interpret",
+          "Version": "0.6.6"
+        },
+        {
+          "ID": "invariant@2.2.2",
+          "Name": "invariant",
+          "Version": "2.2.2"
+        },
+        {
+          "ID": "invert-kv@1.0.0",
+          "Name": "invert-kv",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "is-arrayish@0.2.1",
+          "Name": "is-arrayish",
+          "Version": "0.2.1"
+        },
+        {
+          "ID": "is-binary-path@1.0.1",
+          "Name": "is-binary-path",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "is-buffer@1.1.4",
+          "Name": "is-buffer",
+          "Version": "1.1.4"
+        },
+        {
+          "ID": "is-builtin-module@1.0.0",
+          "Name": "is-builtin-module",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "is-dotfile@1.0.2",
+          "Name": "is-dotfile",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "is-equal-shallow@0.1.3",
+          "Name": "is-equal-shallow",
+          "Version": "0.1.3"
+        },
+        {
+          "ID": "is-extendable@0.1.1",
+          "Name": "is-extendable",
+          "Version": "0.1.1"
+        },
+        {
+          "ID": "is-extglob@1.0.0",
+          "Name": "is-extglob",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "is-finite@1.0.2",
+          "Name": "is-finite",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "is-fullwidth-code-point@1.0.0",
+          "Name": "is-fullwidth-code-point",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "is-glob@2.0.1",
+          "Name": "is-glob",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "is-my-json-valid@2.15.0",
+          "Name": "is-my-json-valid",
+          "Version": "2.15.0"
+        },
+        {
+          "ID": "is-number@2.1.0",
+          "Name": "is-number",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "is-posix-bracket@0.1.1",
+          "Name": "is-posix-bracket",
+          "Version": "0.1.1"
+        },
+        {
+          "ID": "is-primitive@2.0.0",
+          "Name": "is-primitive",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "is-property@1.0.2",
+          "Name": "is-property",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "is-typedarray@1.0.0",
+          "Name": "is-typedarray",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "is-utf8@0.2.1",
+          "Name": "is-utf8",
+          "Version": "0.2.1"
+        },
+        {
+          "ID": "isarray@1.0.0",
+          "Name": "isarray",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "isexe@1.1.2",
+          "Name": "isexe",
+          "Version": "1.1.2"
+        },
+        {
+          "ID": "isobject@2.1.0",
+          "Name": "isobject",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "isstream@0.1.2",
+          "Name": "isstream",
+          "Version": "0.1.2"
+        },
+        {
+          "ID": "istanbul@0.4.5",
+          "Name": "istanbul",
+          "Version": "0.4.5"
+        },
+        {
+          "ID": "jodid25519@1.0.2",
+          "Name": "jodid25519",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "jquery@3.1.1",
+          "Name": "jquery",
+          "Version": "3.1.1"
+        },
+        {
+          "ID": "js-tokens@2.0.0",
+          "Name": "js-tokens",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "js-yaml@3.4.6",
+          "Name": "js-yaml",
+          "Version": "3.4.6"
+        },
+        {
+          "ID": "jsbn@0.1.0",
+          "Name": "jsbn",
+          "Version": "0.1.0"
+        },
+        {
+          "ID": "jscs-jsdoc@2.0.0",
+          "Name": "jscs-jsdoc",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "jscs-preset-wikimedia@1.0.0",
+          "Name": "jscs-preset-wikimedia",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "jscs@3.0.7",
+          "Name": "jscs",
+          "Version": "3.0.7"
+        },
+        {
+          "ID": "jsdoctypeparser@1.2.0",
+          "Name": "jsdoctypeparser",
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "jsesc@1.3.0",
+          "Name": "jsesc",
+          "Version": "1.3.0"
+        },
+        {
+          "ID": "json-schema@0.2.3",
+          "Name": "json-schema",
+          "Version": "0.2.3"
+        },
+        {
+          "ID": "json-stringify-safe@5.0.1",
+          "Name": "json-stringify-safe",
+          "Version": "5.0.1"
+        },
+        {
+          "ID": "json5@0.5.1",
+          "Name": "json5",
+          "Version": "0.5.1"
+        },
+        {
+          "ID": "jsonfile@2.4.0",
+          "Name": "jsonfile",
+          "Version": "2.4.0"
+        },
+        {
+          "ID": "jsonify@0.0.0",
+          "Name": "jsonify",
+          "Version": "0.0.0"
+        },
+        {
+          "ID": "jsonlint@1.6.2",
+          "Name": "jsonlint",
+          "Version": "1.6.2"
+        },
+        {
+          "ID": "jsonpointer@4.0.1",
+          "Name": "jsonpointer",
+          "Version": "4.0.1"
+        },
+        {
+          "ID": "jsprim@1.3.1",
+          "Name": "jsprim",
+          "Version": "1.3.1"
+        },
+        {
+          "ID": "jsv@4.0.2",
+          "Name": "jsv",
+          "Version": "4.0.2"
+        },
+        {
+          "ID": "kind-of@3.1.0",
+          "Name": "kind-of",
+          "Version": "3.1.0"
+        },
+        {
+          "ID": "klaw@1.3.1",
+          "Name": "klaw",
+          "Version": "1.3.1"
+        },
+        {
+          "ID": "lazy-cache@1.0.4",
+          "Name": "lazy-cache",
+          "Version": "1.0.4"
+        },
+        {
+          "ID": "lcid@1.0.0",
+          "Name": "lcid",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "lcov-parse@0.0.10",
+          "Name": "lcov-parse",
+          "Version": "0.0.10"
+        },
+        {
+          "ID": "levn@0.3.0",
+          "Name": "levn",
+          "Version": "0.3.0"
+        },
+        {
+          "ID": "load-json-file@1.1.0",
+          "Name": "load-json-file",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "loader-utils@0.2.16",
+          "Name": "loader-utils",
+          "Version": "0.2.16"
+        },
+        {
+          "ID": "lodash-doc-globals@0.1.2",
+          "Name": "lodash-doc-globals",
+          "Version": "0.1.2"
+        },
+        {
+          "ID": "lodash.assign@4.2.0",
+          "Name": "lodash.assign",
+          "Version": "4.2.0"
+        },
+        {
+          "ID": "lodash.assignin@4.2.0",
+          "Name": "lodash.assignin",
+          "Version": "4.2.0"
+        },
+        {
+          "ID": "lodash.bind@4.2.1",
+          "Name": "lodash.bind",
+          "Version": "4.2.1"
+        },
+        {
+          "ID": "lodash.defaults@4.2.0",
+          "Name": "lodash.defaults",
+          "Version": "4.2.0"
+        },
+        {
+          "ID": "lodash.filter@4.6.0",
+          "Name": "lodash.filter",
+          "Version": "4.6.0"
+        },
+        {
+          "ID": "lodash.flatten@4.4.0",
+          "Name": "lodash.flatten",
+          "Version": "4.4.0"
+        },
+        {
+          "ID": "lodash.foreach@4.5.0",
+          "Name": "lodash.foreach",
+          "Version": "4.5.0"
+        },
+        {
+          "ID": "lodash.map@4.6.0",
+          "Name": "lodash.map",
+          "Version": "4.6.0"
+        },
+        {
+          "ID": "lodash.merge@4.6.0",
+          "Name": "lodash.merge",
+          "Version": "4.6.0"
+        },
+        {
+          "ID": "lodash.pick@4.4.0",
+          "Name": "lodash.pick",
+          "Version": "4.4.0"
+        },
+        {
+          "ID": "lodash.reduce@4.6.0",
+          "Name": "lodash.reduce",
+          "Version": "4.6.0"
+        },
+        {
+          "ID": "lodash.reject@4.6.0",
+          "Name": "lodash.reject",
+          "Version": "4.6.0"
+        },
+        {
+          "ID": "lodash.some@4.6.0",
+          "Name": "lodash.some",
+          "Version": "4.6.0"
+        },
+        {
+          "ID": "lodash@3.10.1",
+          "Name": "lodash",
+          "Version": "3.10.1"
+        },
+        {
+          "ID": "log-driver@1.2.5",
+          "Name": "log-driver",
+          "Version": "1.2.5"
+        },
+        {
+          "ID": "longest@1.0.1",
+          "Name": "longest",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "loose-envify@1.3.0",
+          "Name": "loose-envify",
+          "Version": "1.3.0"
+        },
+        {
+          "ID": "lru-cache@4.0.2",
+          "Name": "lru-cache",
+          "Version": "4.0.2"
+        },
+        {
+          "ID": "markdown-doctest@0.9.1",
+          "Name": "markdown-doctest",
+          "Version": "0.9.1"
+        },
+        {
+          "ID": "memory-fs@0.2.0",
+          "Name": "memory-fs",
+          "Version": "0.2.0"
+        },
+        {
+          "ID": "micromatch@2.3.11",
+          "Name": "micromatch",
+          "Version": "2.3.11"
+        },
+        {
+          "ID": "mime-db@1.25.0",
+          "Name": "mime-db",
+          "Version": "1.25.0"
+        },
+        {
+          "ID": "mime-types@2.1.13",
+          "Name": "mime-types",
+          "Version": "2.1.13"
+        },
+        {
+          "ID": "mime@1.3.4",
+          "Name": "mime",
+          "Version": "1.3.4"
+        },
+        {
+          "ID": "minimatch@3.0.3",
+          "Name": "minimatch",
+          "Version": "3.0.3"
+        },
+        {
+          "ID": "minimist@1.2.0",
+          "Name": "minimist",
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "mkdirp@0.5.1",
+          "Name": "mkdirp",
+          "Version": "0.5.1"
+        },
+        {
+          "ID": "ms@0.7.1",
+          "Name": "ms",
+          "Version": "0.7.1"
+        },
+        {
+          "ID": "mute-stream@0.0.6",
+          "Name": "mute-stream",
+          "Version": "0.0.6"
+        },
+        {
+          "ID": "nan@2.5.0",
+          "Name": "nan",
+          "Version": "2.5.0"
+        },
+        {
+          "ID": "natural-compare@1.2.2",
+          "Name": "natural-compare",
+          "Version": "1.2.2"
+        },
+        {
+          "ID": "ncp@0.4.2",
+          "Name": "ncp",
+          "Version": "0.4.2"
+        },
+        {
+          "ID": "node-libs-browser@0.7.0",
+          "Name": "node-libs-browser",
+          "Version": "0.7.0"
+        },
+        {
+          "ID": "node-pre-gyp@0.6.32",
+          "Name": "node-pre-gyp",
+          "Version": "0.6.32"
+        },
+        {
+          "ID": "node-uuid@1.4.7",
+          "Name": "node-uuid",
+          "Version": "1.4.7"
+        },
+        {
+          "ID": "nomnom@1.8.1",
+          "Name": "nomnom",
+          "Version": "1.8.1"
+        },
+        {
+          "ID": "nopt@3.0.6",
+          "Name": "nopt",
+          "Version": "3.0.6"
+        },
+        {
+          "ID": "normalize-package-data@2.3.5",
+          "Name": "normalize-package-data",
+          "Version": "2.3.5"
+        },
+        {
+          "ID": "normalize-path@2.0.1",
+          "Name": "normalize-path",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "npmlog@4.0.2",
+          "Name": "npmlog",
+          "Version": "4.0.2"
+        },
+        {
+          "ID": "nth-check@1.0.1",
+          "Name": "nth-check",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "number-is-nan@1.0.1",
+          "Name": "number-is-nan",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "oauth-sign@0.4.0",
+          "Name": "oauth-sign",
+          "Version": "0.4.0"
+        },
+        {
+          "ID": "object-assign@4.1.0",
+          "Name": "object-assign",
+          "Version": "4.1.0"
+        },
+        {
+          "ID": "object.omit@2.0.1",
+          "Name": "object.omit",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "once@1.4.0",
+          "Name": "once",
+          "Version": "1.4.0"
+        },
+        {
+          "ID": "optimist@0.6.1",
+          "Name": "optimist",
+          "Version": "0.6.1"
+        },
+        {
+          "ID": "optional-dev-dependency@2.0.0",
+          "Name": "optional-dev-dependency",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "optionator@0.8.2",
+          "Name": "optionator",
+          "Version": "0.8.2"
+        },
+        {
+          "ID": "os-browserify@0.2.1",
+          "Name": "os-browserify",
+          "Version": "0.2.1"
+        },
+        {
+          "ID": "os-homedir@1.0.2",
+          "Name": "os-homedir",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "os-locale@1.4.0",
+          "Name": "os-locale",
+          "Version": "1.4.0"
+        },
+        {
+          "ID": "os-tmpdir@1.0.2",
+          "Name": "os-tmpdir",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "pako@0.2.9",
+          "Name": "pako",
+          "Version": "0.2.9"
+        },
+        {
+          "ID": "parse-glob@3.0.4",
+          "Name": "parse-glob",
+          "Version": "3.0.4"
+        },
+        {
+          "ID": "parse-json@2.2.0",
+          "Name": "parse-json",
+          "Version": "2.2.0"
+        },
+        {
+          "ID": "path-browserify@0.0.0",
+          "Name": "path-browserify",
+          "Version": "0.0.0"
+        },
+        {
+          "ID": "path-exists@2.1.0",
+          "Name": "path-exists",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "path-is-absolute@1.0.1",
+          "Name": "path-is-absolute",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "path-type@1.1.0",
+          "Name": "path-type",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "pathval@0.1.1",
+          "Name": "pathval",
+          "Version": "0.1.1"
+        },
+        {
+          "ID": "pbkdf2-compat@2.0.1",
+          "Name": "pbkdf2-compat",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "pify@2.3.0",
+          "Name": "pify",
+          "Version": "2.3.0"
+        },
+        {
+          "ID": "pinkie-promise@2.0.1",
+          "Name": "pinkie-promise",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "pinkie@2.0.4",
+          "Name": "pinkie",
+          "Version": "2.0.4"
+        },
+        {
+          "ID": "pkginfo@0.3.1",
+          "Name": "pkginfo",
+          "Version": "0.3.1"
+        },
+        {
+          "ID": "platform@1.3.3",
+          "Name": "platform",
+          "Version": "1.3.3"
+        },
+        {
+          "ID": "prelude-ls@1.1.2",
+          "Name": "prelude-ls",
+          "Version": "1.1.2"
+        },
+        {
+          "ID": "preserve@0.2.0",
+          "Name": "preserve",
+          "Version": "0.2.0"
+        },
+        {
+          "ID": "private@0.1.6",
+          "Name": "private",
+          "Version": "0.1.6"
+        },
+        {
+          "ID": "process-nextick-args@1.0.7",
+          "Name": "process-nextick-args",
+          "Version": "1.0.7"
+        },
+        {
+          "ID": "process@0.11.9",
+          "Name": "process",
+          "Version": "0.11.9"
+        },
+        {
+          "ID": "prompt@0.2.14",
+          "Name": "prompt",
+          "Version": "0.2.14"
+        },
+        {
+          "ID": "prr@0.0.0",
+          "Name": "prr",
+          "Version": "0.0.0"
+        },
+        {
+          "ID": "pseudomap@1.0.2",
+          "Name": "pseudomap",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "punycode@1.4.1",
+          "Name": "punycode",
+          "Version": "1.4.1"
+        },
+        {
+          "ID": "qs@1.2.2",
+          "Name": "qs",
+          "Version": "1.2.2"
+        },
+        {
+          "ID": "querystring-es3@0.2.1",
+          "Name": "querystring-es3",
+          "Version": "0.2.1"
+        },
+        {
+          "ID": "querystring@0.2.0",
+          "Name": "querystring",
+          "Version": "0.2.0"
+        },
+        {
+          "ID": "qunit-extras@3.0.0",
+          "Name": "qunit-extras",
+          "Version": "3.0.0"
+        },
+        {
+          "ID": "qunitjs@2.1.0",
+          "Name": "qunitjs",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "randomatic@1.1.6",
+          "Name": "randomatic",
+          "Version": "1.1.6"
+        },
+        {
+          "ID": "rc@1.1.6",
+          "Name": "rc",
+          "Version": "1.1.6"
+        },
+        {
+          "ID": "read-pkg-up@1.0.1",
+          "Name": "read-pkg-up",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "read-pkg@1.1.0",
+          "Name": "read-pkg",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "read@1.0.7",
+          "Name": "read",
+          "Version": "1.0.7"
+        },
+        {
+          "ID": "readable-stream@2.2.2",
+          "Name": "readable-stream",
+          "Version": "2.2.2"
+        },
+        {
+          "ID": "readdirp@2.1.0",
+          "Name": "readdirp",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "regenerate@1.3.2",
+          "Name": "regenerate",
+          "Version": "1.3.2"
+        },
+        {
+          "ID": "regenerator-runtime@0.10.1",
+          "Name": "regenerator-runtime",
+          "Version": "0.10.1"
+        },
+        {
+          "ID": "regenerator-transform@0.9.8",
+          "Name": "regenerator-transform",
+          "Version": "0.9.8"
+        },
+        {
+          "ID": "regex-cache@0.4.3",
+          "Name": "regex-cache",
+          "Version": "0.4.3"
+        },
+        {
+          "ID": "regexpu-core@2.0.0",
+          "Name": "regexpu-core",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "regjsgen@0.2.0",
+          "Name": "regjsgen",
+          "Version": "0.2.0"
+        },
+        {
+          "ID": "regjsparser@0.1.5",
+          "Name": "regjsparser",
+          "Version": "0.1.5"
+        },
+        {
+          "ID": "repeat-element@1.1.2",
+          "Name": "repeat-element",
+          "Version": "1.1.2"
+        },
+        {
+          "ID": "repeat-string@1.6.1",
+          "Name": "repeat-string",
+          "Version": "1.6.1"
+        },
+        {
+          "ID": "repeating@2.0.1",
+          "Name": "repeating",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "request@2.79.0",
+          "Name": "request",
+          "Version": "2.79.0"
+        },
+        {
+          "ID": "require-directory@2.1.1",
+          "Name": "require-directory",
+          "Version": "2.1.1"
+        },
+        {
+          "ID": "require-main-filename@1.0.1",
+          "Name": "require-main-filename",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "requirejs@2.3.2",
+          "Name": "requirejs",
+          "Version": "2.3.2"
+        },
+        {
+          "ID": "reserved-words@0.1.1",
+          "Name": "reserved-words",
+          "Version": "0.1.1"
+        },
+        {
+          "ID": "resolve@1.2.0",
+          "Name": "resolve",
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "resumer@0.0.0",
+          "Name": "resumer",
+          "Version": "0.0.0"
+        },
+        {
+          "ID": "revalidator@0.1.8",
+          "Name": "revalidator",
+          "Version": "0.1.8"
+        },
+        {
+          "ID": "right-align@0.1.3",
+          "Name": "right-align",
+          "Version": "0.1.3"
+        },
+        {
+          "ID": "rimraf@2.5.4",
+          "Name": "rimraf",
+          "Version": "2.5.4"
+        },
+        {
+          "ID": "ripemd160@0.2.0",
+          "Name": "ripemd160",
+          "Version": "0.2.0"
+        },
+        {
+          "ID": "sauce-tunnel@2.5.0",
+          "Name": "sauce-tunnel",
+          "Version": "2.5.0"
+        },
+        {
+          "ID": "semver@5.3.0",
+          "Name": "semver",
+          "Version": "5.3.0"
+        },
+        {
+          "ID": "set-blocking@2.0.0",
+          "Name": "set-blocking",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "set-immediate-shim@1.0.1",
+          "Name": "set-immediate-shim",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "setimmediate@1.0.5",
+          "Name": "setimmediate",
+          "Version": "1.0.5"
+        },
+        {
+          "ID": "sha.js@2.2.6",
+          "Name": "sha.js",
+          "Version": "2.2.6"
+        },
+        {
+          "ID": "shebang-command@1.2.0",
+          "Name": "shebang-command",
+          "Version": "1.2.0"
+        },
+        {
+          "ID": "shebang-regex@1.0.0",
+          "Name": "shebang-regex",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "signal-exit@3.0.2",
+          "Name": "signal-exit",
+          "Version": "3.0.2"
+        },
+        {
+          "ID": "slash@1.0.0",
+          "Name": "slash",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "sntp@0.2.4",
+          "Name": "sntp",
+          "Version": "0.2.4"
+        },
+        {
+          "ID": "source-list-map@0.1.7",
+          "Name": "source-list-map",
+          "Version": "0.1.7"
+        },
+        {
+          "ID": "source-map-support@0.4.7",
+          "Name": "source-map-support",
+          "Version": "0.4.7"
+        },
+        {
+          "ID": "source-map@0.4.4",
+          "Name": "source-map",
+          "Version": "0.4.4"
+        },
+        {
+          "ID": "spdx-correct@1.0.2",
+          "Name": "spdx-correct",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "spdx-expression-parse@1.0.4",
+          "Name": "spdx-expression-parse",
+          "Version": "1.0.4"
+        },
+        {
+          "ID": "spdx-license-ids@1.2.2",
+          "Name": "spdx-license-ids",
+          "Version": "1.2.2"
+        },
+        {
+          "ID": "split@1.0.0",
+          "Name": "split",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "sprintf-js@1.0.3",
+          "Name": "sprintf-js",
+          "Version": "1.0.3"
+        },
+        {
+          "ID": "sshpk@1.10.1",
+          "Name": "sshpk",
+          "Version": "1.10.1"
+        },
+        {
+          "ID": "stack-trace@0.0.9",
+          "Name": "stack-trace",
+          "Version": "0.0.9"
+        },
+        {
+          "ID": "stream-browserify@2.0.1",
+          "Name": "stream-browserify",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "stream-combiner@0.0.4",
+          "Name": "stream-combiner",
+          "Version": "0.0.4"
+        },
+        {
+          "ID": "stream-http@2.5.0",
+          "Name": "stream-http",
+          "Version": "2.5.0"
+        },
+        {
+          "ID": "string_decoder@0.10.31",
+          "Name": "string_decoder",
+          "Version": "0.10.31"
+        },
+        {
+          "ID": "string-width@1.0.2",
+          "Name": "string-width",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "stringstream@0.0.5",
+          "Name": "stringstream",
+          "Version": "0.0.5"
+        },
+        {
+          "ID": "strip-ansi@3.0.1",
+          "Name": "strip-ansi",
+          "Version": "3.0.1"
+        },
+        {
+          "ID": "strip-bom@2.0.0",
+          "Name": "strip-bom",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "strip-json-comments@1.0.4",
+          "Name": "strip-json-comments",
+          "Version": "1.0.4"
+        },
+        {
+          "ID": "supports-color@0.2.0",
+          "Name": "supports-color",
+          "Version": "0.2.0"
+        },
+        {
+          "ID": "tapable@0.1.10",
+          "Name": "tapable",
+          "Version": "0.1.10"
+        },
+        {
+          "ID": "tape@2.3.0",
+          "Name": "tape",
+          "Version": "2.3.0"
+        },
+        {
+          "ID": "tar-pack@3.3.0",
+          "Name": "tar-pack",
+          "Version": "3.3.0"
+        },
+        {
+          "ID": "tar@2.2.1",
+          "Name": "tar",
+          "Version": "2.2.1"
+        },
+        {
+          "ID": "through@2.3.8",
+          "Name": "through",
+          "Version": "2.3.8"
+        },
+        {
+          "ID": "timers-browserify@2.0.2",
+          "Name": "timers-browserify",
+          "Version": "2.0.2"
+        },
+        {
+          "ID": "to-arraybuffer@1.0.1",
+          "Name": "to-arraybuffer",
+          "Version": "1.0.1"
+        },
+        {
+          "ID": "to-double-quotes@2.0.0",
+          "Name": "to-double-quotes",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "to-fast-properties@1.0.2",
+          "Name": "to-fast-properties",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "to-single-quotes@2.0.1",
+          "Name": "to-single-quotes",
+          "Version": "2.0.1"
+        },
+        {
+          "ID": "tough-cookie@2.3.2",
+          "Name": "tough-cookie",
+          "Version": "2.3.2"
+        },
+        {
+          "ID": "tty-browserify@0.0.0",
+          "Name": "tty-browserify",
+          "Version": "0.0.0"
+        },
+        {
+          "ID": "tunnel-agent@0.4.3",
+          "Name": "tunnel-agent",
+          "Version": "0.4.3"
+        },
+        {
+          "ID": "tweetnacl@0.14.5",
+          "Name": "tweetnacl",
+          "Version": "0.14.5"
+        },
+        {
+          "ID": "type-check@0.3.2",
+          "Name": "type-check",
+          "Version": "0.3.2"
+        },
+        {
+          "ID": "uglify-js@2.7.5",
+          "Name": "uglify-js",
+          "Version": "2.7.5"
+        },
+        {
+          "ID": "uglify-to-browserify@1.0.2",
+          "Name": "uglify-to-browserify",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "uid-number@0.0.6",
+          "Name": "uid-number",
+          "Version": "0.0.6"
+        },
+        {
+          "ID": "underscore@1.6.0",
+          "Name": "underscore",
+          "Version": "1.6.0"
+        },
+        {
+          "ID": "url-join@1.1.0",
+          "Name": "url-join",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "url@0.11.0",
+          "Name": "url",
+          "Version": "0.11.0"
+        },
+        {
+          "ID": "urlgrey@0.4.0",
+          "Name": "urlgrey",
+          "Version": "0.4.0"
+        },
+        {
+          "ID": "util-deprecate@1.0.2",
+          "Name": "util-deprecate",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "util@0.10.3",
+          "Name": "util",
+          "Version": "0.10.3"
+        },
+        {
+          "ID": "utile@0.2.1",
+          "Name": "utile",
+          "Version": "0.2.1"
+        },
+        {
+          "ID": "uuid@2.0.3",
+          "Name": "uuid",
+          "Version": "2.0.3"
+        },
+        {
+          "ID": "validate-npm-package-license@3.0.1",
+          "Name": "validate-npm-package-license",
+          "Version": "3.0.1"
+        },
+        {
+          "ID": "verror@1.3.6",
+          "Name": "verror",
+          "Version": "1.3.6"
+        },
+        {
+          "ID": "vm-browserify@0.0.4",
+          "Name": "vm-browserify",
+          "Version": "0.0.4"
+        },
+        {
+          "ID": "vow-fs@0.3.6",
+          "Name": "vow-fs",
+          "Version": "0.3.6"
+        },
+        {
+          "ID": "vow-queue@0.4.2",
+          "Name": "vow-queue",
+          "Version": "0.4.2"
+        },
+        {
+          "ID": "vow@0.4.13",
+          "Name": "vow",
+          "Version": "0.4.13"
+        },
+        {
+          "ID": "watchpack@0.2.9",
+          "Name": "watchpack",
+          "Version": "0.2.9"
+        },
+        {
+          "ID": "webpack-core@0.6.9",
+          "Name": "webpack-core",
+          "Version": "0.6.9"
+        },
+        {
+          "ID": "webpack@1.14.0",
+          "Name": "webpack",
+          "Version": "1.14.0"
+        },
+        {
+          "ID": "which-module@1.0.0",
+          "Name": "which-module",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "which@1.2.12",
+          "Name": "which",
+          "Version": "1.2.12"
+        },
+        {
+          "ID": "wide-align@1.1.0",
+          "Name": "wide-align",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "window-size@0.2.0",
+          "Name": "window-size",
+          "Version": "0.2.0"
+        },
+        {
+          "ID": "winston@0.8.3",
+          "Name": "winston",
+          "Version": "0.8.3"
+        },
+        {
+          "ID": "wordwrap@1.0.0",
+          "Name": "wordwrap",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "wrap-ansi@2.1.0",
+          "Name": "wrap-ansi",
+          "Version": "2.1.0"
+        },
+        {
+          "ID": "wrappy@1.0.2",
+          "Name": "wrappy",
+          "Version": "1.0.2"
+        },
+        {
+          "ID": "xmlbuilder@3.1.0",
+          "Name": "xmlbuilder",
+          "Version": "3.1.0"
+        },
+        {
+          "ID": "xtend@4.0.1",
+          "Name": "xtend",
+          "Version": "4.0.1"
+        },
+        {
+          "ID": "y18n@3.2.1",
+          "Name": "y18n",
+          "Version": "3.2.1"
+        },
+        {
+          "ID": "yallist@2.0.0",
+          "Name": "yallist",
+          "Version": "2.0.0"
+        },
+        {
+          "ID": "yargs-parser@4.2.0",
+          "Name": "yargs-parser",
+          "Version": "4.2.0"
+        },
+        {
+          "ID": "yargs@6.5.0",
+          "Name": "yargs",
+          "Version": "6.5.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 117,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 6,
+    "BySeverity": {
+      "CRITICAL": 15,
+      "HIGH": 48,
+      "MEDIUM": 25,
+      "LOW": 6,
+      "UNKNOWN": 23
+    },
+    "ManualReview": [
+      {
+        "PkgName": "defined",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      },
+      {
+        "PkgName": "jsonify",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      },
+      {
+        "PkgName": "path-browserify",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      },
+      {
+        "PkgName": "prr",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      },
+      {
+        "PkgName": "resumer",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      },
+      {
+        "PkgName": "tty-browserify",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "No source snippets available \u2014 package detected but never used in code."
+      }
+    ]
+  },
+  "X-HostPackage": {
+    "Name": "lodash",
+    "Version": "4.17.4",
+    "Findings": [
+      {
+        "VulnerabilityID": "CVE-2018-3721",
+        "PkgName": "lodash",
+        "InstalledVersion": "4.17.4",
+        "FixedVersion": "4.17.5",
+        "Status": "fixed",
+        "Severity": "UNKNOWN",
+        "Title": "lodash node module before 4",
+        "Description": "lodash node module before 4.17.5 suffers from a Modification of Assumed-Immutable Data (MAID) vulnerability via defaultsDeep, merge, and mergeWith functions, which allows a malicious user to modify the prototype of \"Object\" via __proto__, causing the addition or modification of an existing property that will exist on all objects.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-3721",
+        "CweIDs": [
+          "CWE-471"
+        ],
+        "PublishedDate": "2018-06-07T02:00:00.000Z",
+        "LastModifiedDate": "2024-09-16T22:34:54.590Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2019-1010266",
+        "PkgName": "lodash",
+        "InstalledVersion": "4.17.4",
+        "FixedVersion": "4.17.11",
+        "Status": "fixed",
+        "Severity": "UNKNOWN",
+        "Title": "lodash prior to 4",
+        "Description": "lodash prior to 4.17.11 is affected by: CWE-400: Uncontrolled Resource Consumption. The impact is: Denial of service. The component is: Date handler. The attack vector is: Attacker provides very long strings, which the library attempts to match using a regular expression. The fixed version is: 4.17.11.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-1010266",
+        "CweIDs": [
+          "CWE-400"
+        ],
+        "PublishedDate": "2019-07-17T20:25:30.000Z",
+        "LastModifiedDate": "2024-08-05T03:07:18.476Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2020-28500",
+        "PkgName": "lodash",
+        "InstalledVersion": "4.17.4",
+        "FixedVersion": "4.17.21",
+        "Status": "fixed",
+        "Severity": "MEDIUM",
+        "Title": "Lodash versions prior to 4",
+        "Description": "Lodash versions prior to 4.17.21 are vulnerable to Regular Expression Denial of Service (ReDoS) via the toNumber, trim and trimEnd functions.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-28500",
+        "CweIDs": [],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 5.3
+          }
+        },
+        "PublishedDate": "2021-02-15T11:10:16.225Z",
+        "LastModifiedDate": "2024-09-16T22:15:52.206Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2020-8203",
+        "PkgName": "lodash",
+        "InstalledVersion": "4.17.4",
+        "FixedVersion": "4.17.20",
+        "Status": "fixed",
+        "Severity": "UNKNOWN",
+        "Title": "Prototype pollution attack when using _",
+        "Description": "Prototype pollution attack when using _.zipObjectDeep in lodash before 4.17.20.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203",
+        "CweIDs": [
+          "CWE-770"
+        ],
+        "PublishedDate": "2020-07-15T16:10:27.000Z",
+        "LastModifiedDate": "2024-08-04T09:56:28.214Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2021-23337",
+        "PkgName": "lodash",
+        "InstalledVersion": "4.17.4",
+        "FixedVersion": "4.17.21",
+        "Status": "fixed",
+        "Severity": "HIGH",
+        "Title": "Lodash versions prior to 4",
+        "Description": "Lodash versions prior to 4.17.21 are vulnerable to Command Injection via the template function.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337",
+        "CweIDs": [],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 7.2
+          }
+        },
+        "PublishedDate": "2021-02-15T12:15:14.715Z",
+        "LastModifiedDate": "2024-09-16T19:15:17.074Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2025-13465",
+        "PkgName": "lodash",
+        "InstalledVersion": "4.17.4",
+        "FixedVersion": "4.17.23",
+        "Status": "fixed",
+        "Severity": "MEDIUM",
+        "Title": "Lodash versions 4",
+        "Description": "Lodash versions 4.0.0 through 4.17.22 are vulnerable to prototype pollution in the _.unset\u00a0and _.omit\u00a0functions. An attacker can pass crafted paths which cause Lodash to delete methods from global prototypes.\n\nThe issue permits deletion of properties but does not allow overwriting their original behavior.\n\nThis issue is patched on 4.17.23",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-13465",
+        "CweIDs": [
+          "CWE-1321"
+        ],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 6.9
+          }
+        },
+        "PublishedDate": "2026-01-21T19:05:28.846Z",
+        "LastModifiedDate": "2026-01-21T19:43:38.268Z",
+        "X-Tier": "HOST"
+      }
+    ]
+  }
+}

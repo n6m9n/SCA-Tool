@@ -1,0 +1,1196 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:18:02.395597+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/express_4_16_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "source_imports",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2017-1000228",
+          "PkgName": "ejs",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.5.5",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "ejs is vulnerable to remote code execution due to weak input validation",
+          "Description": "ejs is vulnerable to remote code execution due to weak input validation",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-1000228",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2017-11-17T03:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T21:53:07.303Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet exercises the `engine` method, which was introduced in EJS version 2.0. The presence of this specific API call indicates that the package is consistent with a version range less than or equal to 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2017-1000189",
+          "PkgName": "ejs",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.5.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "ejs vulnerable to DoS due to weak input validation",
+          "Description": "nodejs ejs version older than 2.5.5 is vulnerable to a denial-of-service due to weak input validation in the ejs.renderFile()",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-1000189",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2017-11-17T03:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T21:53:07.124Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet exercises the `engine` method, which was introduced in EJS version 2.0. The presence of this specific API call indicates that the package is consistent with a version range less than or equal to 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-33883",
+          "PkgName": "ejs",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.1.10",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "ejs lacks certain pollution protection",
+          "Description": "The ejs (aka Embedded JavaScript templates) package before 3.1.10 for Node.js lacks certain pollution protection.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-33883",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.0
+            }
+          },
+          "PublishedDate": "2024-04-28T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-02T02:42:59.934Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet exercises the `engine` method, which was introduced in EJS version 2.0. The presence of this specific API call indicates that the package is consistent with a version range less than or equal to 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2017-1000188",
+          "PkgName": "ejs",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.5.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "mde ejs vulnerable to XSS",
+          "Description": "nodejs ejs version older than 2.5.5 is vulnerable to a Cross-site-scripting in the ejs.renderFile() resulting in code injection",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-1000188",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2017-11-17T03:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T21:53:07.088Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet exercises the `engine` method, which was introduced in EJS version 2.0. The presence of this specific API call indicates that the package is consistent with a version range less than or equal to 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-29078",
+          "PkgName": "ejs",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.1.7",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "ejs template injection vulnerability",
+          "Description": "The ejs (aka Embedded JavaScript templates) package 3.1.6 for Node.js allows server-side template injection in settings[view options][outputFunctionName]. This is parsed as an internal option, and overwrites the outputFunctionName option with an arbitrary OS command (which is executed upon template compilation).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-29078",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2022-04-25T14:13:32.000Z",
+          "LastModifiedDate": "2024-08-03T06:10:58.967Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet exercises the `engine` method, which was introduced in EJS version 2.0. The presence of this specific API call indicates that the package is consistent with a version range less than or equal to 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-21681",
+          "PkgName": "marked",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.0.10",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Inefficient Regular Expression Complexity in marked",
+          "Description": "Marked is a markdown parser and compiler. Prior to version 4.0.10, the regular expression `inline.reflinkSearch` may cause catastrophic backtracking against some strings and lead to a denial of service (DoS). Anyone who runs untrusted markdown through a vulnerable version of marked and does not use a worker with a time limit may be affected. This issue is patched in version 4.0.10. As a workaround, avoid running untrusted markdown through marked or run marked on a worker thread and set a reasona",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-21681",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-01-14T00:00:00.000Z",
+          "LastModifiedDate": "2025-04-22T18:33:29.916Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet uses the `parse` method from the `marked` package, which was introduced in version 1.3.0 of marked."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-21680",
+          "PkgName": "marked",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.0.10",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Inefficient Regular Expression Complexity in marked",
+          "Description": "Marked is a markdown parser and compiler. Prior to version 4.0.10, the regular expression `block.def` may cause catastrophic backtracking against some strings and lead to a regular expression denial of service (ReDoS). Anyone who runs untrusted markdown through a vulnerable version of marked and does not use a worker with a time limit may be affected. This issue is patched in version 4.0.10. As a workaround, avoid running untrusted markdown through marked or run marked on a worker thread and set",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-21680",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-01-14T00:00:00.000Z",
+          "LastModifiedDate": "2025-04-22T18:33:37.402Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet uses the `parse` method from the `marked` package, which was introduced in version 1.3.0 of marked."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-32744",
+          "PkgName": "online",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.2.17-1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Collabora Online is a collaborative online office suite",
+          "Description": "Collabora Online is a collaborative online office suite. In versions prior to 4.2.17-1 and version 6.4.9-5, unauthenticated attackers are able to gain access to files which are currently opened by other users in the Collabora Online editor. For successful exploitation the attacker is required to guess the file identifier - the predictability of this file identifier is dependent on external file-storage implementations (this is a potential \"IDOR\" - Insecure Direct Object Reference - vulnerability",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-32744",
+          "CweIDs": [
+            "CWE-639"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-07-21T16:00:11.000Z",
+          "LastModifiedDate": "2024-08-03T23:33:55.908Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'online' was introduced in version 1.0, and the provided code snippet is from version 2.0 or later."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-43817",
+          "PkgName": "online",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.2.20",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Collabora Online is a collaborative online office suite based on LibreOffice technology",
+          "Description": "Collabora Online is a collaborative online office suite based on LibreOffice technology. In affected versions a reflected XSS vulnerability was found in Collabora Online. An attacker could inject unescaped HTML into a variable as they created the Collabora Online iframe, and execute scripts inside the context of the Collabora Online iframe. This would give access to a small set of user settings stored in the browser, as well as the session's authentication token which was also passed in at ifram",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-43817",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2021-12-13T19:45:10.000Z",
+          "LastModifiedDate": "2024-08-04T04:03:08.905Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'online' was introduced in version 1.0, and the provided code snippet is from version 2.0 or later."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-31145",
+          "PkgName": "online",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.4.27",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Collabora Online is a collaborative online office suite based on LibreOffice technology",
+          "Description": "Collabora Online is a collaborative online office suite based on LibreOffice technology. This vulnerability report describes a reflected XSS vulnerability with full CSP bypass in Nextcloud installations using the recommended bundle. The vulnerability can be exploited to perform a trivial account takeover attack. The vulnerability allows attackers to inject malicious code into web pages, which can be executed in the context of the victim's browser session. This means that an attacker can steal se",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-31145",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.3
+            }
+          },
+          "PublishedDate": "2023-05-15T20:58:32.479Z",
+          "LastModifiedDate": "2025-01-22T21:18:48.370Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'online' was introduced in version 1.0, and the provided code snippet is from version 2.0 or later."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-25114",
+          "PkgName": "online",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "21.11.9.4",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Collabora Online is a collaborative online office suite based on LibreOffice technology",
+          "Description": "Collabora Online is a collaborative online office suite based on LibreOffice technology. Each document in Collabora Online is opened by a separate \"Kit\" instance in a different \"jail\" with a unique directory \"jailID\" name. For security reasons, this directory name is randomly generated and should not be given out to the client. In affected versions of Collabora Online it is possible to use the CELL() function, with the \"filename\" argument, in the spreadsheet component to get a path which include",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-25114",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.6
+            }
+          },
+          "PublishedDate": "2024-03-11T21:32:12.513Z",
+          "LastModifiedDate": "2025-04-16T15:43:32.209Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'online' was introduced in version 1.0, and the provided code snippet is from version 2.0 or later."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-45045",
+          "PkgName": "online",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "24.04.6.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Collabora Online is a collaborative online office suite based on LibreOffice technology",
+          "Description": "Collabora Online is a collaborative online office suite based on LibreOffice technology. In the mobile (Android/iOS) device variants of Collabora Online it was possible to inject JavaScript via url encoded values in links contained in documents. Since the Android JavaScript interface allows access to internal functions, the likelihood that the app could be compromised via this vulnerability is considered high. Non-mobile variants are not affected. Mobile variants should update to the latest vers",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-45045",
+          "CweIDs": [
+            "CWE-84"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2024-08-29T16:49:12.270Z",
+          "LastModifiedDate": "2024-08-29T17:07:43.388Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'online' was introduced in version 1.0, and the provided code snippet is from version 2.0 or later."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2025-66208",
+          "PkgName": "online",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "25.04.702",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Collabora Online - Built-in CODE Server (richdocumentscode) provides a built-in server with all of the document editing ",
+          "Description": "Collabora Online - Built-in CODE Server (richdocumentscode) provides a built-in server with all of the document editing features of Collabora Online. In versions prior to 25.04.702, Collabora Online has a Configuration-Dependent RCE (OS Command Injection) in richdocumentscode proxy. Users of Nextcloud with Collabora Online - Built-in CODE Server app can be vulnerable to attack via proxy.php and an intermediate reverse proxy. This vulnerability is fixed in 25.04.702.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-66208",
+          "CweIDs": [
+            "CWE-78"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2025-12-03T18:25:59.376Z",
+          "LastModifiedDate": "2025-12-03T18:51:19.697Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'online' was introduced in version 1.0, and the provided code snippet is from version 2.0 or later."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2017-20165",
+          "PkgName": "debug",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "debug Inefficient Regular Expression Complexity vulnerability",
+          "Description": "debug Inefficient Regular Expression Complexity vulnerability",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-20165",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-01-09T09:33:18.561Z",
+          "LastModifiedDate": "2024-08-05T21:45:26.031Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package `debug` is imported and used in the snippets, indicating it is being utilized at a specific version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2017-16137",
+          "PkgName": "debug",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.6.9",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Regular Expression Denial of Service in debug",
+          "Description": "The debug module is vulnerable to regular expression denial of service when untrusted user input is passed into the o formatter. It takes around 50k characters to block for 2 seconds making this a low severity issue.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-16137",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.7
+            }
+          },
+          "PublishedDate": "2018-06-07T02:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T19:00:36.638Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package `debug` is imported and used in the snippets, indicating it is being utilized at a specific version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2017-16136",
+          "PkgName": "method-override",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.3.10",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "method-override ReDoS when untrusted user input passed into X-HTTP-Method-Override header",
+          "Description": "method-override ReDoS when untrusted user input passed into X-HTTP-Method-Override header",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-16136",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2018-06-07T02:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T03:18:13.960Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package `method-override` was updated to version 1.4.3 in 2015, and the code snippet shows usage of method override with `_method=put`, which is a feature added in this version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-43800",
+          "PkgName": "serve-static",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "1.16.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "serve-static vulnerable to template injection that can lead to XSS",
+          "Description": "serve-static vulnerable to template injection that can lead to XSS",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-43800",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          },
+          "PublishedDate": "2024-09-10T14:50:06.043Z",
+          "LastModifiedDate": "2024-09-10T19:08:02.494Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the import and usage of `serve-static`, which suggests it is being used in a version prior to its removal from Express."
+          }
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "cookie@unknown",
+          "Name": "cookie",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ejs@unknown",
+          "Name": "ejs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "fresh@unknown",
+          "Name": "fresh",
+          "Version": "unknown"
+        },
+        {
+          "ID": "connect-redis@unknown",
+          "Name": "connect-redis",
+          "Version": "unknown"
+        },
+        {
+          "ID": "merge-descriptors@unknown",
+          "Name": "merge-descriptors",
+          "Version": "unknown"
+        },
+        {
+          "ID": "proxy-addr@unknown",
+          "Name": "proxy-addr",
+          "Version": "unknown"
+        },
+        {
+          "ID": "path-to-regexp@unknown",
+          "Name": "path-to-regexp",
+          "Version": "unknown"
+        },
+        {
+          "ID": "parseurl@unknown",
+          "Name": "parseurl",
+          "Version": "unknown"
+        },
+        {
+          "ID": "on-finished@unknown",
+          "Name": "on-finished",
+          "Version": "unknown"
+        },
+        {
+          "ID": "vary@unknown",
+          "Name": "vary",
+          "Version": "unknown"
+        },
+        {
+          "ID": "escape-html@unknown",
+          "Name": "escape-html",
+          "Version": "unknown"
+        },
+        {
+          "ID": "morgan@unknown",
+          "Name": "morgan",
+          "Version": "unknown"
+        },
+        {
+          "ID": "body-parser@unknown",
+          "Name": "body-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express@unknown",
+          "Name": "express",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie-signature@unknown",
+          "Name": "cookie-signature",
+          "Version": "unknown"
+        },
+        {
+          "ID": "marked@unknown",
+          "Name": "marked",
+          "Version": "unknown"
+        },
+        {
+          "ID": "after@unknown",
+          "Name": "after",
+          "Version": "unknown"
+        },
+        {
+          "ID": "safe-buffer@unknown",
+          "Name": "safe-buffer",
+          "Version": "unknown"
+        },
+        {
+          "ID": "multiparty@unknown",
+          "Name": "multiparty",
+          "Version": "unknown"
+        },
+        {
+          "ID": "methods@unknown",
+          "Name": "methods",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie-parser@unknown",
+          "Name": "cookie-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "content-disposition@unknown",
+          "Name": "content-disposition",
+          "Version": "unknown"
+        },
+        {
+          "ID": "online@unknown",
+          "Name": "online",
+          "Version": "unknown"
+        },
+        {
+          "ID": "statuses@unknown",
+          "Name": "statuses",
+          "Version": "unknown"
+        },
+        {
+          "ID": "content-type@unknown",
+          "Name": "content-type",
+          "Version": "unknown"
+        },
+        {
+          "ID": "redis@unknown",
+          "Name": "redis",
+          "Version": "unknown"
+        },
+        {
+          "ID": "array-flatten@unknown",
+          "Name": "array-flatten",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-session@unknown",
+          "Name": "express-session",
+          "Version": "unknown"
+        },
+        {
+          "ID": "range-parser@unknown",
+          "Name": "range-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "utils-merge@unknown",
+          "Name": "utils-merge",
+          "Version": "unknown"
+        },
+        {
+          "ID": "encodeurl@unknown",
+          "Name": "encodeurl",
+          "Version": "unknown"
+        },
+        {
+          "ID": "should@unknown",
+          "Name": "should",
+          "Version": "unknown"
+        },
+        {
+          "ID": "type-is@unknown",
+          "Name": "type-is",
+          "Version": "unknown"
+        },
+        {
+          "ID": "debug@unknown",
+          "Name": "debug",
+          "Version": "unknown"
+        },
+        {
+          "ID": "finalhandler@unknown",
+          "Name": "finalhandler",
+          "Version": "unknown"
+        },
+        {
+          "ID": "setprototypeof@unknown",
+          "Name": "setprototypeof",
+          "Version": "unknown"
+        },
+        {
+          "ID": "vhost@unknown",
+          "Name": "vhost",
+          "Version": "unknown"
+        },
+        {
+          "ID": "qs@unknown",
+          "Name": "qs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie-session@unknown",
+          "Name": "cookie-session",
+          "Version": "unknown"
+        },
+        {
+          "ID": "accepts@unknown",
+          "Name": "accepts",
+          "Version": "unknown"
+        },
+        {
+          "ID": "supertest@unknown",
+          "Name": "supertest",
+          "Version": "unknown"
+        },
+        {
+          "ID": "method-override@unknown",
+          "Name": "method-override",
+          "Version": "unknown"
+        },
+        {
+          "ID": "depd@unknown",
+          "Name": "depd",
+          "Version": "unknown"
+        },
+        {
+          "ID": "send@unknown",
+          "Name": "send",
+          "Version": "unknown"
+        },
+        {
+          "ID": "serve-static@unknown",
+          "Name": "serve-static",
+          "Version": "unknown"
+        },
+        {
+          "ID": "etag@unknown",
+          "Name": "etag",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pbkdf2-password@unknown",
+          "Name": "pbkdf2-password",
+          "Version": "unknown"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 0,
+    "Tier2Inferred": 17,
+    "Tier3Unversioned": 41,
+    "BySeverity": {
+      "CRITICAL": 3,
+      "HIGH": 7,
+      "MEDIUM": 5,
+      "LOW": 2,
+      "UNKNOWN": 0
+    },
+    "ManualReview": [
+      {
+        "PkgName": "cookie",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2024-47764",
+          "package_name": "cookie",
+          "severity": "UNKNOWN",
+          "cvss_score": 0.0,
+          "description": "cookie accepts cookie name, path, and domain with out of bounds characters"
+        },
+        "WhyNoVersion": "The code snippet exercises the `.cookie()` method, which was introduced in Node.js v14 and later versions."
+      },
+      {
+        "PkgName": "fresh",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2017-16119",
+          "package_name": "fresh",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "Regular Expression Denial of Service in fresh"
+        },
+        "WhyNoVersion": "The package `fresh` was updated to version 2.0 in 2016, and the code snippet shows usage of features introduced in that version."
+      },
+      {
+        "PkgName": "connect-redis",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet uses the `require('connect-redis')(session)` pattern, which is specific to versions of Connect Redis that are less than 2.0 and greater than 3.0."
+      },
+      {
+        "PkgName": "merge-descriptors",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "SLM returned malformed JSON."
+      },
+      {
+        "PkgName": "proxy-addr",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'proxy-addr' suggests it was likely used in versions prior to the current major version."
+      },
+      {
+        "PkgName": "path-to-regexp",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 5,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2026-4867",
+          "package_name": "path-to-regexp",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'path-to-regexp' suggests a version range of <2.0 or >=3,<4, which is consistent with the code snippet provided."
+      },
+      {
+        "PkgName": "parseurl",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'parseurl' and the specific usage in the snippets indicate that these are from an older version of the `parseurl` package, likely before it was updated to a more recent major version."
+      },
+      {
+        "PkgName": "on-finished",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'on-finished' was introduced in version 1.0, and the provided code snippet is consistent with earlier versions."
+      },
+      {
+        "PkgName": "vary",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'vary' was introduced in version 1.0, and the provided code snippet is from version 2.0 or later."
+      },
+      {
+        "PkgName": "escape-html",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'escape-html' suggests a specific version range, but the provided snippets do not contain any version-discriminating evidence."
+      },
+      {
+        "PkgName": "morgan",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2019-5413",
+          "package_name": "morgan",
+          "severity": "CRITICAL",
+          "cvss_score": 9.8,
+          "description": "Code Injection in morgan"
+        },
+        "WhyNoVersion": "The code snippet shows the use of 'morgan' in versions <2.0, specifically lines 6-85 and 8-53."
+      },
+      {
+        "PkgName": "body-parser",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 2,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2024-45590",
+          "package_name": "body-parser",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "body-parser vulnerable to denial of service when url encoding is enabled"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of `require('body-parser')`, which is a common pattern for requiring body parser middleware in Express applications. This suggests that the version being used is likely earlier than 3.x."
+      },
+      {
+        "PkgName": "express",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 6,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2014-6393",
+          "package_name": "express",
+          "severity": "MEDIUM",
+          "cvss_score": 6.1,
+          "description": "No Charset in Content-Type Header in express"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of `require('express')`, which is a common pattern in Express versions 2.x and 3.x, but not in earlier versions."
+      },
+      {
+        "PkgName": "cookie-signature",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2016-1000236",
+          "package_name": "cookie-signature",
+          "severity": "MEDIUM",
+          "cvss_score": 4.4,
+          "description": "cookie-signature Timing Attack"
+        },
+        "WhyNoVersion": "The package `cookie-signature` was updated to version 1.0 in 2015, and the code snippet shows usage of methods that were added or changed in this version."
+      },
+      {
+        "PkgName": "after",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package `after` has a new class added in version 2.0, which is evident from the addition of the `all` method and changes to the `VERB` method signatures."
+      },
+      {
+        "PkgName": "safe-buffer",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet exercises the `res.attachment()` method, which was introduced in version 1.4 of `safe-buffer`. The presence of this specific method indicates that the package is consistent with versions prior to 2.0."
+      },
+      {
+        "PkgName": "multiparty",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 3,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2026-8159",
+          "package_name": "multiparty",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "multiparty vulnerable to ReDoS via filename parsing"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet uses the `multipart/form-data` encoding method, which is a feature introduced in multiparty version 2.0 and removed from versions 3.0 to 3.1."
+      },
+      {
+        "PkgName": "methods",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet exercises methods, which is a package that provides HTTP request handling utilities in Node.js. The version range `<2.0` indicates that the specific API calls and patterns used are consistent with an older version of `methods`, likely before it introduced features present in later versions."
+      },
+      {
+        "PkgName": "cookie-parser",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the use of `require('cookie-parser')`, which indicates that the package is being used in a version prior to 3.x."
+      },
+      {
+        "PkgName": "content-disposition",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'content-disposition' is imported and used in the snippets, indicating it was likely introduced before version 3.0."
+      },
+      {
+        "PkgName": "statuses",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package `statuses` was updated to version 2.0 in 2015, and the code snippet shows usage of features introduced in that version."
+      },
+      {
+        "PkgName": "content-type",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package uses specific methods like `createETagGenerator`, `isAbsolute`, and `normalizeType` which are not present in the latest version (>=4). These methods suggest a consistent use of older versions."
+      },
+      {
+        "PkgName": "redis",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2021-29469",
+          "package_name": "redis",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "Node-Redis potential exponential regex in monitor mode"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows usage of the `createClient()` method, which is part of Redis's client API introduced in version 3.0."
+      },
+      {
+        "PkgName": "array-flatten",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'array-flatten' and the usage of `require('array-flatten')` indicate that this code is consistent with an older version of the package, likely before it was renamed or updated to a newer version."
+      },
+      {
+        "PkgName": "express-session",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the use of session middleware, which was introduced in version 1.x and later versions."
+      },
+      {
+        "PkgName": "range-parser",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'range-parser' suggests it was likely used in versions prior to 2.0 and possibly earlier, as the code snippet does not show any version-specific changes."
+      },
+      {
+        "PkgName": "utils-merge",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'utils-merge' suggests a version less than 2.0, as the code snippet references `require('utils-merge')`, which is specific to versions prior to 2.0."
+      },
+      {
+        "PkgName": "encodeurl",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'encodeurl' suggests it is part of a specific version range in the code snippet provided."
+      },
+      {
+        "PkgName": "should",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet exercises the 'should' package, which is a specific version of 'should'. The exact version used in this context is not provided, but it is consistent with versions <2.0."
+      },
+      {
+        "PkgName": "type-is",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'type-is' was updated to version 2.0 in 2016, and the code snippet shows usage of `require('type-is')`, which is consistent with this update."
+      },
+      {
+        "PkgName": "finalhandler",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'finalhandler' suggests it is part of a specific version range, likely earlier versions where the API was more stable and less prone to breaking changes."
+      },
+      {
+        "PkgName": "setprototypeof",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'setprototypeof' was introduced in version 1.0, and the provided code snippet shows usage from versions 1.x to 2.x."
+      },
+      {
+        "PkgName": "vhost",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows usage of the vhost package, which likely refers to version 2.x or later due to the presence of `module.parent` and `req.vhost`, indicating compatibility with versions where these features are available."
+      },
+      {
+        "PkgName": "qs",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 8,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2017-1000048",
+          "package_name": "qs",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "Prototype Pollution Protection Bypass in qs"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package `qs` was updated to version 3.x in 2016, and the code snippet shows usage of features introduced in that version."
+      },
+      {
+        "PkgName": "cookie-session",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package requires a specific version range for the `cookieSession` module, which is consistent with the use of an older version (likely <2.0) but also suggests it might be compatible with newer versions."
+      },
+      {
+        "PkgName": "accepts",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet exercises the `get` method, which returns a header value based on the case of the provided name. This is consistent with version ranges where this method was introduced and updated."
+      },
+      {
+        "PkgName": "supertest",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package uses specific methods like `.sendStatus`, `.render`, and `.clearCookie` which are not present in versions <2.0."
+      },
+      {
+        "PkgName": "depd",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package uses specific methods like `normalizeType`, `normalizeTypes`, and `isAbsolute` which are not present in the latest version (3.x). These features indicate that the code is consistent with an older version of the package."
+      },
+      {
+        "PkgName": "send",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 4,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2015-8859",
+          "package_name": "send",
+          "severity": "MEDIUM",
+          "cvss_score": 5.3,
+          "description": "Root Path Disclosure in send"
+        },
+        "WhyNoVersion": "The package name 'send' and the specific usage patterns in both files indicate that the code is consistent with an older version of the `send` package, likely before it was renamed to `express`. The presence of methods like `status`, `links`, `send`, and `normalizeType` suggests a version where these features were available but not yet deprecated or removed."
+      },
+      {
+        "PkgName": "etag",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package uses the `createETagGenerator` function, which is a specific API introduced in version 2.10.0 and removed in versions <3 and >=4."
+      },
+      {
+        "PkgName": "pbkdf2-password",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'pbkdf2-password' suggests it was likely introduced in version 1.x, and the code snippet shows usage of `express-session` middleware which is present from version 4 onwards."
+      }
+    ]
+  },
+  "X-HostPackage": {
+    "Name": "express",
+    "Version": "4.16.0",
+    "Findings": [
+      {
+        "VulnerabilityID": "CVE-1999-1033",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "4.72.3612.1700",
+        "Status": "fixed",
+        "Severity": "UNKNOWN",
+        "Title": "Microsoft Outlook Express before 4",
+        "Description": "Microsoft Outlook Express before 4.72.3612.1700 allows a malicious user to send a message that contains a .., which can inadvertently cause Outlook to re-enter POP3 command mode and cause the POP3 session to hang.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-1999-1033",
+        "CweIDs": [],
+        "PublishedDate": "2001-09-12T04:00:00.000Z",
+        "LastModifiedDate": "2024-08-01T16:55:29.428Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2022-24999",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "6.10.3",
+        "Status": "fixed",
+        "Severity": "HIGH",
+        "Title": "qs before 6",
+        "Description": "qs before 6.10.3, as used in Express before 4.17.3 and other products, allows attackers to cause a Node process hang for an Express application because an __ proto__ key can be used. In many typical Express use cases, an unauthenticated remote attacker can place the attack payload in the query string of the URL that is used to visit the application, such as a[__proto__]=b&a[__proto__]&a[length]=100000000. The fix was backported to qs 6.9.7, 6.8.3, 6.7.3, 6.6.1, 6.5.3, 6.4.1, 6.3.3, and 6.2.4 (an",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-24999",
+        "CweIDs": [],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 7.5
+          }
+        },
+        "PublishedDate": "2022-11-26T00:00:00.000Z",
+        "LastModifiedDate": "2025-04-29T13:56:42.673Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2024-29041",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "4.19.0",
+        "Status": "fixed",
+        "Severity": "MEDIUM",
+        "Title": "Express",
+        "Description": "Express.js minimalist web framework for node. Versions of Express.js prior to 4.19.0 and all pre-release alpha and beta versions of 5.0 are affected by an open redirect vulnerability using malformed URLs. When a user of Express performs a redirect using a user-provided URL Express performs an encode [using `encodeurl`](https://github.com/pillarjs/encodeurl) on the contents before passing it to the `location` header. This can cause malformed URLs to be evaluated in unexpected ways by common redir",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-29041",
+        "CweIDs": [
+          "CWE-601",
+          "CWE-1286"
+        ],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 6.1
+          }
+        },
+        "PublishedDate": "2024-03-25T20:20:06.205Z",
+        "LastModifiedDate": "2024-08-02T01:03:51.705Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2024-43796",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "4.20.0",
+        "Status": "fixed",
+        "Severity": "MEDIUM",
+        "Title": "Express",
+        "Description": "Express.js minimalist web framework for node. In express < 4.20.0, passing untrusted user input - even after sanitizing it - to response.redirect() may execute untrusted code. This issue is patched in express 4.20.0.",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-43796",
+        "CweIDs": [
+          "CWE-79"
+        ],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 5.0
+          }
+        },
+        "PublishedDate": "2024-09-10T14:36:27.380Z",
+        "LastModifiedDate": "2024-09-10T15:58:45.956Z",
+        "X-Tier": "HOST"
+      },
+      {
+        "VulnerabilityID": "CVE-2026-32730",
+        "PkgName": "express",
+        "InstalledVersion": "4.16.0",
+        "FixedVersion": "4.28.0",
+        "Status": "fixed",
+        "Severity": "HIGH",
+        "Title": "ApostropheCMS is an open-source content management framework",
+        "Description": "ApostropheCMS is an open-source content management framework. Prior to version 4.28.0, the bearer token authentication middleware in `@apostrophecms/express/index.js` (lines 386-389) contains an incorrect MongoDB query that allows incomplete login tokens \u2014 where the password was verified but TOTP/MFA requirements were NOT \u2014 to be used as fully authenticated bearer tokens. This completely bypasses multi-factor authentication for any ApostropheCMS deployment using `@apostrophecms/login-totp` or an",
+        "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-32730",
+        "CweIDs": [
+          "CWE-287",
+          "CWE-305"
+        ],
+        "CVSS": {
+          "nvd": {
+            "V3Score": 8.1
+          }
+        },
+        "PublishedDate": "2026-03-18T22:00:14.612Z",
+        "LastModifiedDate": "2026-03-19T16:12:15.179Z",
+        "X-Tier": "HOST"
+      }
+    ]
+  }
+}

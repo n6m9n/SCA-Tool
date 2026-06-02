@@ -1,0 +1,7 @@
+{
+  "name": "js_decode_uri_0_2_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "decode-uri-component": "0.2.0"
+  }
+}

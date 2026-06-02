@@ -1,0 +1,7 @@
+{
+  "label": "py_django_2_2_0",
+  "name": "django",
+  "version": "2.2.0",
+  "ecosystem": "python",
+  "clean": false
+}

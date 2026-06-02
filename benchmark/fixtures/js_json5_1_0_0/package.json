@@ -1,0 +1,7 @@
+{
+  "name": "js_json5_1_0_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "json5": "1.0.0"
+  }
+}

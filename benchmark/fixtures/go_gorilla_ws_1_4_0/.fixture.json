@@ -1,0 +1,7 @@
+{
+  "label": "go_gorilla_ws_1_4_0",
+  "name": "github.com/gorilla/websocket",
+  "version": "v1.4.0",
+  "ecosystem": "go",
+  "clean": false
+}

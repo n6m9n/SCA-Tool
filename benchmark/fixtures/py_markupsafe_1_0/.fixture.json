@@ -1,0 +1,7 @@
+{
+  "label": "py_markupsafe_1_0",
+  "name": "markupsafe",
+  "version": "1.0",
+  "ecosystem": "python",
+  "clean": false
+}

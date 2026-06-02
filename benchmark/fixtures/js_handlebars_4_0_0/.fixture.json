@@ -1,0 +1,7 @@
+{
+  "label": "js_handlebars_4_0_0",
+  "name": "handlebars",
+  "version": "4.0.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

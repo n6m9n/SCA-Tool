@@ -1,0 +1,7 @@
+{
+  "label": "py_pyyaml_5_1",
+  "name": "pyyaml",
+  "version": "5.1",
+  "ecosystem": "python",
+  "clean": false
+}

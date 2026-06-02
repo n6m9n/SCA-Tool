@@ -1,0 +1,7 @@
+{
+  "label": "js_axios_0_21_0",
+  "name": "axios",
+  "version": "0.21.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

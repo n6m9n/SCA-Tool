@@ -1,0 +1,7 @@
+{
+  "label": "js_jquery_3_4_0",
+  "name": "jquery",
+  "version": "3.4.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

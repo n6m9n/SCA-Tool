@@ -1,0 +1,7 @@
+{
+  "name": "js_node_fetch_2_6_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "node-fetch": "2.6.0"
+  }
+}

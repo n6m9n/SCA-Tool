@@ -1,0 +1,7 @@
+{
+  "label": "js_debug_2_6_0",
+  "name": "debug",
+  "version": "2.6.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

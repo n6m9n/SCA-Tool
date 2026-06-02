@@ -1,0 +1,7 @@
+{
+  "label": "js_express_4_19_0_clean",
+  "name": "express",
+  "version": "4.19.2",
+  "ecosystem": "javascript",
+  "clean": true
+}

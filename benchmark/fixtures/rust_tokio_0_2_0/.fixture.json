@@ -1,0 +1,7 @@
+{
+  "label": "rust_tokio_0_2_0",
+  "name": "tokio",
+  "version": "0.2.0",
+  "ecosystem": "rust",
+  "clean": false
+}

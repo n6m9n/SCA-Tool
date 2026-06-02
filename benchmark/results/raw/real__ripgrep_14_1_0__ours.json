@@ -1,0 +1,415 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:20:19.948713+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/ripgrep_14_1_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "Cargo.lock",
+      "Class": "lang-pkgs",
+      "Type": "lang-pkgs",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2012-5667",
+          "PkgName": "grep",
+          "InstalledVersion": "0.3.1",
+          "FixedVersion": "2.10",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Multiple integer overflows in GNU Grep before 2",
+          "Description": "Multiple integer overflows in GNU Grep before 2.11 might allow context-dependent attackers to execute arbitrary code via vectors involving a long input line that triggers a heap-based buffer overflow.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2012-5667",
+          "CweIDs": [],
+          "PublishedDate": "2013-01-03T11:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T21:14:16.359Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2016-3191",
+          "PkgName": "pcre2",
+          "InstalledVersion": "0.2.6",
+          "FixedVersion": "10.21",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "The compile_branch function in pcre_compile",
+          "Description": "The compile_branch function in pcre_compile.c in PCRE 8.x before 8.39 and pcre2_compile.c in PCRE2 before 10.22 mishandles patterns containing an (*ACCEPT) substring in conjunction with nested parentheses, which allows remote attackers to execute arbitrary code or cause a denial of service (stack-based buffer overflow) via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror, aka ZDI-CAN-3542.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-3191",
+          "CweIDs": [],
+          "PublishedDate": "2016-03-17T23:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T23:47:58.389Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2017-8399",
+          "PkgName": "pcre2",
+          "InstalledVersion": "0.2.6",
+          "FixedVersion": "10.30",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "PCRE2 before 10",
+          "Description": "PCRE2 before 10.30 has an out-of-bounds write caused by a stack-based buffer overflow in pcre2_match.c, related to a \"pattern with very many captures.\"",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2017-8399",
+          "CweIDs": [],
+          "PublishedDate": "2017-05-01T18:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T16:34:23.032Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-1586",
+          "PkgName": "pcre2",
+          "InstalledVersion": "0.2.6",
+          "FixedVersion": "10.40",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "An out-of-bounds read vulnerability was discovered in the PCRE2 library in the compile_xclass_matchingpath() function of",
+          "Description": "An out-of-bounds read vulnerability was discovered in the PCRE2 library in the compile_xclass_matchingpath() function of the pcre2_jit_compile.c file. This involves a unicode property matching issue in JIT-compiled regular expressions. The issue occurs because the character was not fully read in case-less matching within JIT.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-1586",
+          "CweIDs": [
+            "CWE-125"
+          ],
+          "PublishedDate": "2022-05-16T00:00:00.000Z",
+          "LastModifiedDate": "2025-03-06T08:18:54.168Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-1587",
+          "PkgName": "pcre2",
+          "InstalledVersion": "0.2.6",
+          "FixedVersion": "10.40",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "An out-of-bounds read vulnerability was discovered in the PCRE2 library in the get_recurse_data_length() function of the",
+          "Description": "An out-of-bounds read vulnerability was discovered in the PCRE2 library in the get_recurse_data_length() function of the pcre2_jit_compile.c file. This issue affects recursions in JIT-compiled regular expressions caused by duplicate data transfers.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-1587",
+          "CweIDs": [
+            "CWE-125"
+          ],
+          "PublishedDate": "2022-05-16T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T00:10:03.682Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-41409",
+          "PkgName": "pcre2",
+          "InstalledVersion": "0.2.6",
+          "FixedVersion": "10.41",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Integer overflow vulnerability in pcre2test before 10",
+          "Description": "Integer overflow vulnerability in pcre2test before 10.41 allows attackers to cause a denial of service or other unspecified impacts via negative input.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-41409",
+          "CweIDs": [],
+          "PublishedDate": "2023-07-18T00:00:00.000Z",
+          "LastModifiedDate": "2024-10-28T18:22:42.917Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "aho-corasick@1.1.2",
+          "Name": "aho-corasick",
+          "Version": "1.1.2"
+        },
+        {
+          "ID": "anyhow@1.0.79",
+          "Name": "anyhow",
+          "Version": "1.0.79"
+        },
+        {
+          "ID": "autocfg@1.1.0",
+          "Name": "autocfg",
+          "Version": "1.1.0"
+        },
+        {
+          "ID": "bstr@1.9.0",
+          "Name": "bstr",
+          "Version": "1.9.0"
+        },
+        {
+          "ID": "cc@1.0.83",
+          "Name": "cc",
+          "Version": "1.0.83"
+        },
+        {
+          "ID": "cfg-if@1.0.0",
+          "Name": "cfg-if",
+          "Version": "1.0.0"
+        },
+        {
+          "ID": "crossbeam-channel@0.5.10",
+          "Name": "crossbeam-channel",
+          "Version": "0.5.10"
+        },
+        {
+          "ID": "crossbeam-deque@0.8.4",
+          "Name": "crossbeam-deque",
+          "Version": "0.8.4"
+        },
+        {
+          "ID": "crossbeam-epoch@0.9.17",
+          "Name": "crossbeam-epoch",
+          "Version": "0.9.17"
+        },
+        {
+          "ID": "crossbeam-utils@0.8.18",
+          "Name": "crossbeam-utils",
+          "Version": "0.8.18"
+        },
+        {
+          "ID": "encoding_rs@0.8.33",
+          "Name": "encoding_rs",
+          "Version": "0.8.33"
+        },
+        {
+          "ID": "encoding_rs_io@0.1.7",
+          "Name": "encoding_rs_io",
+          "Version": "0.1.7"
+        },
+        {
+          "ID": "glob@0.3.1",
+          "Name": "glob",
+          "Version": "0.3.1"
+        },
+        {
+          "ID": "globset@0.4.14",
+          "Name": "globset",
+          "Version": "0.4.14"
+        },
+        {
+          "ID": "grep@0.3.1",
+          "Name": "grep",
+          "Version": "0.3.1"
+        },
+        {
+          "ID": "grep-cli@0.1.10",
+          "Name": "grep-cli",
+          "Version": "0.1.10"
+        },
+        {
+          "ID": "grep-matcher@0.1.7",
+          "Name": "grep-matcher",
+          "Version": "0.1.7"
+        },
+        {
+          "ID": "grep-pcre2@0.1.7",
+          "Name": "grep-pcre2",
+          "Version": "0.1.7"
+        },
+        {
+          "ID": "grep-printer@0.2.1",
+          "Name": "grep-printer",
+          "Version": "0.2.1"
+        },
+        {
+          "ID": "grep-regex@0.1.12",
+          "Name": "grep-regex",
+          "Version": "0.1.12"
+        },
+        {
+          "ID": "grep-searcher@0.1.13",
+          "Name": "grep-searcher",
+          "Version": "0.1.13"
+        },
+        {
+          "ID": "ignore@0.4.22",
+          "Name": "ignore",
+          "Version": "0.4.22"
+        },
+        {
+          "ID": "itoa@1.0.10",
+          "Name": "itoa",
+          "Version": "1.0.10"
+        },
+        {
+          "ID": "jemalloc-sys@0.5.4+5.3.0-patched",
+          "Name": "jemalloc-sys",
+          "Version": "0.5.4+5.3.0-patched"
+        },
+        {
+          "ID": "jemallocator@0.5.4",
+          "Name": "jemallocator",
+          "Version": "0.5.4"
+        },
+        {
+          "ID": "jobserver@0.1.27",
+          "Name": "jobserver",
+          "Version": "0.1.27"
+        },
+        {
+          "ID": "lexopt@0.3.0",
+          "Name": "lexopt",
+          "Version": "0.3.0"
+        },
+        {
+          "ID": "libc@0.2.151",
+          "Name": "libc",
+          "Version": "0.2.151"
+        },
+        {
+          "ID": "libm@0.2.8",
+          "Name": "libm",
+          "Version": "0.2.8"
+        },
+        {
+          "ID": "log@0.4.20",
+          "Name": "log",
+          "Version": "0.4.20"
+        },
+        {
+          "ID": "memchr@2.7.1",
+          "Name": "memchr",
+          "Version": "2.7.1"
+        },
+        {
+          "ID": "memmap2@0.9.3",
+          "Name": "memmap2",
+          "Version": "0.9.3"
+        },
+        {
+          "ID": "num-traits@0.2.17",
+          "Name": "num-traits",
+          "Version": "0.2.17"
+        },
+        {
+          "ID": "packed_simd@0.3.9",
+          "Name": "packed_simd",
+          "Version": "0.3.9"
+        },
+        {
+          "ID": "pcre2@0.2.6",
+          "Name": "pcre2",
+          "Version": "0.2.6"
+        },
+        {
+          "ID": "pcre2-sys@0.2.8",
+          "Name": "pcre2-sys",
+          "Version": "0.2.8"
+        },
+        {
+          "ID": "pkg-config@0.3.28",
+          "Name": "pkg-config",
+          "Version": "0.3.28"
+        },
+        {
+          "ID": "proc-macro2@1.0.76",
+          "Name": "proc-macro2",
+          "Version": "1.0.76"
+        },
+        {
+          "ID": "quote@1.0.35",
+          "Name": "quote",
+          "Version": "1.0.35"
+        },
+        {
+          "ID": "regex@1.10.2",
+          "Name": "regex",
+          "Version": "1.10.2"
+        },
+        {
+          "ID": "regex-automata@0.4.3",
+          "Name": "regex-automata",
+          "Version": "0.4.3"
+        },
+        {
+          "ID": "regex-syntax@0.8.2",
+          "Name": "regex-syntax",
+          "Version": "0.8.2"
+        },
+        {
+          "ID": "ripgrep@14.1.0",
+          "Name": "ripgrep",
+          "Version": "14.1.0"
+        },
+        {
+          "ID": "ryu@1.0.16",
+          "Name": "ryu",
+          "Version": "1.0.16"
+        },
+        {
+          "ID": "same-file@1.0.6",
+          "Name": "same-file",
+          "Version": "1.0.6"
+        },
+        {
+          "ID": "serde@1.0.195",
+          "Name": "serde",
+          "Version": "1.0.195"
+        },
+        {
+          "ID": "serde_derive@1.0.195",
+          "Name": "serde_derive",
+          "Version": "1.0.195"
+        },
+        {
+          "ID": "serde_json@1.0.111",
+          "Name": "serde_json",
+          "Version": "1.0.111"
+        },
+        {
+          "ID": "syn@2.0.48",
+          "Name": "syn",
+          "Version": "2.0.48"
+        },
+        {
+          "ID": "termcolor@1.4.0",
+          "Name": "termcolor",
+          "Version": "1.4.0"
+        },
+        {
+          "ID": "textwrap@0.16.0",
+          "Name": "textwrap",
+          "Version": "0.16.0"
+        },
+        {
+          "ID": "unicode-ident@1.0.12",
+          "Name": "unicode-ident",
+          "Version": "1.0.12"
+        },
+        {
+          "ID": "walkdir@2.4.0",
+          "Name": "walkdir",
+          "Version": "2.4.0"
+        },
+        {
+          "ID": "winapi@0.3.9",
+          "Name": "winapi",
+          "Version": "0.3.9"
+        },
+        {
+          "ID": "winapi-i686-pc-windows-gnu@0.4.0",
+          "Name": "winapi-i686-pc-windows-gnu",
+          "Version": "0.4.0"
+        },
+        {
+          "ID": "winapi-util@0.1.6",
+          "Name": "winapi-util",
+          "Version": "0.1.6"
+        },
+        {
+          "ID": "winapi-x86_64-pc-windows-gnu@0.4.0",
+          "Name": "winapi-x86_64-pc-windows-gnu",
+          "Version": "0.4.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 6,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 6
+    },
+    "ManualReview": []
+  }
+}

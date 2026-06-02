@@ -1,0 +1,82 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:55:10.758399+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_ejs_2_7_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-33883",
+          "PkgName": "ejs",
+          "InstalledVersion": "2.7.0",
+          "FixedVersion": "3.1.10",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "ejs lacks certain pollution protection",
+          "Description": "The ejs (aka Embedded JavaScript templates) package before 3.1.10 for Node.js lacks certain pollution protection.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-33883",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.0
+            }
+          },
+          "PublishedDate": "2024-04-28T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-02T02:42:59.934Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-29078",
+          "PkgName": "ejs",
+          "InstalledVersion": "2.7.0",
+          "FixedVersion": "3.1.7",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "ejs template injection vulnerability",
+          "Description": "The ejs (aka Embedded JavaScript templates) package 3.1.6 for Node.js allows server-side template injection in settings[view options][outputFunctionName]. This is parsed as an internal option, and overwrites the outputFunctionName option with an arbitrary OS command (which is executed upon template compilation).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-29078",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2022-04-25T14:13:32.000Z",
+          "LastModifiedDate": "2024-08-03T06:10:58.967Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "ejs@2.7.0",
+          "Name": "ejs",
+          "Version": "2.7.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 2,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 1,
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_ejs_2_7_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

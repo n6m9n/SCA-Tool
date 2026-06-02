@@ -1,0 +1,6 @@
+click>=8.0.0
+packaging>=21.0
+semver>=3.0.0
+ollama>=0.2.0
+rich>=13.0.0
+pyyaml>=6.0       # parse_pnpm_lock

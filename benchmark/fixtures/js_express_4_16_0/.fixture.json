@@ -1,0 +1,7 @@
+{
+  "label": "js_express_4_16_0",
+  "name": "express",
+  "version": "4.16.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

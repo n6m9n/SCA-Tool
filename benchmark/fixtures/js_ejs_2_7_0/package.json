@@ -1,0 +1,7 @@
+{
+  "name": "js_ejs_2_7_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "ejs": "2.7.0"
+  }
+}

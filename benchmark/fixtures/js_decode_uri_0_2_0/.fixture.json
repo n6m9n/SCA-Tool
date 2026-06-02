@@ -1,0 +1,7 @@
+{
+  "label": "js_decode_uri_0_2_0",
+  "name": "decode-uri-component",
+  "version": "0.2.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

@@ -1,0 +1,292 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:55:16.334283+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_dompurify_2_0_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-39q2-94rc-95cp",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "DOMPurify's ADD_TAGS function form bypasses FORBID_TAGS due to short-circuit evaluation",
+          "Description": "DOMPurify's ADD_TAGS function form bypasses FORBID_TAGS due to short-circuit evaluation",
+          "PrimaryURL": "https://github.com/advisories/GHSA-39q2-94rc-95cp",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-26870",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "2.0.17",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Cross-site Scripting in dompurify",
+          "Description": "Cure53 DOMPurify before 2.0.17 allows mutation XSS. This occurs because a serialize-parse roundtrip does not necessarily return the original DOM tree, and a namespace can change from HTML to MathML, as demonstrated by nesting of FORM elements.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-26870",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2020-10-07T15:50:09.000Z",
+          "LastModifiedDate": "2024-08-04T16:03:22.865Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-16728",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "2.0.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Cross-Site Scripting in dompurify",
+          "Description": "DOMPurify before 2.0.1 allows XSS because of innerHTML mutation XSS (mXSS) for an SVG element or a MATH element, as demonstrated by Chrome and Safari.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-16728",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2019-09-24T04:02:09.000Z",
+          "LastModifiedDate": "2024-08-05T01:24:47.114Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-cj63-jhhr-wcxv",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "3.3.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "DOMPurify USE_PROFILES prototype pollution allows event handlers",
+          "Description": "DOMPurify USE_PROFILES prototype pollution allows event handlers",
+          "PrimaryURL": "https://github.com/advisories/GHSA-cj63-jhhr-wcxv",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-cjmm-f4jc-qw8r",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "3.3.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "DOMPurify ADD_ATTR predicate skips URI validation",
+          "Description": "DOMPurify ADD_ATTR predicate skips URI validation",
+          "PrimaryURL": "https://github.com/advisories/GHSA-cjmm-f4jc-qw8r",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-41239",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "DOMPurify has a SAFE_FOR_TEMPLATES bypass in RETURN_DOM mode",
+          "Description": "DOMPurify has a SAFE_FOR_TEMPLATES bypass in RETURN_DOM mode",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-41239",
+          "CweIDs": [
+            "CWE-79",
+            "CWE-1289"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.8
+            }
+          },
+          "PublishedDate": "2026-04-23T14:47:56.129Z",
+          "LastModifiedDate": "2026-04-25T01:21:43.094Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-47875",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "2.5.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "DOMpurify has a nesting-based mXSS",
+          "Description": "DOMPurify is a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMpurify was vulnerable to nesting-based mXSS. This vulnerability is fixed in 2.5.0 and 3.1.3.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-47875",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 10.0
+            }
+          },
+          "PublishedDate": "2024-10-11T14:59:27.641Z",
+          "LastModifiedDate": "2025-11-03T20:40:56.817Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-41240",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "3.4.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "DOMPurify: FORBID_TAGS bypassed by function-based ADD_TAGS predicate (asymmetry with FORBID_ATTR fix)",
+          "Description": "DOMPurify: FORBID_TAGS bypassed by function-based ADD_TAGS predicate (asymmetry with FORBID_ATTR fix)",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-41240",
+          "CweIDs": [
+            "CWE-183",
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.0
+            }
+          },
+          "PublishedDate": "2026-04-23T14:54:32.426Z",
+          "LastModifiedDate": "2026-04-23T17:21:30.547Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-h8r8-wccr-v5f2",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "3.3.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "DOMPurify is vulnerable to mutation-XSS via Re-Contextualization ",
+          "Description": "DOMPurify is vulnerable to mutation-XSS via Re-Contextualization ",
+          "PrimaryURL": "https://github.com/advisories/GHSA-h8r8-wccr-v5f2",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-mjjq-c88q-qhr6",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "2.0.7",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Cross-Site Scripting in dompurify",
+          "Description": "Cross-Site Scripting in dompurify",
+          "PrimaryURL": "https://github.com/advisories/GHSA-mjjq-c88q-qhr6",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-45801",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "2.5.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "DOMPurify allows tampering by prototype pollution",
+          "Description": "DOMPurify is a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. It has been discovered that malicious HTML using special nesting techniques can bypass the depth checking added to DOMPurify in recent releases. It was also possible to use Prototype Pollution to weaken the depth check. This renders dompurify unable to avoid cross site scripting (XSS) attacks. This issue has been addressed in versions 2.5.4 and 3.1.3 of DOMPurify. All users are advised to upgrade. There ar",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-45801",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.0
+            }
+          },
+          "PublishedDate": "2024-09-16T18:25:28.065Z",
+          "LastModifiedDate": "2024-09-16T20:04:47.181Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-48910",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "2.4.2",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "DOMPurify vulnerable to tampering by prototype polution",
+          "Description": "DOMPurify is a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMPurify was vulnerable to prototype pollution. This vulnerability is fixed in 2.4.2.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-48910",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2024-10-31T14:22:52.867Z",
+          "LastModifiedDate": "2025-11-03T20:41:01.064Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-26791",
+          "PkgName": "dompurify",
+          "InstalledVersion": "2.0.0",
+          "FixedVersion": "3.2.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "DOMPurify allows Cross-site Scripting (XSS)",
+          "Description": "DOMPurify before 3.2.4 has an incorrect template literal regular expression, sometimes leading to mutation cross-site scripting (mXSS).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-26791",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.5
+            }
+          },
+          "PublishedDate": "2025-02-14T00:00:00.000Z",
+          "LastModifiedDate": "2025-02-14T15:30:49.790Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "dompurify@2.0.0",
+          "Name": "dompurify",
+          "Version": "2.0.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 13,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 2,
+      "HIGH": 1,
+      "MEDIUM": 5,
+      "LOW": 0,
+      "UNKNOWN": 5
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_dompurify_2_0_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

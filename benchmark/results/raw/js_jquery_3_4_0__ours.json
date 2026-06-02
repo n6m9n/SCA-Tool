@@ -1,0 +1,121 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:38.594609+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_jquery_3_4_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-257q-pv89-v3xv",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.4.0",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Duplicate Advisory: jQuery Cross Site Scripting vulnerability",
+          "Description": "Duplicate Advisory: jQuery Cross Site Scripting vulnerability",
+          "PrimaryURL": "https://github.com/advisories/GHSA-257q-pv89-v3xv",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-11022",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.4.0",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Potential XSS vulnerability in jQuery",
+          "Description": "In jQuery starting with 1.12.0 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.9
+            }
+          },
+          "PublishedDate": "2020-04-29T00:00:00.000Z",
+          "LastModifiedDate": "2026-04-13T13:53:08.239Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-11023",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.4.0",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Potential XSS vulnerability in jQuery",
+          "Description": "In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code. This problem is patched in jQuery 3.5.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-11023",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.9
+            }
+          },
+          "PublishedDate": "2020-04-29T00:00:00.000Z",
+          "LastModifiedDate": "2025-10-21T23:35:45.230Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2007-2379",
+          "PkgName": "jquery",
+          "InstalledVersion": "3.4.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "The jQuery framework exchanges data using JavaScript Object Notation (JSON) without an associated protection scheme, whi",
+          "Description": "The jQuery framework exchanges data using JavaScript Object Notation (JSON) without an associated protection scheme, which allows remote attackers to obtain the data via a web page that retrieves the data through a URL in the SRC attribute of a SCRIPT element and captures the data using other JavaScript code, aka \"JavaScript Hijacking.\"",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2007-2379",
+          "CweIDs": [],
+          "PublishedDate": "2007-04-30T23:00:00.000Z",
+          "LastModifiedDate": "2024-08-07T13:33:29.050Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "jquery@3.4.0",
+          "Name": "jquery",
+          "Version": "3.4.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 4,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 3,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_jquery_3_4_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "label": "py_dnspython_1_16_0",
+  "name": "dnspython",
+  "version": "1.16.0",
+  "ecosystem": "python",
+  "clean": false
+}

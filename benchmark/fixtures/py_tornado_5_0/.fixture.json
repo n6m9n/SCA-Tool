@@ -1,0 +1,7 @@
+{
+  "label": "py_tornado_5_0",
+  "name": "tornado",
+  "version": "5.0",
+  "ecosystem": "python",
+  "clean": false
+}

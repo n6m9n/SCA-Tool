@@ -1,0 +1,426 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR pyLoad Team
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pyLoad 0.4\n"
+"Report-Msgid-Bugs-To: 'bugs@pyload.org'\n"
+"POT-Creation-Date: 2010-09-23 18:11+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: pyLoadGui.py:279
+msgid "paused"
+msgstr ""
+
+#: pyLoadGui.py:281
+msgid "running"
+msgstr ""
+
+#: pyLoadGui.py:283
+#, python-format
+msgid ""
+"status: %(status)s  |  speed: %(speed)s kb/s  |  free space: %(freespace)s "
+"MiB"
+msgstr ""
+
+#: pyLoadGui.py:322
+msgid "Unnamed"
+msgstr ""
+
+#: pyLoadGui.py:638
+#, python-format
+msgid "Finished downloading of '%s'"
+msgstr ""
+
+#: pyLoadGui.py:640
+#, python-format
+msgid "Started downloading '%s'"
+msgstr ""
+
+#: pyLoadGui.py:642
+#, python-format
+msgid "Failed downloading '%s'!"
+msgstr ""
+
+#: pyLoadGui.py:645
+#, python-format
+msgid "Added '%s' to queue"
+msgstr ""
+
+#: pyLoadGui.py:697
+msgid "Show"
+msgstr ""
+
+#: pyLoadGui.py:702 module/gui/MainWindow.py:86
+msgid "Exit"
+msgstr ""
+
+#: module/gui/Collector.py:54
+msgid "finished"
+msgstr ""
+
+#: module/gui/Collector.py:55
+msgid "offline"
+msgstr ""
+
+#: module/gui/Collector.py:56
+msgid "online"
+msgstr ""
+
+#: module/gui/Collector.py:57
+msgid "queued"
+msgstr ""
+
+#: module/gui/Collector.py:58
+msgid "checking"
+msgstr ""
+
+#: module/gui/Collector.py:59
+msgid "waiting"
+msgstr ""
+
+#: module/gui/Collector.py:60
+msgid "reconnected"
+msgstr ""
+
+#: module/gui/Collector.py:61
+msgid "starting"
+msgstr ""
+
+#: module/gui/Collector.py:62
+msgid "failed"
+msgstr ""
+
+#: module/gui/Collector.py:63
+msgid "aborted"
+msgstr ""
+
+#: module/gui/Collector.py:64
+msgid "decrypting"
+msgstr ""
+
+#: module/gui/Collector.py:65
+msgid "custom"
+msgstr ""
+
+#: module/gui/Collector.py:66
+msgid "downloading"
+msgstr ""
+
+#: module/gui/Collector.py:67
+msgid "processing"
+msgstr ""
+
+#: module/gui/Collector.py:249 module/gui/PackageDock.py:51
+#: module/gui/Queue.py:79
+msgid "Name"
+msgstr ""
+
+#: module/gui/Collector.py:251 module/gui/Queue.py:81
+msgid "Status"
+msgstr ""
+
+#: module/gui/Collector.py:253 module/gui/Queue.py:83
+msgid "Plugin"
+msgstr ""
+
+#: module/gui/Accounts.py:58 module/gui/Accounts.py:161
+msgid "n/a"
+msgstr ""
+
+#: module/gui/Accounts.py:61
+msgid "%a, %d %b %Y %H:%M"
+msgstr ""
+
+#: module/gui/Accounts.py:64 module/gui/Accounts.py:159
+msgid "unlimited"
+msgstr ""
+
+#: module/gui/Accounts.py:101
+msgid "Type"
+msgstr ""
+
+#: module/gui/Accounts.py:103
+msgid "Login"
+msgstr ""
+
+#: module/gui/Accounts.py:105
+msgid "Valid until"
+msgstr ""
+
+#: module/gui/Accounts.py:107
+msgid "Traffic left"
+msgstr ""
+
+#: module/gui/SettingsWidget.py:58
+msgid "Reload"
+msgstr ""
+
+#: module/gui/SettingsWidget.py:60 module/gui/ConnectionManager.py:196
+msgid "Save"
+msgstr ""
+
+#: module/gui/SettingsWidget.py:96
+msgid "Yes"
+msgstr ""
+
+#: module/gui/SettingsWidget.py:97
+msgid "No"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:33
+msgid "pyLoad ConnectionManager"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:38
+msgid "New"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:39
+msgid "Edit"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:40 module/gui/MainWindow.py:211
+#: module/gui/MainWindow.py:250
+msgid "Remove"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:41
+msgid "Connect"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:47
+msgid "Connect:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:64
+msgid "Use internal Core:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:108
+#, python-format
+msgid "%s (Default)"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:178
+msgid "Name:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:179
+msgid "Host:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:180
+msgid "SSL:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:181
+msgid "Local:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:182
+msgid "User:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:183
+msgid "Password:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:184
+msgid "Port:"
+msgstr ""
+
+#: module/gui/ConnectionManager.py:197 module/gui/CaptchaDock.py:57
+msgid "Cancel"
+msgstr ""
+
+#: module/gui/MainWindow.py:40
+msgid "pyLoad Client"
+msgstr ""
+
+#: module/gui/MainWindow.py:76
+msgid "Status: Not Connected"
+msgstr ""
+
+#: module/gui/MainWindow.py:81
+msgid "File"
+msgstr ""
+
+#: module/gui/MainWindow.py:82
+msgid "Connections"
+msgstr ""
+
+#: module/gui/MainWindow.py:87
+msgid "Connection manager"
+msgstr ""
+
+#: module/gui/MainWindow.py:109
+msgid "Queue"
+msgstr ""
+
+#: module/gui/MainWindow.py:110
+msgid "Collector"
+msgstr ""
+
+#: module/gui/MainWindow.py:111
+msgid "Accounts"
+msgstr ""
+
+#: module/gui/MainWindow.py:112
+msgid "Settings"
+msgstr ""
+
+#: module/gui/MainWindow.py:113
+msgid "Log"
+msgstr ""
+
+#: module/gui/MainWindow.py:141
+msgid "Main Toolbar"
+msgstr ""
+
+#: module/gui/MainWindow.py:144
+msgid "Toggle Pause/Resume"
+msgstr ""
+
+#: module/gui/MainWindow.py:150
+msgid "Stop"
+msgstr ""
+
+#: module/gui/MainWindow.py:152
+msgid "Add"
+msgstr ""
+
+#: module/gui/MainWindow.py:154
+msgid "Check Clipboard"
+msgstr ""
+
+#: module/gui/MainWindow.py:161
+msgid "Package"
+msgstr ""
+
+#: module/gui/MainWindow.py:162
+msgid "Container"
+msgstr ""
+
+#: module/gui/MainWindow.py:178
+msgid "Push selected packages to queue"
+msgstr ""
+
+#: module/gui/MainWindow.py:212
+msgid "Restart"
+msgstr ""
+
+#: module/gui/MainWindow.py:213
+msgid "Pull out"
+msgstr ""
+
+#: module/gui/MainWindow.py:214
+msgid "Abort"
+msgstr ""
+
+#: module/gui/MainWindow.py:215 module/gui/MainWindow.py:252
+msgid "Edit Name"
+msgstr ""
+
+#: module/gui/MainWindow.py:216 module/gui/Queue.py:85
+msgid "Priority"
+msgstr ""
+
+#: module/gui/MainWindow.py:218
+msgid "very high"
+msgstr ""
+
+#: module/gui/MainWindow.py:220
+msgid "high"
+msgstr ""
+
+#: module/gui/MainWindow.py:222
+msgid "normal"
+msgstr ""
+
+#: module/gui/MainWindow.py:224
+msgid "low"
+msgstr ""
+
+#: module/gui/MainWindow.py:226
+msgid "very low"
+msgstr ""
+
+#: module/gui/MainWindow.py:251
+msgid "Push to queue"
+msgstr ""
+
+#: module/gui/MainWindow.py:253
+msgid "Refresh Status"
+msgstr ""
+
+#: module/gui/MainWindow.py:318
+#, python-format
+msgid "All Container Types (%s)"
+msgstr ""
+
+#: module/gui/MainWindow.py:319
+#, python-format
+msgid "DLC (%s)"
+msgstr ""
+
+#: module/gui/MainWindow.py:320
+#, python-format
+msgid "CCF (%s)"
+msgstr ""
+
+#: module/gui/MainWindow.py:321
+#, python-format
+msgid "RSDF (%s)"
+msgstr ""
+
+#: module/gui/MainWindow.py:322
+#, python-format
+msgid "Text Files (%s)"
+msgstr ""
+
+#: module/gui/MainWindow.py:324
+msgid "Open container"
+msgstr ""
+
+#: module/gui/PackageDock.py:24
+msgid "New Package"
+msgstr ""
+
+#: module/gui/PackageDock.py:54
+msgid "Links in this Package"
+msgstr ""
+
+#: module/gui/PackageDock.py:59
+msgid "Create"
+msgstr ""
+
+#: module/gui/CaptchaDock.py:25
+msgid "Captcha"
+msgstr ""
+
+#: module/gui/CaptchaDock.py:56
+msgid "OK"
+msgstr ""
+
+#: module/gui/Queue.py:87
+msgid "ETA"
+msgstr ""
+
+#: module/gui/Queue.py:89
+msgid "Progress"
+msgstr ""
+
+#: module/gui/Queue.py:254
+#, python-format
+msgid "waiting %d seconds"
+msgstr ""

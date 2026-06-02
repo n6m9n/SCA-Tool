@@ -1,0 +1,7 @@
+{
+  "label": "py_requests_2_32_5_clean",
+  "name": "requests",
+  "version": "2.32.5",
+  "ecosystem": "python",
+  "clean": true
+}

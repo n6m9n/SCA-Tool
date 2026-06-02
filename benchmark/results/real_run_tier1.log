@@ -1,0 +1,14 @@
+[ 1/12] nodegoat                  trivy=OK   64 cves /  1 mans (  0.64s)   ours=OK  152 cves /  2 mans (  9.67s)
+[ 2/12] juice_shop_v15            trivy=OK    0 cves /  0 mans (  0.49s)   ours=OK    0 cves /  1 mans (  4.62s)
+[ 3/12] axios_v0_21_0             trivy=OK    0 cves /  0 mans (  0.56s)   ours=OK   13 cves /  1 mans (  4.73s)
+[ 4/12] express_4_16_0            trivy=OK    0 cves /  0 mans (  0.55s)   ours=OK    5 cves /  1 mans (  5.06s)
+[ 5/12] dompurify_2_0_0           trivy=OK   27 cves /  1 mans (  0.60s)   ours=OK  100 cves /  1 mans (  6.00s)
+[ 6/12] lodash_4_17_4             trivy=OK   34 cves /  1 mans (  0.54s)   ours=OK  116 cves /  1 mans (  5.89s)
+[ 7/12] django_2_2_0              trivy=OK    0 cves /  1 mans (  1.67s)   ours=OK    0 cves /  2 mans (  2.58s)
+[ 8/12] flask_0_12                trivy=OK    0 cves /  0 mans (  0.20s)   ours=OK   25 cves /  2 mans (  3.36s)
+[ 9/12] requests_2_19_0           trivy=OK   15 cves /  1 mans (  0.23s)   ours=OK   70 cves /  2 mans (  3.89s)
+[10/12] pyyaml_5_1                trivy=OK    0 cves /  0 mans (  0.30s)   ours=OK    1 cves /  1 mans (  3.63s)
+[11/12] gh_cli_v2_40_1            trivy=OK   12 cves /  1 mans (  0.85s)   ours=OK   61 cves /  1 mans (  2.58s)
+[12/12] ripgrep_14_1_0            trivy=OK    0 cves /  1 mans (  0.22s)   ours=OK    6 cves /  1 mans (  2.37s)
+
+Wrote → /Users/naman/Desktop/internship athrv cloud/athrv/benchmark/results/real_findings_tier1.json

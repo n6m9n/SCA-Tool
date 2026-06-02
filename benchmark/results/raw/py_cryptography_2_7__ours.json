@@ -1,0 +1,236 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:35.090551+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_cryptography_2_7",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2023-50782",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "42.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
+          "Description": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-50782",
+          "CweIDs": [
+            "CWE-203"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-02-05T20:45:49.705Z",
+          "LastModifiedDate": "2026-03-24T11:28:21.353Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-5cpq-8wj7-hf2v",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "41.0.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Vulnerable OpenSSL included in cryptography wheels",
+          "Description": "Vulnerable OpenSSL included in cryptography wheels",
+          "PrimaryURL": "https://github.com/advisories/GHSA-5cpq-8wj7-hf2v",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-0727",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "42.0.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Null pointer dereference in PKCS12 parsing",
+          "Description": "Issue summary: Processing a maliciously formatted PKCS12 file may lead OpenSSL\nto crash leading to a potential Denial of Service attack\n\nImpact summary: Applications loading files in the PKCS12 format from untrusted\nsources might terminate abruptly.\n\nA file in PKCS12 format can contain certificates and keys and may come from an\nuntrusted source. The PKCS12 specification allows certain fields to be NULL, but\nOpenSSL does not correctly check for this case. This can lead to a NULL pointer\ndereferen",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-0727",
+          "CweIDs": [
+            "CWE-476"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2024-01-26T08:57:19.579Z",
+          "LastModifiedDate": "2026-05-12T11:26:05.375Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-25659",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "3.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "RSA decryption vulnerable to Bleichenbacher timing vulnerability",
+          "Description": "RSA decryption vulnerable to Bleichenbacher timing vulnerability",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-25659",
+          "CweIDs": [
+            "CWE-385"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "PublishedDate": "2021-01-11T15:37:29.000Z",
+          "LastModifiedDate": "2024-08-04T15:40:36.578Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-jm77-qphf-c4w8",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "41.0.3",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "pyca/cryptography's wheels include vulnerable OpenSSL",
+          "Description": "pyca/cryptography's wheels include vulnerable OpenSSL",
+          "PrimaryURL": "https://github.com/advisories/GHSA-jm77-qphf-c4w8",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34073",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "46.0.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "cryptography has incomplete DNS name constraint enforcement on peer names",
+          "Description": "cryptography has incomplete DNS name constraint enforcement on peer names",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34073",
+          "CweIDs": [
+            "CWE-295"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2026-03-31T02:04:36.275Z",
+          "LastModifiedDate": "2026-03-31T13:52:00.999Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-26007",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "46.0.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "cryptography Vulnerable to a Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+          "Description": "cryptography Vulnerable to a Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-26007",
+          "CweIDs": [
+            "CWE-345"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.2
+            }
+          },
+          "PublishedDate": "2026-02-10T21:42:56.471Z",
+          "LastModifiedDate": "2026-02-11T21:28:47.345Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-v8gr-m533-ghj9",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "41.0.4",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Vulnerable OpenSSL included in cryptography wheels",
+          "Description": "Vulnerable OpenSSL included in cryptography wheels",
+          "PrimaryURL": "https://github.com/advisories/GHSA-v8gr-m533-ghj9",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-23931",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "39.0.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Cipher",
+          "Description": "Cipher.update_into can corrupt memory if passed an immutable python object as the outbuf",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-23931",
+          "CweIDs": [
+            "CWE-754"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2023-02-07T20:54:03.628Z",
+          "LastModifiedDate": "2025-11-03T21:47:19.856Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-0286",
+          "PkgName": "cryptography",
+          "InstalledVersion": "2.7",
+          "FixedVersion": "39.0.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Vulnerable OpenSSL included in cryptography wheels",
+          "Description": "There is a type confusion vulnerability relating to X.400 address processing\ninside an X.509 GeneralName. X.400 addresses were parsed as an ASN1_STRING but\nthe public structure definition for GENERAL_NAME incorrectly specified the type\nof the x400Address field as ASN1_TYPE. This field is subsequently interpreted by\nthe OpenSSL function GENERAL_NAME_cmp as an ASN1_TYPE rather than an\nASN1_STRING.\n\nWhen CRL checking is enabled (i.e. the application sets the\nX509_V_FLAG_CRL_CHECK flag), this vulner",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-0286",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.4
+            }
+          },
+          "PublishedDate": "2023-02-08T19:01:50.514Z",
+          "LastModifiedDate": "2025-11-04T19:14:36.256Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "cryptography@2.7",
+          "Name": "cryptography",
+          "Version": "2.7"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 10,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 3,
+      "MEDIUM": 4,
+      "LOW": 0,
+      "UNKNOWN": 3
+    },
+    "ManualReview": []
+  }
+}

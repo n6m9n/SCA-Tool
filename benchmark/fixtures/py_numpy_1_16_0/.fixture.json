@@ -1,0 +1,7 @@
+{
+  "label": "py_numpy_1_16_0",
+  "name": "numpy",
+  "version": "1.16.0",
+  "ecosystem": "python",
+  "clean": false
+}

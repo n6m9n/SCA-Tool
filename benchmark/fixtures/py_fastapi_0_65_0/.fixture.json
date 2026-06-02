@@ -1,0 +1,7 @@
+{
+  "label": "py_fastapi_0_65_0",
+  "name": "fastapi",
+  "version": "0.65.0",
+  "ecosystem": "python",
+  "clean": false
+}

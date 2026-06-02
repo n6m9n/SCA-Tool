@@ -1,0 +1,86 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:55:01.208881+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_ws_6_2_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-37890",
+          "PkgName": "ws",
+          "InstalledVersion": "6.2.0",
+          "FixedVersion": "5.2.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "ws affected by a DoS when handling a request with many HTTP headers",
+          "Description": "ws affected by a DoS when handling a request with many HTTP headers",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-37890",
+          "CweIDs": [
+            "CWE-476"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-06-17T19:09:02.127Z",
+          "LastModifiedDate": "2024-08-02T03:57:40.022Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-32640",
+          "PkgName": "ws",
+          "InstalledVersion": "6.2.0",
+          "FixedVersion": "7.4.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "ReDoS in Sec-Websocket-Protocol header",
+          "Description": "ws is an open source WebSocket client and server library for Node.js. A specially crafted value of the `Sec-Websocket-Protocol` header can be used to significantly slow down a ws server. The vulnerability has been fixed in ws@7.4.6 (https://github.com/websockets/ws/commit/00c425ec77993773d823f018f64a5c44e17023ff). In vulnerable versions of ws, the issue can be mitigated by reducing the maximum allowed length of the request headers using the [`--max-http-header-size=size`](https://nodejs.org/api/",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-32640",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-05-25T18:25:09.000Z",
+          "LastModifiedDate": "2024-08-03T23:25:31.019Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "ws@6.2.0",
+          "Name": "ws",
+          "Version": "6.2.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 2,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 1,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_ws_6_2_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "js_dompurify_2_0_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "dompurify": "2.0.0"
+  }
+}

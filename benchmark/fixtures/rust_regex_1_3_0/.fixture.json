@@ -1,0 +1,7 @@
+{
+  "label": "rust_regex_1_3_0",
+  "name": "regex",
+  "version": "1.3.0",
+  "ecosystem": "rust",
+  "clean": false
+}

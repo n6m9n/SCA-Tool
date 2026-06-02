@@ -1,0 +1,7 @@
+{
+  "label": "js_node_fetch_2_6_0",
+  "name": "node-fetch",
+  "version": "2.6.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

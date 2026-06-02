@@ -1,0 +1,7 @@
+{
+  "label": "js_ws_6_2_0",
+  "name": "ws",
+  "version": "6.2.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

@@ -1,0 +1,569 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:39:19.195316+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/juice_shop_v15",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "source_imports",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Packages": [
+        {
+          "ID": "express-jwt@unknown",
+          "Name": "express-jwt",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@fortawesome/free-brands-svg-icons@unknown",
+          "Name": "@fortawesome/free-brands-svg-icons",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sequelize@unknown",
+          "Name": "sequelize",
+          "Version": "unknown"
+        },
+        {
+          "ID": "config@unknown",
+          "Name": "config",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sanitize-html@unknown",
+          "Name": "sanitize-html",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/core@unknown",
+          "Name": "@angular/core",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@fortawesome/free-solid-svg-icons@unknown",
+          "Name": "@fortawesome/free-solid-svg-icons",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express@unknown",
+          "Name": "express",
+          "Version": "unknown"
+        },
+        {
+          "ID": "graceful-fs@unknown",
+          "Name": "graceful-fs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "notevil@unknown",
+          "Name": "notevil",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jws@unknown",
+          "Name": "jws",
+          "Version": "unknown"
+        },
+        {
+          "ID": "otplib@unknown",
+          "Name": "otplib",
+          "Version": "unknown"
+        },
+        {
+          "ID": "is-gitpod@unknown",
+          "Name": "is-gitpod",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jsonwebtoken@unknown",
+          "Name": "jsonwebtoken",
+          "Version": "unknown"
+        },
+        {
+          "ID": "unzipper@unknown",
+          "Name": "unzipper",
+          "Version": "unknown"
+        },
+        {
+          "ID": "frisby@unknown",
+          "Name": "frisby",
+          "Version": "unknown"
+        },
+        {
+          "ID": "clarinet@unknown",
+          "Name": "clarinet",
+          "Version": "unknown"
+        },
+        {
+          "ID": "canvas-confetti@unknown",
+          "Name": "canvas-confetti",
+          "Version": "unknown"
+        },
+        {
+          "ID": "snarkdown@unknown",
+          "Name": "snarkdown",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sanitize-filename@unknown",
+          "Name": "sanitize-filename",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-rate-limit@unknown",
+          "Name": "express-rate-limit",
+          "Version": "unknown"
+        },
+        {
+          "ID": "serve-index@unknown",
+          "Name": "serve-index",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/platform-browser@unknown",
+          "Name": "@angular/platform-browser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "lodash@unknown",
+          "Name": "lodash",
+          "Version": "unknown"
+        },
+        {
+          "ID": "data@unknown",
+          "Name": "data",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pug@unknown",
+          "Name": "pug",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/common@unknown",
+          "Name": "@angular/common",
+          "Version": "unknown"
+        },
+        {
+          "ID": "file-stream-rotator@unknown",
+          "Name": "file-stream-rotator",
+          "Version": "unknown"
+        },
+        {
+          "ID": "i18n@unknown",
+          "Name": "i18n",
+          "Version": "unknown"
+        },
+        {
+          "ID": "morgan@unknown",
+          "Name": "morgan",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ng-simple-slideshow@unknown",
+          "Name": "ng-simple-slideshow",
+          "Version": "unknown"
+        },
+        {
+          "ID": "anuglar2-qrcode@unknown",
+          "Name": "anuglar2-qrcode",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie-parser@unknown",
+          "Name": "cookie-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "helmet@unknown",
+          "Name": "helmet",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cors@unknown",
+          "Name": "cors",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/router@unknown",
+          "Name": "@angular/router",
+          "Version": "unknown"
+        },
+        {
+          "ID": "socket.io-client@unknown",
+          "Name": "socket.io-client",
+          "Version": "unknown"
+        },
+        {
+          "ID": "swagger-ui-express@unknown",
+          "Name": "swagger-ui-express",
+          "Version": "unknown"
+        },
+        {
+          "ID": "body-parser@unknown",
+          "Name": "body-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "rxjs@unknown",
+          "Name": "rxjs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/platform-browser-dynamic@unknown",
+          "Name": "@angular/platform-browser-dynamic",
+          "Version": "unknown"
+        },
+        {
+          "ID": "hashids@unknown",
+          "Name": "hashids",
+          "Version": "unknown"
+        },
+        {
+          "ID": "diff@unknown",
+          "Name": "diff",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/forms@unknown",
+          "Name": "@angular/forms",
+          "Version": "unknown"
+        },
+        {
+          "ID": "semver@unknown",
+          "Name": "semver",
+          "Version": "unknown"
+        },
+        {
+          "ID": "finale-rest@unknown",
+          "Name": "finale-rest",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sinon@unknown",
+          "Name": "sinon",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-clipboard@unknown",
+          "Name": "ngx-clipboard",
+          "Version": "unknown"
+        },
+        {
+          "ID": "file-saver@unknown",
+          "Name": "file-saver",
+          "Version": "unknown"
+        },
+        {
+          "ID": "marsdb@unknown",
+          "Name": "marsdb",
+          "Version": "unknown"
+        },
+        {
+          "ID": "portscanner@unknown",
+          "Name": "portscanner",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-security.txt@unknown",
+          "Name": "express-security.txt",
+          "Version": "unknown"
+        },
+        {
+          "ID": "fuzzball@unknown",
+          "Name": "fuzzball",
+          "Version": "unknown"
+        },
+        {
+          "ID": "download@unknown",
+          "Name": "download",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ng-mat-search-bar@unknown",
+          "Name": "ng-mat-search-bar",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ng2-file-upload@unknown",
+          "Name": "ng2-file-upload",
+          "Version": "unknown"
+        },
+        {
+          "ID": "compression@unknown",
+          "Name": "compression",
+          "Version": "unknown"
+        },
+        {
+          "ID": "z85@unknown",
+          "Name": "z85",
+          "Version": "unknown"
+        },
+        {
+          "ID": "html-entities@unknown",
+          "Name": "html-entities",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/material@unknown",
+          "Name": "@angular/material",
+          "Version": "unknown"
+        },
+        {
+          "ID": "socket.io@unknown",
+          "Name": "socket.io",
+          "Version": "unknown"
+        },
+        {
+          "ID": "libxmljs2@unknown",
+          "Name": "libxmljs2",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pdfkit@unknown",
+          "Name": "pdfkit",
+          "Version": "unknown"
+        },
+        {
+          "ID": "check-dependencies@unknown",
+          "Name": "check-dependencies",
+          "Version": "unknown"
+        },
+        {
+          "ID": "juicy-chat-bot@unknown",
+          "Name": "juicy-chat-bot",
+          "Version": "unknown"
+        },
+        {
+          "ID": "replace@unknown",
+          "Name": "replace",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jwt-decode@unknown",
+          "Name": "jwt-decode",
+          "Version": "unknown"
+        },
+        {
+          "ID": "svg-captcha@unknown",
+          "Name": "svg-captcha",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-cookie@unknown",
+          "Name": "ngx-cookie",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/cdk@unknown",
+          "Name": "@angular/cdk",
+          "Version": "unknown"
+        },
+        {
+          "ID": "errorhandler@unknown",
+          "Name": "errorhandler",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-ipfilter@unknown",
+          "Name": "express-ipfilter",
+          "Version": "unknown"
+        },
+        {
+          "ID": "glob@unknown",
+          "Name": "glob",
+          "Version": "unknown"
+        },
+        {
+          "ID": "prom-client@unknown",
+          "Name": "prom-client",
+          "Version": "unknown"
+        },
+        {
+          "ID": "models@unknown",
+          "Name": "models",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@fortawesome/fontawesome-svg-core@unknown",
+          "Name": "@fortawesome/fontawesome-svg-core",
+          "Version": "unknown"
+        },
+        {
+          "ID": "karma-chrome-launcher@unknown",
+          "Name": "karma-chrome-launcher",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular-devkit/build-angular@unknown",
+          "Name": "@angular-devkit/build-angular",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-text-diff@unknown",
+          "Name": "ngx-text-diff",
+          "Version": "unknown"
+        },
+        {
+          "ID": "colors@unknown",
+          "Name": "colors",
+          "Version": "unknown"
+        },
+        {
+          "ID": "node-fetch@unknown",
+          "Name": "node-fetch",
+          "Version": "unknown"
+        },
+        {
+          "ID": "yaml-schema-validator@unknown",
+          "Name": "yaml-schema-validator",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-spinner@unknown",
+          "Name": "ngx-spinner",
+          "Version": "unknown"
+        },
+        {
+          "ID": "exif@unknown",
+          "Name": "exif",
+          "Version": "unknown"
+        },
+        {
+          "ID": "chai-as-promised@unknown",
+          "Name": "chai-as-promised",
+          "Version": "unknown"
+        },
+        {
+          "ID": "js-yaml@unknown",
+          "Name": "js-yaml",
+          "Version": "unknown"
+        },
+        {
+          "ID": "karma-coverage@unknown",
+          "Name": "karma-coverage",
+          "Version": "unknown"
+        },
+        {
+          "ID": "file-type@unknown",
+          "Name": "file-type",
+          "Version": "unknown"
+        },
+        {
+          "ID": "feature-policy@unknown",
+          "Name": "feature-policy",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@fortawesome/free-regular-svg-icons@unknown",
+          "Name": "@fortawesome/free-regular-svg-icons",
+          "Version": "unknown"
+        },
+        {
+          "ID": "karma-jasmine@unknown",
+          "Name": "karma-jasmine",
+          "Version": "unknown"
+        },
+        {
+          "ID": "request@unknown",
+          "Name": "request",
+          "Version": "unknown"
+        },
+        {
+          "ID": "multer@unknown",
+          "Name": "multer",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jssha@unknown",
+          "Name": "jssha",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sinon-chai@unknown",
+          "Name": "sinon-chai",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/flex-layout@unknown",
+          "Name": "@angular/flex-layout",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@ngx-translate/http-loader@unknown",
+          "Name": "@ngx-translate/http-loader",
+          "Version": "unknown"
+        },
+        {
+          "ID": "src@unknown",
+          "Name": "src",
+          "Version": "unknown"
+        },
+        {
+          "ID": "karma-jasmine-html-reporter@unknown",
+          "Name": "karma-jasmine-html-reporter",
+          "Version": "unknown"
+        },
+        {
+          "ID": "fs-extra@unknown",
+          "Name": "fs-extra",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-highlightjs@unknown",
+          "Name": "ngx-highlightjs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "chai@unknown",
+          "Name": "chai",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-robots-txt@unknown",
+          "Name": "express-robots-txt",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular-material-extensions/password-strength@unknown",
+          "Name": "@angular-material-extensions/password-strength",
+          "Version": "unknown"
+        },
+        {
+          "ID": "winston@unknown",
+          "Name": "winston",
+          "Version": "unknown"
+        },
+        {
+          "ID": "on-finished@unknown",
+          "Name": "on-finished",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@ngx-translate/core@unknown",
+          "Name": "@ngx-translate/core",
+          "Version": "unknown"
+        }
+      ],
+      "Vulnerabilities": []
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 0,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "juice-shop",
+    "Version": "15.0.0",
+    "Findings": []
+  }
+}

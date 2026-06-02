@@ -1,0 +1,142 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:39:48.602929+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/django_2_2_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "setup.py",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Packages": [
+        {
+          "ID": "pytz@unknown",
+          "Name": "pytz",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sqlparse@unknown",
+          "Name": "sqlparse",
+          "Version": "unknown"
+        }
+      ],
+      "Vulnerabilities": []
+    },
+    {
+      "Target": "source_imports",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Packages": [
+        {
+          "ID": "mysqlclient@unknown",
+          "Name": "mysqlclient",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cx-oracle@unknown",
+          "Name": "cx-oracle",
+          "Version": "unknown"
+        },
+        {
+          "ID": "docutils@unknown",
+          "Name": "docutils",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pylibmc@unknown",
+          "Name": "pylibmc",
+          "Version": "unknown"
+        },
+        {
+          "ID": "closure@unknown",
+          "Name": "closure",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ipython@unknown",
+          "Name": "ipython",
+          "Version": "unknown"
+        },
+        {
+          "ID": "numpy@2.4.2",
+          "Name": "numpy",
+          "Version": "2.4.2"
+        },
+        {
+          "ID": "pywatchman@unknown",
+          "Name": "pywatchman",
+          "Version": "unknown"
+        },
+        {
+          "ID": "Pillow@unknown",
+          "Name": "Pillow",
+          "Version": "unknown"
+        },
+        {
+          "ID": "memcache@unknown",
+          "Name": "memcache",
+          "Version": "unknown"
+        },
+        {
+          "ID": "psycopg2-binary@unknown",
+          "Name": "psycopg2-binary",
+          "Version": "unknown"
+        },
+        {
+          "ID": "setuptools@81.0.0",
+          "Name": "setuptools",
+          "Version": "81.0.0"
+        },
+        {
+          "ID": "pyyaml@6.0.3",
+          "Name": "pyyaml",
+          "Version": "6.0.3"
+        },
+        {
+          "ID": "bpython@unknown",
+          "Name": "bpython",
+          "Version": "unknown"
+        },
+        {
+          "ID": "selenium@unknown",
+          "Name": "selenium",
+          "Version": "unknown"
+        },
+        {
+          "ID": "string@unknown",
+          "Name": "string",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jquery@unknown",
+          "Name": "jquery",
+          "Version": "unknown"
+        },
+        {
+          "ID": "id@unknown",
+          "Name": "id",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jquery.select2@unknown",
+          "Name": "jquery.select2",
+          "Version": "unknown"
+        }
+      ],
+      "Vulnerabilities": []
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 0,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

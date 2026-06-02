@@ -1,0 +1,116 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:27.561095+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_pyyaml_5_1",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2019-20477",
+          "PkgName": "pyyaml",
+          "InstalledVersion": "5.1",
+          "FixedVersion": "5.2",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Deserialization of Untrusted Data in PyYAML",
+          "Description": "PyYAML 5.1 through 5.1.2 has insufficient restrictions on the load and load_all functions because of a class deserialization issue, e.g., Popen is a class in the subprocess module. NOTE: this issue exists because of an incomplete fix for CVE-2017-18342.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-20477",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2020-02-19T03:09:21.000Z",
+          "LastModifiedDate": "2024-08-05T02:39:10.138Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-1747",
+          "PkgName": "pyyaml",
+          "InstalledVersion": "5.1",
+          "FixedVersion": "5.3.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Improper Input Validation in PyYAML",
+          "Description": "A vulnerability was discovered in the PyYAML library in versions before 5.3.1, where it is susceptible to arbitrary code execution when it processes untrusted YAML files through the full_load method or with the FullLoader loader. Applications that use the library to process untrusted input may be vulnerable to this flaw. An attacker could use this flaw to execute arbitrary code on the system by abusing the python/object/new constructor.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-1747",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2020-03-24T13:56:37.000Z",
+          "LastModifiedDate": "2024-08-04T06:46:30.893Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-14343",
+          "PkgName": "pyyaml",
+          "InstalledVersion": "5.1",
+          "FixedVersion": "5.4",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Improper Input Validation in PyYAML",
+          "Description": "A vulnerability was discovered in the PyYAML library in versions before 5.4, where it is susceptible to arbitrary code execution when it processes untrusted YAML files through the full_load method or with the FullLoader loader. Applications that use the library to process untrusted input may be vulnerable to this flaw. This flaw allows an attacker to execute arbitrary code on the system by abusing the python/object/new constructor. This flaw is due to an incomplete fix for CVE-2020-1747.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-14343",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-02-09T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-04T12:39:36.530Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2020-195",
+          "PkgName": "pyyaml",
+          "InstalledVersion": "5.1",
+          "FixedVersion": "5.2b1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "pyyaml@5.1",
+          "Name": "pyyaml",
+          "Version": "5.1"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 4,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 3,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

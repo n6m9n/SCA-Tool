@@ -1,0 +1,7 @@
+{
+  "label": "js_marked_0_6_0",
+  "name": "marked",
+  "version": "0.6.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

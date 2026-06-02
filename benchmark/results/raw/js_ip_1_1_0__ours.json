@@ -1,0 +1,82 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:55:54.961295+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_ip_1_1_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2024-29415",
+          "PkgName": "ip",
+          "InstalledVersion": "1.1.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "ip SSRF improper categorization in isPublic",
+          "Description": "The ip package through 2.0.1 for Node.js might allow SSRF because some IP addresses (such as 127.1, 01200034567, 012.1.2.3, 000:0:0000::01, and ::fFFf:127.0.0.1) are improperly categorized as globally routable via isPublic. NOTE: this issue exists because of an incomplete fix for CVE-2023-42282.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-29415",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2024-05-27T20:04:14.756Z",
+          "LastModifiedDate": "2025-02-13T15:47:46.180Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-42282",
+          "PkgName": "ip",
+          "InstalledVersion": "1.1.0",
+          "FixedVersion": "2.0.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "NPM IP package incorrectly identifies some private IP addresses as public",
+          "Description": "NPM IP package incorrectly identifies some private IP addresses as public",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-42282",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2024-02-08T00:00:00.000Z",
+          "LastModifiedDate": "2025-05-15T19:42:13.205Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "ip@1.1.0",
+          "Name": "ip",
+          "Version": "1.1.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 2,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 1,
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_ip_1_1_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

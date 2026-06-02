@@ -1,0 +1,7 @@
+{
+  "name": "js_express_4_19_0_clean",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "4.19.2"
+  }
+}

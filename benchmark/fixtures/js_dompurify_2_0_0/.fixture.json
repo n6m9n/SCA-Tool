@@ -1,0 +1,7 @@
+{
+  "label": "js_dompurify_2_0_0",
+  "name": "dompurify",
+  "version": "2.0.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

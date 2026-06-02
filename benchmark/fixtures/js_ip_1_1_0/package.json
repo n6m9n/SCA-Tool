@@ -1,0 +1,7 @@
+{
+  "name": "js_ip_1_1_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "ip": "1.1.0"
+  }
+}

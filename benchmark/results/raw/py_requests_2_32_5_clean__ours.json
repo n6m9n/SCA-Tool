@@ -1,0 +1,58 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:28.157834+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_requests_2_32_5_clean",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-25645",
+          "PkgName": "requests",
+          "InstalledVersion": "2.32.5",
+          "FixedVersion": "2.33.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function",
+          "Description": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-25645",
+          "CweIDs": [
+            "CWE-377"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.4
+            }
+          },
+          "PublishedDate": "2026-03-25T17:02:48.402Z",
+          "LastModifiedDate": "2026-03-25T22:48:33.406Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "requests@2.32.5",
+          "Name": "requests",
+          "Version": "2.32.5"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 1,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

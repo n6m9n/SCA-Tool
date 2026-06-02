@@ -1,0 +1,100 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:56:16.247644+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/go_gin_1_6_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "go.mod",
+      "Class": "lang-pkgs",
+      "Type": "lang-pkgs",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2023-29401",
+          "PkgName": "github.com/gin-gonic/gin",
+          "InstalledVersion": "v1.6.0",
+          "FixedVersion": "1.9.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Gin Web Framework does not properly sanitize filename parameter of Context",
+          "Description": "Gin Web Framework does not properly sanitize filename parameter of Context.FileAttachment function",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-29401",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.3
+            }
+          },
+          "PublishedDate": "2023-06-08T20:27:15.057Z",
+          "LastModifiedDate": "2025-01-06T19:30:14.833Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-26125",
+          "PkgName": "github.com/gin-gonic/gin",
+          "InstalledVersion": "v1.6.0",
+          "FixedVersion": "1.9.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Improper input validation in github",
+          "Description": "Versions of the package github.com/gin-gonic/gin before 1.9.0 are vulnerable to Improper Input Validation by allowing an attacker to use a specially crafted request via the X-Forwarded-Prefix header, potentially leading to cache poisoning.\r\r**Note:** Although this issue does not pose a significant threat on its own it can serve as an input vector for other more impactful vulnerabilities. However, successful exploitation may depend on the server configuration and whether the header is used in the",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-26125",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.6
+            }
+          },
+          "PublishedDate": "2023-05-04T05:00:01.441Z",
+          "LastModifiedDate": "2025-01-29T16:57:46.620Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-28483",
+          "PkgName": "github.com/gin-gonic/gin",
+          "InstalledVersion": "v1.6.0",
+          "FixedVersion": "1.7.7",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Inconsistent Interpretation of HTTP Requests in github",
+          "Description": "Inconsistent Interpretation of HTTP Requests in github.com/gin-gonic/gin",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-28483",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2021-01-20T17:46:29.476Z",
+          "LastModifiedDate": "2024-09-16T17:28:31.192Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "github.com/gin-gonic/gin@v1.6.0",
+          "Name": "github.com/gin-gonic/gin",
+          "Version": "v1.6.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 3,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 2,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

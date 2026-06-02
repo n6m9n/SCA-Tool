@@ -1,0 +1,8 @@
+{
+  "name": "mock-node-project",
+  "version": "1.0.0",
+  "dependencies": {
+    "jsonwebtoken": "8.5.1",
+    "send": "0.17.1"
+  }
+}

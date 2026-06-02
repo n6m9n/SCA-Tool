@@ -1,0 +1,146 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:55:59.371136+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_follow_redirects",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2022-0155",
+          "PkgName": "follow-redirects",
+          "InstalledVersion": "1.13.0",
+          "FixedVersion": "1.14.7",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Exposure of sensitive information in follow-redirects",
+          "Description": "follow-redirects is vulnerable to Exposure of Private Personal Information to an Unauthorized Actor",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-0155",
+          "CweIDs": [
+            "CWE-359"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.0
+            }
+          },
+          "PublishedDate": "2022-01-10T19:30:10.000Z",
+          "LastModifiedDate": "2024-08-02T23:18:42.041Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-28849",
+          "PkgName": "follow-redirects",
+          "InstalledVersion": "1.13.0",
+          "FixedVersion": "1.15.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "follow-redirects' Proxy-Authorization header kept across hosts",
+          "Description": "follow-redirects' Proxy-Authorization header kept across hosts",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-28849",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2024-03-14T17:07:27.338Z",
+          "LastModifiedDate": "2025-02-13T17:47:32.862Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-26159",
+          "PkgName": "follow-redirects",
+          "InstalledVersion": "1.13.0",
+          "FixedVersion": "1.15.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Follow Redirects improperly handles URLs in the url",
+          "Description": "Follow Redirects improperly handles URLs in the url.parse() function",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-26159",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2024-01-02T05:00:00.659Z",
+          "LastModifiedDate": "2025-11-03T21:47:30.161Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-0536",
+          "PkgName": "follow-redirects",
+          "InstalledVersion": "1.13.0",
+          "FixedVersion": "1.14.8",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Exposure of Sensitive Information to an Unauthorized Actor in follow-redirects",
+          "Description": "Exposure of Sensitive Information to an Unauthorized Actor in follow-redirects",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-0536",
+          "CweIDs": [
+            "CWE-212"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "PublishedDate": "2022-02-09T10:45:10.000Z",
+          "LastModifiedDate": "2024-08-02T23:32:46.161Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-r4q5-vmmm-2653",
+          "PkgName": "follow-redirects",
+          "InstalledVersion": "1.13.0",
+          "FixedVersion": "1.16.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets",
+          "Description": "follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets",
+          "PrimaryURL": "https://github.com/advisories/GHSA-r4q5-vmmm-2653",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "follow-redirects@1.13.0",
+          "Name": "follow-redirects",
+          "Version": "1.13.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 5,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 3,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_follow_redirects",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "label": "py_jinja2_2_10",
+  "name": "jinja2",
+  "version": "2.10",
+  "ecosystem": "python",
+  "clean": false
+}

@@ -1,0 +1,202 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:18.041325+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_pip_19_0_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2025-8869",
+          "PkgName": "pip",
+          "InstalledVersion": "19.0",
+          "FixedVersion": "25.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "pip's fallback tar extraction doesn't check symbolic links point to extraction directory",
+          "Description": "pip's fallback tar extraction doesn't check symbolic links point to extraction directory",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-8869",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "PublishedDate": "2025-09-24T14:56:56.027Z",
+          "LastModifiedDate": "2025-11-03T17:45:31.574Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-3219",
+          "PkgName": "pip",
+          "InstalledVersion": "19.0",
+          "FixedVersion": "26.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "pip has an interpretation conflict due to handling both concatenated tar and ZIP files as ZIP files",
+          "Description": "pip has an interpretation conflict due to handling both concatenated tar and ZIP files as ZIP files",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-3219",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.6
+            }
+          },
+          "PublishedDate": "2026-04-20T14:55:38.282Z",
+          "LastModifiedDate": "2026-04-20T20:15:23.710Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-3572",
+          "PkgName": "pip",
+          "InstalledVersion": "19.0",
+          "FixedVersion": "21.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Improper Input Validation in pip",
+          "Description": "A flaw was found in python-pip in the way it handled Unicode separators in git references. A remote attacker could possibly use this issue to install a different revision on a repository. The highest threat from this vulnerability is to data integrity. This is fixed in python-pip version 21.1.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-3572",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.7
+            }
+          },
+          "PublishedDate": "2021-11-10T17:55:47.000Z",
+          "LastModifiedDate": "2024-08-03T17:01:08.109Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-1703",
+          "PkgName": "pip",
+          "InstalledVersion": "19.0",
+          "FixedVersion": "26.0",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "pip Path Traversal vulnerability",
+          "Description": "When pip is installing and extracting a maliciously crafted wheel archive, files may be extracted outside the installation directory. The path traversal is limited to prefixes of the installation directory, thus isn't able to inject or overwrite executable files in typical situations.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-1703",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.0
+            }
+          },
+          "PublishedDate": "2026-02-02T14:43:02.919Z",
+          "LastModifiedDate": "2026-02-02T17:21:25.369Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-20916",
+          "PkgName": "pip",
+          "InstalledVersion": "19.0",
+          "FixedVersion": "19.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Path Traversal in pip",
+          "Description": "The pip package before 19.2 for Python allows Directory Traversal when a URL is given in an install command, because a Content-Disposition header can have ../ in a filename, as demonstrated by overwriting the /root/.ssh/authorized_keys file. This occurs in _download_http_url in _internal/download.py.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-20916",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2020-09-04T19:20:55.000Z",
+          "LastModifiedDate": "2024-08-05T03:00:17.373Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-6357",
+          "PkgName": "pip",
+          "InstalledVersion": "19.0",
+          "FixedVersion": "26.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "pip Vulnerable to Inclusion of Functionality from Untrusted Control Sphere",
+          "Description": "pip Vulnerable to Inclusion of Functionality from Untrusted Control Sphere",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-6357",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2026-04-27T14:19:47.657Z",
+          "LastModifiedDate": "2026-04-27T22:17:49.582Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-5752",
+          "PkgName": "pip",
+          "InstalledVersion": "19.0",
+          "FixedVersion": "23.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Command Injection in pip when used with Mercurial",
+          "Description": "When installing a package from a Mercurial VCS URL  (ie \"pip install \nhg+...\") with pip prior to v23.3, the specified Mercurial revision could\n be used to inject arbitrary configuration options to the \"hg clone\" \ncall (ie \"--config\"). Controlling the Mercurial configuration can modify\n how and which repository is installed. This vulnerability does not \naffect users who aren't installing from Mercurial.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-5752",
+          "CweIDs": [
+            "CWE-77"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2023-10-24T20:56:05.469Z",
+          "LastModifiedDate": "2025-11-03T17:31:06.982Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2020-192",
+          "PkgName": "pip",
+          "InstalledVersion": "19.0",
+          "FixedVersion": "19.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "pip@19.0",
+          "Name": "pip",
+          "Version": "19.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 8,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 5,
+      "LOW": 1,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

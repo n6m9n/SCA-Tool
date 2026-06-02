@@ -1,0 +1,7 @@
+{
+  "label": "js_lodash_4_17_21_clean",
+  "name": "lodash",
+  "version": "4.17.21",
+  "ecosystem": "javascript",
+  "clean": true
+}

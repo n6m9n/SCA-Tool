@@ -1,0 +1,7 @@
+{
+  "name": "js_minimist_1_2_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "minimist": "1.2.0"
+  }
+}

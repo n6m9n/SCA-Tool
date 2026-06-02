@@ -1,0 +1,1974 @@
+{
+  "py_pillow_8_0_0": {
+    "name": "pillow",
+    "version": "8.0.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.524,
+      "cves": [
+        "CVE-2020-35653",
+        "CVE-2020-35654",
+        "CVE-2020-35655",
+        "CVE-2021-23437",
+        "CVE-2021-25287",
+        "CVE-2021-25288",
+        "CVE-2021-25289",
+        "CVE-2021-25290",
+        "CVE-2021-25291",
+        "CVE-2021-25292",
+        "CVE-2021-25293",
+        "CVE-2021-27921",
+        "CVE-2021-27922",
+        "CVE-2021-27923",
+        "CVE-2021-28675",
+        "CVE-2021-28676",
+        "CVE-2021-28677",
+        "CVE-2021-28678",
+        "CVE-2021-34552",
+        "CVE-2022-22815",
+        "CVE-2022-22816",
+        "CVE-2022-22817",
+        "CVE-2022-24303",
+        "CVE-2022-45198",
+        "CVE-2023-44271",
+        "CVE-2023-4863",
+        "CVE-2023-50447",
+        "CVE-2024-28219",
+        "CVE-2026-42308",
+        "CVE-2026-42310",
+        "GHSA-4fx9-vc88-q2xc",
+        "GHSA-jgpv-4h4c-xhw3"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.957,
+      "cves": [
+        "CVE-2020-35653",
+        "CVE-2020-35654",
+        "CVE-2020-35655",
+        "CVE-2021-23437",
+        "CVE-2021-25287",
+        "CVE-2021-25288",
+        "CVE-2021-25289",
+        "CVE-2021-25290",
+        "CVE-2021-25291",
+        "CVE-2021-25292",
+        "CVE-2021-25293",
+        "CVE-2021-27921",
+        "CVE-2021-27922",
+        "CVE-2021-27923",
+        "CVE-2021-28675",
+        "CVE-2021-28676",
+        "CVE-2021-28677",
+        "CVE-2021-28678",
+        "CVE-2021-34552",
+        "CVE-2022-22815",
+        "CVE-2022-22816",
+        "CVE-2022-22817",
+        "CVE-2022-24303",
+        "CVE-2022-45198",
+        "CVE-2022-45199",
+        "CVE-2023-44271",
+        "CVE-2023-4863",
+        "CVE-2023-50447",
+        "CVE-2024-28219",
+        "CVE-2026-42308",
+        "CVE-2026-42310",
+        "GHSA-4fx9-vc88-q2xc",
+        "GHSA-56pw-mpj4-fxww",
+        "GHSA-jgpv-4h4c-xhw3",
+        "PYSEC-2023-175"
+      ]
+    }
+  },
+  "py_requests_2_19_0": {
+    "name": "requests",
+    "version": "2.19.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.186,
+      "cves": [
+        "CVE-2018-18074",
+        "CVE-2023-32681",
+        "CVE-2024-35195",
+        "CVE-2024-47081",
+        "CVE-2026-25645"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.791,
+      "cves": [
+        "CVE-2018-18074",
+        "CVE-2023-32681",
+        "CVE-2024-35195",
+        "CVE-2024-47081",
+        "CVE-2026-25645"
+      ]
+    }
+  },
+  "py_urllib3_1_25_0": {
+    "name": "urllib3",
+    "version": "1.25.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.141,
+      "cves": [
+        "CVE-2020-26137",
+        "CVE-2023-43804",
+        "CVE-2023-45803",
+        "CVE-2024-37891",
+        "CVE-2025-50181",
+        "CVE-2025-66418",
+        "CVE-2025-66471",
+        "CVE-2026-21441",
+        "CVE-2026-44431"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.619,
+      "cves": [
+        "CVE-2020-26137",
+        "CVE-2021-33503",
+        "CVE-2023-43804",
+        "CVE-2023-45803",
+        "CVE-2024-37891",
+        "CVE-2025-50181",
+        "CVE-2025-66418",
+        "CVE-2025-66471",
+        "CVE-2026-21441",
+        "CVE-2026-44431"
+      ]
+    }
+  },
+  "py_django_2_2_0": {
+    "name": "django",
+    "version": "2.2.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.092,
+      "cves": [
+        "CVE-2019-11358",
+        "CVE-2019-12308",
+        "CVE-2019-12781",
+        "CVE-2019-14232",
+        "CVE-2019-14233",
+        "CVE-2019-14234",
+        "CVE-2019-14235",
+        "CVE-2019-19118",
+        "CVE-2019-19844",
+        "CVE-2020-13254",
+        "CVE-2020-13596",
+        "CVE-2020-24583",
+        "CVE-2020-24584",
+        "CVE-2020-7471",
+        "CVE-2020-9402",
+        "CVE-2021-28658",
+        "CVE-2021-31542",
+        "CVE-2021-32052",
+        "CVE-2021-3281",
+        "CVE-2021-33203",
+        "CVE-2021-33571",
+        "CVE-2021-44420",
+        "CVE-2021-45115",
+        "CVE-2021-45116",
+        "CVE-2021-45452",
+        "CVE-2022-22818",
+        "CVE-2022-23833",
+        "CVE-2022-28346",
+        "CVE-2022-28347",
+        "CVE-2022-36359",
+        "CVE-2024-45231",
+        "CVE-2025-48432",
+        "CVE-2025-57833",
+        "CVE-2025-64458",
+        "CVE-2025-64459"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.808,
+      "cves": [
+        "CVE-2019-11358",
+        "CVE-2019-12308",
+        "CVE-2019-12781",
+        "CVE-2019-14232",
+        "CVE-2019-14233",
+        "CVE-2019-14234",
+        "CVE-2019-14235",
+        "CVE-2019-19118",
+        "CVE-2019-19844",
+        "CVE-2020-13254",
+        "CVE-2020-13596",
+        "CVE-2020-24583",
+        "CVE-2020-24584",
+        "CVE-2020-7471",
+        "CVE-2020-9402",
+        "CVE-2021-23336",
+        "CVE-2021-28658",
+        "CVE-2021-31542",
+        "CVE-2021-32052",
+        "CVE-2021-3281",
+        "CVE-2021-33203",
+        "CVE-2021-33571",
+        "CVE-2021-44420",
+        "CVE-2021-45115",
+        "CVE-2021-45116",
+        "CVE-2021-45452",
+        "CVE-2022-22818",
+        "CVE-2022-23833",
+        "CVE-2022-28346",
+        "CVE-2022-28347",
+        "CVE-2022-36359",
+        "CVE-2024-45231",
+        "CVE-2025-48432",
+        "CVE-2025-57833",
+        "CVE-2025-64458",
+        "CVE-2025-64459",
+        "PYSEC-2019-80",
+        "PYSEC-2019-81",
+        "PYSEC-2019-82",
+        "PYSEC-2019-83",
+        "PYSEC-2019-84",
+        "PYSEC-2019-85",
+        "PYSEC-2019-86",
+        "PYSEC-2019-9"
+      ]
+    }
+  },
+  "py_flask_0_12_0": {
+    "name": "flask",
+    "version": "0.12.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.138,
+      "cves": [
+        "CVE-2018-1000656",
+        "CVE-2019-1010083",
+        "CVE-2023-30861",
+        "CVE-2026-27205"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.668,
+      "cves": [
+        "CVE-2018-1000656",
+        "CVE-2019-1010083",
+        "CVE-2023-30861",
+        "CVE-2026-27205"
+      ]
+    }
+  },
+  "py_jinja2_2_10": {
+    "name": "jinja2",
+    "version": "2.10",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.061,
+      "cves": [
+        "CVE-2019-10906",
+        "CVE-2020-28493",
+        "CVE-2024-22195",
+        "CVE-2024-34064",
+        "CVE-2024-56326",
+        "CVE-2025-27516"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.405,
+      "cves": [
+        "CVE-2019-10906",
+        "CVE-2019-8341",
+        "CVE-2020-28493",
+        "CVE-2024-22195",
+        "CVE-2024-34064",
+        "CVE-2024-56326",
+        "CVE-2025-27516"
+      ]
+    }
+  },
+  "py_pyyaml_5_1": {
+    "name": "pyyaml",
+    "version": "5.1",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.065,
+      "cves": [
+        "CVE-2019-20477",
+        "CVE-2020-14343",
+        "CVE-2020-1747"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.56,
+      "cves": [
+        "CVE-2019-20477",
+        "CVE-2020-14343",
+        "CVE-2020-1747",
+        "PYSEC-2020-195"
+      ]
+    }
+  },
+  "py_lxml_4_5_0": {
+    "name": "lxml",
+    "version": "4.5.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.128,
+      "cves": [
+        "CVE-2020-27783",
+        "CVE-2021-28957",
+        "CVE-2021-43818",
+        "CVE-2022-2309",
+        "CVE-2026-41066"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.417,
+      "cves": [
+        "CVE-2020-27783",
+        "CVE-2021-28957",
+        "CVE-2021-43818",
+        "CVE-2022-2309",
+        "CVE-2026-41066"
+      ]
+    }
+  },
+  "py_tornado_5_0": {
+    "name": "tornado",
+    "version": "5.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.15,
+      "cves": [
+        "CVE-2023-28370",
+        "CVE-2024-52804",
+        "CVE-2025-47287",
+        "CVE-2026-31958",
+        "CVE-2026-35536",
+        "GHSA-753j-mpmx-qq6g",
+        "GHSA-78cv-mqj4-43f7",
+        "GHSA-qppv-j76h-2rpx",
+        "GHSA-w235-7p84-xx57"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.365,
+      "cves": [
+        "CVE-2023-28370",
+        "CVE-2024-52804",
+        "CVE-2025-47287",
+        "CVE-2026-31958",
+        "CVE-2026-35536",
+        "GHSA-753j-mpmx-qq6g",
+        "GHSA-78cv-mqj4-43f7",
+        "GHSA-qppv-j76h-2rpx",
+        "GHSA-w235-7p84-xx57"
+      ]
+    }
+  },
+  "py_cryptography_2_7": {
+    "name": "cryptography",
+    "version": "2.7",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.054,
+      "cves": [
+        "CVE-2020-25659",
+        "CVE-2023-0286",
+        "CVE-2023-23931",
+        "CVE-2023-50782",
+        "CVE-2024-0727",
+        "CVE-2026-26007",
+        "CVE-2026-34073",
+        "GHSA-5cpq-8wj7-hf2v",
+        "GHSA-jm77-qphf-c4w8",
+        "GHSA-v8gr-m533-ghj9"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.401,
+      "cves": [
+        "CVE-2020-25659",
+        "CVE-2023-0286",
+        "CVE-2023-23931",
+        "CVE-2023-50782",
+        "CVE-2024-0727",
+        "CVE-2026-26007",
+        "CVE-2026-34073",
+        "GHSA-5cpq-8wj7-hf2v",
+        "GHSA-jm77-qphf-c4w8",
+        "GHSA-v8gr-m533-ghj9"
+      ]
+    }
+  },
+  "py_paramiko_2_4_0": {
+    "name": "paramiko",
+    "version": "2.4.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.052,
+      "cves": [
+        "CVE-2018-1000805",
+        "CVE-2018-7750",
+        "CVE-2026-44405"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.594,
+      "cves": [
+        "CVE-2018-1000805",
+        "CVE-2018-7750",
+        "CVE-2022-24302",
+        "CVE-2023-48795",
+        "CVE-2026-44405"
+      ]
+    }
+  },
+  "py_twisted_19_7_0": {
+    "name": "twisted",
+    "version": "19.7.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.165,
+      "cves": [
+        "CVE-2020-10108",
+        "CVE-2020-10109",
+        "CVE-2022-21712",
+        "CVE-2022-24801",
+        "CVE-2022-39348",
+        "CVE-2023-46137",
+        "CVE-2024-41671",
+        "CVE-2024-41810",
+        "CVE-2026-42304",
+        "GHSA-32gv-6cf3-wcmq",
+        "GHSA-8r99-h8j2-rw64"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.553,
+      "cves": [
+        "CVE-2020-10108",
+        "CVE-2020-10109",
+        "CVE-2022-21712",
+        "CVE-2022-24801",
+        "CVE-2022-39348",
+        "CVE-2023-46137",
+        "CVE-2024-41671",
+        "CVE-2024-41810",
+        "CVE-2026-42304",
+        "GHSA-32gv-6cf3-wcmq",
+        "GHSA-8r99-h8j2-rw64"
+      ]
+    }
+  },
+  "py_celery_4_3_0": {
+    "name": "celery",
+    "version": "4.3.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.052,
+      "cves": [
+        "CVE-2021-23727"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.354,
+      "cves": [
+        "CVE-2021-23727"
+      ]
+    }
+  },
+  "py_fastapi_0_65_0": {
+    "name": "fastapi",
+    "version": "0.65.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.056,
+      "cves": [
+        "CVE-2021-32677"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.748,
+      "cves": [
+        "CVE-2021-32677",
+        "CVE-2024-24762"
+      ]
+    }
+  },
+  "py_ansible_2_9_0": {
+    "name": "ansible",
+    "version": "2.9.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.152,
+      "cves": [
+        "CVE-2019-14864",
+        "CVE-2019-14904",
+        "CVE-2019-14905",
+        "CVE-2020-10684",
+        "CVE-2020-10685",
+        "CVE-2020-10691",
+        "CVE-2020-10729",
+        "CVE-2020-10744",
+        "CVE-2020-14330",
+        "CVE-2020-14332",
+        "CVE-2020-14365",
+        "CVE-2020-1733",
+        "CVE-2020-1734",
+        "CVE-2020-1735",
+        "CVE-2020-1736",
+        "CVE-2020-1737",
+        "CVE-2020-1738",
+        "CVE-2020-1739",
+        "CVE-2020-1740",
+        "CVE-2020-1746",
+        "CVE-2020-1753",
+        "CVE-2020-25635",
+        "CVE-2021-20178",
+        "CVE-2021-20180",
+        "CVE-2021-20191",
+        "CVE-2021-20228",
+        "CVE-2021-3583",
+        "CVE-2021-3620",
+        "CVE-2022-3697",
+        "CVE-2023-5115",
+        "CVE-2025-14010"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.548,
+      "cves": [
+        "CVE-2019-14864",
+        "CVE-2019-14904",
+        "CVE-2019-14905",
+        "CVE-2020-10684",
+        "CVE-2020-10685",
+        "CVE-2020-10691",
+        "CVE-2020-10729",
+        "CVE-2020-10744",
+        "CVE-2020-14330",
+        "CVE-2020-14332",
+        "CVE-2020-14365",
+        "CVE-2020-1733",
+        "CVE-2020-1734",
+        "CVE-2020-1735",
+        "CVE-2020-1736",
+        "CVE-2020-1737",
+        "CVE-2020-1738",
+        "CVE-2020-1739",
+        "CVE-2020-1740",
+        "CVE-2020-1746",
+        "CVE-2020-1753",
+        "CVE-2020-25635",
+        "CVE-2021-20178",
+        "CVE-2021-20180",
+        "CVE-2021-20191",
+        "CVE-2021-20228",
+        "CVE-2021-3533",
+        "CVE-2021-3583",
+        "CVE-2021-3620",
+        "CVE-2022-3697",
+        "CVE-2023-5115",
+        "CVE-2025-14010",
+        "PYSEC-2020-179",
+        "PYSEC-2020-180",
+        "PYSEC-2020-221",
+        "PYSEC-2021-125"
+      ]
+    }
+  },
+  "py_numpy_1_16_0": {
+    "name": "numpy",
+    "version": "1.16.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.053,
+      "cves": [
+        "CVE-2019-6446",
+        "CVE-2021-33430",
+        "CVE-2021-34141",
+        "CVE-2021-41495",
+        "CVE-2021-41496"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.342,
+      "cves": [
+        "CVE-2019-6446",
+        "CVE-2021-33430",
+        "CVE-2021-34141",
+        "CVE-2021-41495",
+        "CVE-2021-41496",
+        "PYSEC-2019-38"
+      ]
+    }
+  },
+  "py_sqlalchemy_1_3_0": {
+    "name": "sqlalchemy",
+    "version": "1.3.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.048,
+      "cves": []
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.342,
+      "cves": [
+        "CVE-2019-7164"
+      ]
+    }
+  },
+  "py_werkzeug_1_0_0": {
+    "name": "werkzeug",
+    "version": "1.0.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.148,
+      "cves": [
+        "CVE-2023-23934",
+        "CVE-2023-25577",
+        "CVE-2024-34069",
+        "CVE-2024-49766",
+        "CVE-2025-66221",
+        "CVE-2026-21860",
+        "CVE-2026-27199"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.476,
+      "cves": [
+        "CVE-2022-29361",
+        "CVE-2023-23934",
+        "CVE-2023-25577",
+        "CVE-2023-46136",
+        "CVE-2024-34069",
+        "CVE-2024-49766",
+        "CVE-2024-49767",
+        "CVE-2025-66221",
+        "CVE-2026-21860",
+        "CVE-2026-27199"
+      ]
+    }
+  },
+  "py_gunicorn_19_9_0": {
+    "name": "gunicorn",
+    "version": "19.9.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.052,
+      "cves": [
+        "CVE-2024-1135",
+        "CVE-2024-6827"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.562,
+      "cves": [
+        "CVE-2024-1135",
+        "CVE-2024-6827"
+      ]
+    }
+  },
+  "py_pymongo_3_7_0": {
+    "name": "pymongo",
+    "version": "3.7.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.049,
+      "cves": [
+        "CVE-2024-5629"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.435,
+      "cves": [
+        "CVE-2024-5629",
+        "GHSA-cr6f-gf5w-vhrc"
+      ]
+    }
+  },
+  "py_scrapy_1_6_0": {
+    "name": "scrapy",
+    "version": "1.6.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.147,
+      "cves": [
+        "CVE-2017-14158",
+        "CVE-2021-41125",
+        "CVE-2022-0577",
+        "CVE-2024-1892",
+        "CVE-2024-1968",
+        "CVE-2024-3572",
+        "CVE-2024-3574",
+        "CVE-2025-6176",
+        "GHSA-23j4-mw76-5v7h",
+        "GHSA-9x8m-2xpf-crp3",
+        "GHSA-cwxj-rr6w-m6w7",
+        "GHSA-jm3v-qxmh-hxwv",
+        "GHSA-mfjm-vh54-3f96"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.42,
+      "cves": [
+        "CVE-2017-14158",
+        "CVE-2021-41125",
+        "CVE-2022-0577",
+        "CVE-2024-1892",
+        "CVE-2024-1968",
+        "CVE-2024-3572",
+        "CVE-2024-3574",
+        "CVE-2025-6176",
+        "GHSA-23j4-mw76-5v7h",
+        "GHSA-4q82-j5c2-g2c5",
+        "GHSA-7c9g-vj9m-8pm6",
+        "GHSA-9x8m-2xpf-crp3",
+        "GHSA-cg34-w3fm-82h3",
+        "GHSA-cwxj-rr6w-m6w7",
+        "GHSA-jm3v-qxmh-hxwv",
+        "GHSA-mfjm-vh54-3f96",
+        "GHSA-rmqv-7v3j-mr7p"
+      ]
+    }
+  },
+  "py_babel_2_7_0": {
+    "name": "babel",
+    "version": "2.7.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.053,
+      "cves": [
+        "CVE-2021-42771"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.554,
+      "cves": [
+        "CVE-2021-42771"
+      ]
+    }
+  },
+  "py_setuptools_39_0_0": {
+    "name": "setuptools",
+    "version": "39.0.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.058,
+      "cves": [
+        "CVE-2022-40897",
+        "CVE-2024-6345",
+        "CVE-2025-47273"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.795,
+      "cves": [
+        "CVE-2022-40897",
+        "CVE-2024-6345",
+        "CVE-2025-47273"
+      ]
+    }
+  },
+  "py_markupsafe_1_0": {
+    "name": "markupsafe",
+    "version": "1.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.174,
+      "cves": []
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 1.271,
+      "cves": []
+    }
+  },
+  "py_bleach_3_1_0": {
+    "name": "bleach",
+    "version": "3.1.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.056,
+      "cves": [
+        "CVE-2020-6802",
+        "CVE-2020-6816",
+        "CVE-2020-6817",
+        "CVE-2021-23980"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.53,
+      "cves": [
+        "CVE-2020-6802",
+        "CVE-2020-6816",
+        "CVE-2020-6817",
+        "CVE-2021-23980"
+      ]
+    }
+  },
+  "py_aiohttp_3_7_0": {
+    "name": "aiohttp",
+    "version": "3.7.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.057,
+      "cves": [
+        "CVE-2021-21330",
+        "CVE-2023-37276",
+        "CVE-2023-47627",
+        "CVE-2023-47641",
+        "CVE-2023-49081",
+        "CVE-2023-49082",
+        "CVE-2024-23334",
+        "CVE-2024-23829",
+        "CVE-2024-27306",
+        "CVE-2024-30251",
+        "CVE-2024-52304",
+        "CVE-2025-53643",
+        "CVE-2025-69223",
+        "CVE-2025-69224",
+        "CVE-2025-69225",
+        "CVE-2025-69226",
+        "CVE-2025-69227",
+        "CVE-2025-69228",
+        "CVE-2025-69229",
+        "CVE-2025-69230",
+        "CVE-2026-22815",
+        "CVE-2026-34513",
+        "CVE-2026-34514",
+        "CVE-2026-34515",
+        "CVE-2026-34516",
+        "CVE-2026-34517",
+        "CVE-2026-34518",
+        "CVE-2026-34519",
+        "CVE-2026-34520",
+        "CVE-2026-34525",
+        "GHSA-pjjw-qhg8-p2p9"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.495,
+      "cves": [
+        "CVE-2021-21330",
+        "CVE-2023-37276",
+        "CVE-2023-47627",
+        "CVE-2023-47641",
+        "CVE-2023-49081",
+        "CVE-2023-49082",
+        "CVE-2024-23334",
+        "CVE-2024-23829",
+        "CVE-2024-27306",
+        "CVE-2024-30251",
+        "CVE-2024-52304",
+        "CVE-2025-53643",
+        "CVE-2025-69223",
+        "CVE-2025-69224",
+        "CVE-2025-69225",
+        "CVE-2025-69226",
+        "CVE-2025-69227",
+        "CVE-2025-69228",
+        "CVE-2025-69229",
+        "CVE-2025-69230",
+        "CVE-2026-22815",
+        "CVE-2026-34513",
+        "CVE-2026-34514",
+        "CVE-2026-34515",
+        "CVE-2026-34516",
+        "CVE-2026-34517",
+        "CVE-2026-34518",
+        "CVE-2026-34519",
+        "CVE-2026-34520",
+        "CVE-2026-34525",
+        "GHSA-pjjw-qhg8-p2p9",
+        "GHSA-rwqr-c348-m5wr",
+        "PYSEC-2022-43059"
+      ]
+    }
+  },
+  "py_pip_19_0_0": {
+    "name": "pip",
+    "version": "19.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.143,
+      "cves": [
+        "CVE-2019-20916",
+        "CVE-2021-3572",
+        "CVE-2023-5752",
+        "CVE-2025-8869",
+        "CVE-2026-1703",
+        "CVE-2026-3219",
+        "CVE-2026-6357"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.305,
+      "cves": [
+        "CVE-2019-20916",
+        "CVE-2021-3572",
+        "CVE-2023-5752",
+        "CVE-2025-8869",
+        "CVE-2026-1703",
+        "CVE-2026-3219",
+        "CVE-2026-6357",
+        "PYSEC-2020-192"
+      ]
+    }
+  },
+  "py_wheel_0_33_0": {
+    "name": "wheel",
+    "version": "0.33.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.052,
+      "cves": [
+        "CVE-2022-40898"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.593,
+      "cves": [
+        "CVE-2022-40898"
+      ]
+    }
+  },
+  "py_dnspython_1_16_0": {
+    "name": "dnspython",
+    "version": "1.16.0",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.053,
+      "cves": [
+        "CVE-2023-29483"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.381,
+      "cves": [
+        "CVE-2023-29483"
+      ]
+    }
+  },
+  "py_nltk_3_4_5": {
+    "name": "nltk",
+    "version": "3.4.5",
+    "ecosystem": "python",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.145,
+      "cves": [
+        "CVE-2021-3828",
+        "CVE-2021-3842",
+        "CVE-2021-43854",
+        "CVE-2024-39705",
+        "CVE-2025-14009",
+        "CVE-2026-0846",
+        "CVE-2026-0847",
+        "CVE-2026-33230",
+        "CVE-2026-33231",
+        "CVE-2026-33236",
+        "GHSA-rf74-v2fm-23pw"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.436,
+      "cves": [
+        "CVE-2021-3828",
+        "CVE-2021-3842",
+        "CVE-2021-43854",
+        "CVE-2024-39705",
+        "CVE-2025-14009",
+        "CVE-2026-0846",
+        "CVE-2026-0847",
+        "CVE-2026-0848",
+        "CVE-2026-33230",
+        "CVE-2026-33231",
+        "CVE-2026-33236",
+        "GHSA-rf74-v2fm-23pw"
+      ]
+    }
+  },
+  "py_requests_2_32_5_clean": {
+    "name": "requests",
+    "version": "2.32.5",
+    "ecosystem": "python",
+    "clean": true,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.053,
+      "cves": [
+        "CVE-2026-25645"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.429,
+      "cves": [
+        "CVE-2026-25645"
+      ]
+    }
+  },
+  "py_cryptography_42_clean": {
+    "name": "cryptography",
+    "version": "42.0.5",
+    "ecosystem": "python",
+    "clean": true,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.052,
+      "cves": [
+        "CVE-2024-12797",
+        "CVE-2026-26007",
+        "CVE-2026-34073",
+        "GHSA-h4gh-qq45-vh27"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.361,
+      "cves": [
+        "CVE-2024-12797",
+        "CVE-2026-26007",
+        "CVE-2026-34073",
+        "GHSA-h4gh-qq45-vh27"
+      ]
+    }
+  },
+  "js_lodash_4_17_0": {
+    "name": "lodash",
+    "version": "4.17.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.149,
+      "cves": [
+        "CVE-2018-16487",
+        "CVE-2018-3721",
+        "CVE-2019-1010266",
+        "CVE-2019-10744",
+        "CVE-2020-28500",
+        "CVE-2020-8203",
+        "CVE-2021-23337",
+        "CVE-2025-13465",
+        "CVE-2026-2950",
+        "CVE-2026-4800"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.264,
+      "cves": [
+        "CVE-2018-16487",
+        "CVE-2018-3721",
+        "CVE-2019-1010266",
+        "CVE-2019-10744",
+        "CVE-2020-28500",
+        "CVE-2020-8203",
+        "CVE-2021-23337",
+        "CVE-2025-13465",
+        "CVE-2026-2950",
+        "CVE-2026-4800"
+      ]
+    }
+  },
+  "js_jquery_3_4_0": {
+    "name": "jquery",
+    "version": "3.4.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.05,
+      "cves": [
+        "CVE-2020-11022",
+        "CVE-2020-11023"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.249,
+      "cves": [
+        "CVE-2007-2379",
+        "CVE-2020-11022",
+        "CVE-2020-11023",
+        "GHSA-257q-pv89-v3xv"
+      ]
+    }
+  },
+  "js_axios_0_21_0": {
+    "name": "axios",
+    "version": "0.21.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.159,
+      "cves": [
+        "CVE-2020-28168",
+        "CVE-2021-3749",
+        "CVE-2023-45857",
+        "CVE-2025-27152",
+        "CVE-2025-62718",
+        "CVE-2026-25639",
+        "CVE-2026-40175",
+        "CVE-2026-42033",
+        "CVE-2026-42034",
+        "CVE-2026-42035",
+        "CVE-2026-42036",
+        "CVE-2026-42038",
+        "CVE-2026-42039",
+        "CVE-2026-42040",
+        "CVE-2026-42041",
+        "CVE-2026-42042",
+        "CVE-2026-42043",
+        "CVE-2026-44490",
+        "CVE-2026-44492",
+        "CVE-2026-44495"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.26,
+      "cves": [
+        "CVE-2020-28168",
+        "CVE-2021-3749",
+        "CVE-2023-45857",
+        "CVE-2024-57965",
+        "CVE-2025-27152",
+        "CVE-2025-58754",
+        "CVE-2025-62718",
+        "CVE-2026-25639",
+        "CVE-2026-40175",
+        "CVE-2026-42033",
+        "CVE-2026-42034",
+        "CVE-2026-42035",
+        "CVE-2026-42036",
+        "CVE-2026-42038",
+        "CVE-2026-42039",
+        "CVE-2026-42040",
+        "CVE-2026-42041",
+        "CVE-2026-42042",
+        "CVE-2026-42043"
+      ]
+    }
+  },
+  "js_express_4_16_0": {
+    "name": "express",
+    "version": "4.16.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.053,
+      "cves": [
+        "CVE-2024-29041",
+        "CVE-2024-43796"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.754,
+      "cves": [
+        "CVE-2024-29041",
+        "CVE-2024-43796",
+        "CVE-2024-51999"
+      ]
+    }
+  },
+  "js_minimist_1_2_0": {
+    "name": "minimist",
+    "version": "1.2.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.152,
+      "cves": [
+        "CVE-2020-7598",
+        "CVE-2021-44906"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.292,
+      "cves": [
+        "CVE-2020-7598",
+        "CVE-2021-44906",
+        "GHSA-7fhm-mqm4-2wp7"
+      ]
+    }
+  },
+  "js_handlebars_4_0_0": {
+    "name": "handlebars",
+    "version": "4.0.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.059,
+      "cves": [
+        "CVE-2019-19919",
+        "CVE-2019-20920",
+        "CVE-2019-20922",
+        "CVE-2021-23369",
+        "CVE-2021-23383",
+        "CVE-2026-33916",
+        "CVE-2026-33937",
+        "CVE-2026-33938",
+        "CVE-2026-33939",
+        "CVE-2026-33940",
+        "CVE-2026-33941",
+        "GHSA-2cf5-4w76-r9qv",
+        "GHSA-442j-39wm-28r2",
+        "GHSA-f52g-6jhx-586p",
+        "GHSA-g9r4-xpmj-mj65",
+        "GHSA-q2c6-c6pm-g3gh",
+        "GHSA-q42p-pg8m-cqh6",
+        "NSWG-ECO-519"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.407,
+      "cves": [
+        "CVE-2019-19919",
+        "CVE-2019-20920",
+        "CVE-2019-20922",
+        "CVE-2021-23369",
+        "CVE-2021-23383",
+        "CVE-2026-33916",
+        "CVE-2026-33937",
+        "CVE-2026-33938",
+        "CVE-2026-33939",
+        "CVE-2026-33940",
+        "CVE-2026-33941",
+        "GHSA-2cf5-4w76-r9qv",
+        "GHSA-442j-39wm-28r2",
+        "GHSA-6r5x-hmgg-7h53",
+        "GHSA-f52g-6jhx-586p",
+        "GHSA-g9r4-xpmj-mj65",
+        "GHSA-q2c6-c6pm-g3gh",
+        "GHSA-q42p-pg8m-cqh6"
+      ]
+    }
+  },
+  "js_ws_6_2_0": {
+    "name": "ws",
+    "version": "6.2.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.145,
+      "cves": [
+        "CVE-2021-32640",
+        "CVE-2024-37890"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.366,
+      "cves": [
+        "CVE-2021-32640",
+        "CVE-2024-37890"
+      ]
+    }
+  },
+  "js_debug_2_6_0": {
+    "name": "debug",
+    "version": "2.6.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.054,
+      "cves": [
+        "CVE-2017-16137",
+        "CVE-2017-20165"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.53,
+      "cves": [
+        "CVE-2017-16137",
+        "CVE-2017-20165"
+      ]
+    }
+  },
+  "js_ejs_2_7_0": {
+    "name": "ejs",
+    "version": "2.7.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.146,
+      "cves": [
+        "CVE-2022-29078",
+        "CVE-2024-33883"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 5.575,
+      "cves": [
+        "CVE-2022-29078",
+        "CVE-2024-33883"
+      ]
+    }
+  },
+  "js_dompurify_2_0_0": {
+    "name": "dompurify",
+    "version": "2.0.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.438,
+      "cves": [
+        "CVE-2019-16728",
+        "CVE-2020-26870",
+        "CVE-2024-45801",
+        "CVE-2024-47875",
+        "CVE-2024-48910",
+        "CVE-2025-26791",
+        "CVE-2026-41239",
+        "CVE-2026-41240",
+        "GHSA-39q2-94rc-95cp",
+        "GHSA-cj63-jhhr-wcxv",
+        "GHSA-cjmm-f4jc-qw8r",
+        "GHSA-h8r8-wccr-v5f2",
+        "GHSA-mjjq-c88q-qhr6"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.577,
+      "cves": [
+        "CVE-2019-16728",
+        "CVE-2020-26870",
+        "CVE-2024-45801",
+        "CVE-2024-47875",
+        "CVE-2024-48910",
+        "CVE-2025-26791",
+        "CVE-2026-41239",
+        "CVE-2026-41240",
+        "GHSA-39q2-94rc-95cp",
+        "GHSA-cj63-jhhr-wcxv",
+        "GHSA-cjmm-f4jc-qw8r",
+        "GHSA-h8r8-wccr-v5f2",
+        "GHSA-mjjq-c88q-qhr6"
+      ]
+    }
+  },
+  "js_semver_5_6_0": {
+    "name": "semver",
+    "version": "5.6.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.08,
+      "cves": [
+        "CVE-2022-25883"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.472,
+      "cves": [
+        "CVE-2022-25883"
+      ]
+    }
+  },
+  "js_ansi_regex_4_1_0": {
+    "name": "ansi-regex",
+    "version": "4.1.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.152,
+      "cves": [
+        "CVE-2021-3807"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.569,
+      "cves": [
+        "CVE-2021-3807"
+      ]
+    }
+  },
+  "js_json5_1_0_0": {
+    "name": "json5",
+    "version": "1.0.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.056,
+      "cves": [
+        "CVE-2022-46175"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 5.227,
+      "cves": [
+        "CVE-2022-46175"
+      ]
+    }
+  },
+  "js_decode_uri_0_2_0": {
+    "name": "decode-uri-component",
+    "version": "0.2.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.353,
+      "cves": [
+        "CVE-2022-38900"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.585,
+      "cves": [
+        "CVE-2022-38900"
+      ]
+    }
+  },
+  "js_marked_0_6_0": {
+    "name": "marked",
+    "version": "0.6.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.067,
+      "cves": [
+        "CVE-2022-21680",
+        "CVE-2022-21681",
+        "GHSA-ch52-vgq2-943f",
+        "GHSA-xf5p-87ch-gxw2"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.72,
+      "cves": [
+        "CVE-2022-21680",
+        "CVE-2022-21681",
+        "GHSA-7m7q-q53v-j47v",
+        "GHSA-ch52-vgq2-943f",
+        "GHSA-xf5p-87ch-gxw2"
+      ]
+    }
+  },
+  "js_moment_2_24_0": {
+    "name": "moment",
+    "version": "2.24.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.146,
+      "cves": [
+        "CVE-2022-24785",
+        "CVE-2022-31129"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.931,
+      "cves": [
+        "CVE-2022-24785",
+        "CVE-2022-31129"
+      ]
+    }
+  },
+  "js_node_fetch_2_6_0": {
+    "name": "node-fetch",
+    "version": "2.6.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.063,
+      "cves": [
+        "CVE-2020-15168",
+        "CVE-2022-0235"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.403,
+      "cves": [
+        "CVE-2020-15168",
+        "CVE-2022-0235"
+      ]
+    }
+  },
+  "js_ip_1_1_0": {
+    "name": "ip",
+    "version": "1.1.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.151,
+      "cves": [
+        "CVE-2023-42282",
+        "CVE-2024-29415"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.489,
+      "cves": [
+        "CVE-2023-42282",
+        "CVE-2024-29415"
+      ]
+    }
+  },
+  "js_follow_redirects": {
+    "name": "follow-redirects",
+    "version": "1.13.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.067,
+      "cves": [
+        "CVE-2022-0155",
+        "CVE-2022-0536",
+        "CVE-2023-26159",
+        "CVE-2024-28849",
+        "GHSA-r4q5-vmmm-2653"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.334,
+      "cves": [
+        "CVE-2022-0155",
+        "CVE-2022-0536",
+        "CVE-2023-26159",
+        "CVE-2024-28849",
+        "GHSA-r4q5-vmmm-2653"
+      ]
+    }
+  },
+  "js_y18n_4_0_0": {
+    "name": "y18n",
+    "version": "4.0.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.143,
+      "cves": [
+        "CVE-2020-7774"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.547,
+      "cves": [
+        "CVE-2020-7774"
+      ]
+    }
+  },
+  "js_lodash_4_17_21_clean": {
+    "name": "lodash",
+    "version": "4.17.21",
+    "ecosystem": "javascript",
+    "clean": true,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.058,
+      "cves": [
+        "CVE-2025-13465",
+        "CVE-2026-2950",
+        "CVE-2026-4800"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.395,
+      "cves": [
+        "CVE-2025-13465",
+        "CVE-2026-2950",
+        "CVE-2026-4800"
+      ]
+    }
+  },
+  "js_express_4_19_0_clean": {
+    "name": "express",
+    "version": "4.19.2",
+    "ecosystem": "javascript",
+    "clean": true,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.142,
+      "cves": [
+        "CVE-2024-43796"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 4.417,
+      "cves": [
+        "CVE-2024-43796",
+        "CVE-2024-51999"
+      ]
+    }
+  },
+  "go_gin_1_6_0": {
+    "name": "github.com/gin-gonic/gin",
+    "version": "v1.6.0",
+    "ecosystem": "go",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.06,
+      "cves": [
+        "CVE-2020-28483",
+        "CVE-2023-26125",
+        "CVE-2023-29401"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.228,
+      "cves": [
+        "CVE-2020-28483",
+        "CVE-2023-26125",
+        "CVE-2023-29401"
+      ]
+    }
+  },
+  "go_gorilla_ws_1_4_0": {
+    "name": "github.com/gorilla/websocket",
+    "version": "v1.4.0",
+    "ecosystem": "go",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.142,
+      "cves": [
+        "CVE-2020-27813"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.14,
+      "cves": [
+        "CVE-2020-27813"
+      ]
+    }
+  },
+  "go_jwt_3_2_0": {
+    "name": "github.com/golang-jwt/jwt",
+    "version": "v3.2.0+incompatible",
+    "ecosystem": "go",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.05,
+      "cves": [
+        "CVE-2025-30204"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.307,
+      "cves": [
+        "CVE-2025-30204"
+      ]
+    }
+  },
+  "go_viper_1_7_0": {
+    "name": "github.com/spf13/viper",
+    "version": "v1.7.0",
+    "ecosystem": "go",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.06,
+      "cves": []
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 1.064,
+      "cves": []
+    }
+  },
+  "go_consul_1_6_0": {
+    "name": "github.com/hashicorp/consul",
+    "version": "v1.6.0",
+    "ecosystem": "go",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.057,
+      "cves": [
+        "CVE-2020-12758",
+        "CVE-2020-12797",
+        "CVE-2020-13170",
+        "CVE-2020-13250",
+        "CVE-2020-25864",
+        "CVE-2020-28053",
+        "CVE-2020-7219",
+        "CVE-2020-7955",
+        "CVE-2021-32574",
+        "CVE-2021-36213",
+        "CVE-2021-37219",
+        "CVE-2021-38698",
+        "CVE-2022-29153",
+        "CVE-2022-40716",
+        "CVE-2023-1297",
+        "CVE-2024-10086",
+        "CVE-2025-11374",
+        "CVE-2025-11375",
+        "CVE-2026-2808"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.287,
+      "cves": [
+        "CVE-2020-12758",
+        "CVE-2020-12797",
+        "CVE-2020-13170",
+        "CVE-2020-13250",
+        "CVE-2020-25864",
+        "CVE-2020-28053",
+        "CVE-2020-7219",
+        "CVE-2020-7955",
+        "CVE-2021-32574",
+        "CVE-2021-36213",
+        "CVE-2021-37219",
+        "CVE-2021-38698",
+        "CVE-2022-29153",
+        "CVE-2022-40716",
+        "CVE-2023-1297",
+        "CVE-2024-10086",
+        "CVE-2025-11374",
+        "CVE-2025-11375",
+        "CVE-2026-2808"
+      ]
+    }
+  },
+  "rust_tokio_0_2_0": {
+    "name": "tokio",
+    "version": "0.2.0",
+    "ecosystem": "rust",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.147,
+      "cves": [
+        "CVE-2021-45710",
+        "GHSA-4q83-7cq4-p6wg"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.478,
+      "cves": [
+        "CVE-2021-45710",
+        "GHSA-4q83-7cq4-p6wg",
+        "RUSTSEC-2023-0005"
+      ]
+    }
+  },
+  "rust_regex_1_3_0": {
+    "name": "regex",
+    "version": "1.3.0",
+    "ecosystem": "rust",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.053,
+      "cves": [
+        "CVE-2022-24713"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.397,
+      "cves": [
+        "CVE-2022-24713"
+      ]
+    }
+  },
+  "rust_openssl_0_10": {
+    "name": "openssl",
+    "version": "0.10.30",
+    "ecosystem": "rust",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.156,
+      "cves": [
+        "CVE-2023-53159",
+        "CVE-2025-24898",
+        "CVE-2026-41676",
+        "CVE-2026-41677",
+        "CVE-2026-41678",
+        "CVE-2026-41898",
+        "CVE-2026-42327",
+        "CVE-2026-44662",
+        "GHSA-3gxf-9r58-2ghg",
+        "GHSA-6hcf-g6gr-hhcr",
+        "GHSA-9qwg-crg9-m2vc",
+        "GHSA-q445-7m23-qrmw",
+        "GHSA-xphf-cx8h-7q9g"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.47,
+      "cves": [
+        "CVE-2010-4252",
+        "CVE-2016-7798",
+        "CVE-2018-16395",
+        "CVE-2021-4044",
+        "CVE-2023-53159",
+        "CVE-2025-24898",
+        "CVE-2026-41676",
+        "CVE-2026-41677",
+        "CVE-2026-41678",
+        "CVE-2026-41898",
+        "CVE-2026-42327",
+        "CVE-2026-44662",
+        "GHSA-3gxf-9r58-2ghg",
+        "GHSA-6hcf-g6gr-hhcr",
+        "GHSA-9qwg-crg9-m2vc",
+        "GHSA-gw89-822v-8v8g",
+        "GHSA-q445-7m23-qrmw",
+        "GHSA-xphf-cx8h-7q9g",
+        "RUSTSEC-2023-0022",
+        "RUSTSEC-2023-0023",
+        "RUSTSEC-2023-0024",
+        "RUSTSEC-2023-0072",
+        "RUSTSEC-2024-0357"
+      ]
+    }
+  },
+  "rust_smallvec_1_0": {
+    "name": "smallvec",
+    "version": "1.0.0",
+    "ecosystem": "rust",
+    "clean": false,
+    "trivy": {
+      "ok": true,
+      "elapsed": 0.149,
+      "cves": [
+        "CVE-2021-25900"
+      ]
+    },
+    "ours": {
+      "ok": true,
+      "elapsed": 2.374,
+      "cves": [
+        "CVE-2021-25900"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "label": "py_werkzeug_1_0_0",
+  "name": "werkzeug",
+  "version": "1.0.0",
+  "ecosystem": "python",
+  "clean": false
+}

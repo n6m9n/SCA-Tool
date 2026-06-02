@@ -1,0 +1,61 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:56:34.465022+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/rust_smallvec_1_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "Cargo.lock",
+      "Class": "lang-pkgs",
+      "Type": "lang-pkgs",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2021-25900",
+          "PkgName": "smallvec",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "0.6.14",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Buffer overflow in SmallVec::insert_many",
+          "Description": "An issue was discovered in the smallvec crate before 0.6.14 and 1.x before 1.6.1 for Rust. There is a heap-based buffer overflow in SmallVec::insert_many.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-25900",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2021-01-22T09:03:36.000Z",
+          "LastModifiedDate": "2024-08-03T20:11:28.459Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "rust_smallvec_1_0@0.1.0",
+          "Name": "rust_smallvec_1_0",
+          "Version": "0.1.0"
+        },
+        {
+          "ID": "smallvec@1.0.0",
+          "Name": "smallvec",
+          "Version": "1.0.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 1,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 1,
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

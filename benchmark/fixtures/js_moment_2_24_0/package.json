@@ -1,0 +1,7 @@
+{
+  "name": "js_moment_2_24_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "moment": "2.24.0"
+  }
+}

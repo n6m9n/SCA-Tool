@@ -1,0 +1,7 @@
+{
+  "label": "py_requests_2_19_0",
+  "name": "requests",
+  "version": "2.19.0",
+  "ecosystem": "python",
+  "clean": false
+}

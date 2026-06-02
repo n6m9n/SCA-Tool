@@ -1,0 +1,7 @@
+{
+  "label": "rust_smallvec_1_0",
+  "name": "smallvec",
+  "version": "1.0.0",
+  "ecosystem": "rust",
+  "clean": false
+}

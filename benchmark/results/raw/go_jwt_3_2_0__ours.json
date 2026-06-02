@@ -1,0 +1,58 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:56:20.766114+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/go_jwt_3_2_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "go.mod",
+      "Class": "lang-pkgs",
+      "Type": "lang-pkgs",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2025-30204",
+          "PkgName": "github.com/golang-jwt/jwt",
+          "InstalledVersion": "v3.2.0+incompatible",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "Excessive memory allocation during header parsing in github",
+          "Description": "Excessive memory allocation during header parsing in github.com/golang-jwt/jwt",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-30204",
+          "CweIDs": [
+            "CWE-405"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2025-03-21T21:42:01.382Z",
+          "LastModifiedDate": "2025-04-10T13:03:19.897Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "github.com/golang-jwt/jwt@v3.2.0+incompatible",
+          "Name": "github.com/golang-jwt/jwt",
+          "Version": "v3.2.0+incompatible"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 1,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

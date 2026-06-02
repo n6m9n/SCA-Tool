@@ -1,0 +1,11 @@
+version = 3
+
+[[package]]
+name = "rust_openssl_0_10"
+version = "0.1.0"
+dependencies = ["openssl"]
+
+[[package]]
+name = "openssl"
+version = "0.10.30"
+source = "registry+https://github.com/rust-lang/crates.io-index"

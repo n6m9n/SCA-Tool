@@ -1,0 +1,7 @@
+{
+  "label": "py_babel_2_7_0",
+  "name": "babel",
+  "version": "2.7.0",
+  "ecosystem": "python",
+  "clean": false
+}

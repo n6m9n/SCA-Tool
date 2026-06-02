@@ -1,0 +1,7 @@
+{
+  "label": "py_ansible_2_9_0",
+  "name": "ansible",
+  "version": "2.9.0",
+  "ecosystem": "python",
+  "clean": false
+}

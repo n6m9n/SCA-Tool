@@ -1,0 +1,7 @@
+{
+  "label": "py_aiohttp_3_7_0",
+  "name": "aiohttp",
+  "version": "3.7.0",
+  "ecosystem": "python",
+  "clean": false
+}

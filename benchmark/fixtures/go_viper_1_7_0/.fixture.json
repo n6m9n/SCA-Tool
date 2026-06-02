@@ -1,0 +1,7 @@
+{
+  "label": "go_viper_1_7_0",
+  "name": "github.com/spf13/viper",
+  "version": "v1.7.0",
+  "ecosystem": "go",
+  "clean": false
+}

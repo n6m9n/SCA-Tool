@@ -1,0 +1,7 @@
+{
+  "label": "py_twisted_19_7_0",
+  "name": "twisted",
+  "version": "19.7.0",
+  "ecosystem": "python",
+  "clean": false
+}

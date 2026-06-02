@@ -1,0 +1,119 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:12.990073+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_bleach_3_1_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2020-6816",
+          "PkgName": "bleach",
+          "InstalledVersion": "3.1.0",
+          "FixedVersion": "3.1.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Bleach vulnerable to mutation XSS via whitelisted math or svg and raw tag",
+          "Description": "Bleach vulnerable to mutation XSS via whitelisted math or svg and raw tag",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-6816",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2020-03-24T21:15:40.000Z",
+          "LastModifiedDate": "2024-08-04T09:11:05.111Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-6802",
+          "PkgName": "bleach",
+          "InstalledVersion": "3.1.0",
+          "FixedVersion": "3.1.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "XSS in Bleach when noscript and raw tag whitelisted",
+          "Description": "In Mozilla Bleach before 3.11, a mutation XSS affects users calling bleach.clean with noscript and a raw tag in the allowed/whitelisted tags option.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-6802",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2020-03-24T21:13:04.000Z",
+          "LastModifiedDate": "2024-08-04T09:11:05.145Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-6817",
+          "PkgName": "bleach",
+          "InstalledVersion": "3.1.0",
+          "FixedVersion": "3.1.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "regular expression denial-of-service (ReDoS) in Bleach",
+          "Description": "bleach.clean behavior parsing style attributes could result in a regular expression denial of service (ReDoS). Calls to bleach.clean with an allowed tag with an allowed style attribute are vulnerable to ReDoS. For example, bleach.clean(..., attributes={'a': ['style']}).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-6817",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-02-16T00:00:00.000Z",
+          "LastModifiedDate": "2025-03-19T15:21:23.888Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23980",
+          "PkgName": "bleach",
+          "InstalledVersion": "3.1.0",
+          "FixedVersion": "3.3.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Cross-site scripting in Bleach",
+          "Description": "A mutation XSS affects users calling bleach.clean with all of: svg or math in the allowed tags p or br in allowed tags style, title, noscript, script, textarea, noframes, iframe, or xmp in allowed tags the keyword argument strip_comments=False Note: none of the above tags are in the default allowed tags and strip_comments defaults to True.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23980",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2023-02-16T00:00:00.000Z",
+          "LastModifiedDate": "2025-03-19T15:18:23.189Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "bleach@3.1.0",
+          "Name": "bleach",
+          "Version": "3.1.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 4,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 3,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  }
+}

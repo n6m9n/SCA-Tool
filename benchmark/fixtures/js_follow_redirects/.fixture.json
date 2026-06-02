@@ -1,0 +1,7 @@
+{
+  "label": "js_follow_redirects",
+  "name": "follow-redirects",
+  "version": "1.13.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

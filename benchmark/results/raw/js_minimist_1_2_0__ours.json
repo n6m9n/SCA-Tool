@@ -1,0 +1,96 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:52.225325+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_minimist_1_2_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-7fhm-mqm4-2wp7",
+          "PkgName": "minimist",
+          "InstalledVersion": "1.2.0",
+          "FixedVersion": "1.2.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Withdrawn: ESLint dependencies are vulnerable (ReDoS and Prototype Pollution)",
+          "Description": "Withdrawn: ESLint dependencies are vulnerable (ReDoS and Prototype Pollution)",
+          "PrimaryURL": "https://github.com/advisories/GHSA-7fhm-mqm4-2wp7",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2020-7598",
+          "PkgName": "minimist",
+          "InstalledVersion": "1.2.0",
+          "FixedVersion": "0.2.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Prototype Pollution in minimist",
+          "Description": "minimist before 1.2.2 could be tricked into adding or modifying properties of Object.prototype using a \"constructor\" or \"__proto__\" payload.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-7598",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.6
+            }
+          },
+          "PublishedDate": "2020-03-11T21:40:09.000Z",
+          "LastModifiedDate": "2024-08-04T09:33:19.947Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-44906",
+          "PkgName": "minimist",
+          "InstalledVersion": "1.2.0",
+          "FixedVersion": "1.2.6",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype Pollution in minimist",
+          "Description": "Minimist <=1.2.5 is vulnerable to Prototype Pollution via file index.js, function setKey() (lines 69-95).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-44906",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2022-03-17T13:05:57.000Z",
+          "LastModifiedDate": "2024-08-04T04:32:13.585Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "minimist@1.2.0",
+          "Name": "minimist",
+          "Version": "1.2.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 3,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 1,
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_minimist_1_2_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:55.748864+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_werkzeug_1_0_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-27199",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "3.1.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": " Werkzeug safe_join() allows Windows special device names",
+          "Description": "Werkzeug is a comprehensive WSGI web application library. Versions 3.1.5 and below, the safe_join function allows Windows device names as filenames if preceded by other path segments. This was previously reported as GHSA-hgf8-39gv-g3f2, but the added filtering failed to account for the fact that safe_join accepts paths with multiple segments, such as example/NUL. The function send_from_directory uses safe_join to safely serve files at user-specified paths under a directory. If the application is",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-27199",
+          "CweIDs": [
+            "CWE-67"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2026-02-21T05:15:53.335Z",
+          "LastModifiedDate": "2026-02-24T19:02:19.689Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-34069",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "3.0.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Werkzeug debugger vulnerable to remote execution when interacting with attacker controlled domain",
+          "Description": "Werkzeug debugger vulnerable to remote execution when interacting with attacker controlled domain",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-34069",
+          "CweIDs": [
+            "CWE-352"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-05-06T14:44:38.780Z",
+          "LastModifiedDate": "2025-02-21T18:03:28.226Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-21860",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "3.1.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": " Werkzeug safe_join() allows Windows special device names with compound extensions",
+          "Description": " Werkzeug safe_join() allows Windows special device names with compound extensions",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-21860",
+          "CweIDs": [
+            "CWE-67"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2026-01-08T18:34:05.390Z",
+          "LastModifiedDate": "2026-01-08T18:50:34.504Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-49766",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "3.0.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Werkzeug safe_join not safe on Windows",
+          "Description": "Werkzeug is a Web Server Gateway Interface web application library. On Python < 3.11 on Windows, os.path.isabs() does not catch UNC paths like //server/share. Werkzeug's safe_join() relies on this check, and so can produce a path that is not safe, potentially allowing unintended access to data. Applications using Python >= 3.11, or not using Windows, are not vulnerable. Werkzeug version 3.0.6 contains a patch.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-49766",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2024-10-25T19:22:36.380Z",
+          "LastModifiedDate": "2025-01-31T15:02:48.308Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-66221",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "3.1.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Werkzeug safe_join() allows Windows special device names",
+          "Description": "Werkzeug is a comprehensive WSGI web application library. Prior to version 3.1.4, Werkzeug's safe_join function allows path segments with Windows device names. On Windows, there are special device names such as CON, AUX, etc that are implicitly present and readable in every directory. send_from_directory uses safe_join to safely serve files at user-specified paths under a directory. If the application is running on Windows, and the requested path ends with a special device name, the file will be",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-66221",
+          "CweIDs": [
+            "CWE-67"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2025-11-29T02:28:34.524Z",
+          "LastModifiedDate": "2025-12-01T15:35:25.271Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-23934",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "2.2.3",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Incorrect parsing of nameless cookies leads to __Host- cookies bypass",
+          "Description": "Incorrect parsing of nameless cookies leads to __Host- cookies bypass",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-23934",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.6
+            }
+          },
+          "PublishedDate": "2023-02-14T19:56:22.659Z",
+          "LastModifiedDate": "2025-03-10T21:11:36.910Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-25577",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "2.2.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "High resource usage when parsing multipart form data with many fields",
+          "Description": "High resource usage when parsing multipart form data with many fields",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-25577",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-02-14T19:56:26.346Z",
+          "LastModifiedDate": "2025-03-10T21:11:31.103Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2022-29361",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "2.1.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Improper parsing of HTTP requests in Pallets Werkzeug v2",
+          "Description": "Improper parsing of HTTP requests in Pallets Werkzeug v2.1.0 and below allows attackers to perform HTTP Request Smuggling using a crafted HTTP request with multiple requests included inside the body. NOTE: the vendor's position is that this behavior can only occur in unsupported configurations involving development mode and an HTTP server from outside the Werkzeug project",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-29361",
+          "CweIDs": [],
+          "PublishedDate": "2022-05-24T23:56:15.000Z",
+          "LastModifiedDate": "2024-08-03T06:17:54.952Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-46136",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "2.3.8",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Werkzeug is a comprehensive WSGI web application library",
+          "Description": "Werkzeug is a comprehensive WSGI web application library. If an upload of a file that starts with CR or LF and then is followed by megabytes of data without these characters: all of these bytes are appended chunk by chunk into internal bytearray and lookup for boundary is performed on growing buffer. This allows an attacker to cause a denial of service by sending crafted multipart data to an endpoint that will parse it. The amount of CPU time required can block worker processes from handling leg",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-46136",
+          "CweIDs": [
+            "CWE-407",
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-10-24T23:48:56.960Z",
+          "LastModifiedDate": "2025-02-13T17:14:17.737Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-49767",
+          "PkgName": "werkzeug",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "3.0.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Werkzeug is a Web Server Gateway Interface web application library",
+          "Description": "Werkzeug is a Web Server Gateway Interface web application library. Applications using `werkzeug.formparser.MultiPartParser` corresponding to a version of Werkzeug prior to 3.0.6 to parse `multipart/form-data` requests (e.g. all flask applications) are vulnerable to a relatively simple but effective resource exhaustion (denial of service) attack. A specifically crafted form submission request can cause the parser to allocate and block 3 to 8 times the upload size in main memory. There is no uppe",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-49767",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.9
+            }
+          },
+          "PublishedDate": "2024-10-25T19:41:35.029Z",
+          "LastModifiedDate": "2025-01-03T12:04:27.829Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "cpe"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "werkzeug@1.0.0",
+          "Name": "werkzeug",
+          "Version": "1.0.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 10,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 3,
+      "MEDIUM": 5,
+      "LOW": 1,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

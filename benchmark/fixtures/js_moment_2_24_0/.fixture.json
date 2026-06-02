@@ -1,0 +1,7 @@
+{
+  "label": "js_moment_2_24_0",
+  "name": "moment",
+  "version": "2.24.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

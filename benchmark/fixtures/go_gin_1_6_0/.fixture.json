@@ -1,0 +1,7 @@
+{
+  "label": "go_gin_1_6_0",
+  "name": "github.com/gin-gonic/gin",
+  "version": "v1.6.0",
+  "ecosystem": "go",
+  "clean": false
+}

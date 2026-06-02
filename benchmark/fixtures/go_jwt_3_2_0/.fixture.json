@@ -1,0 +1,7 @@
+{
+  "label": "go_jwt_3_2_0",
+  "name": "github.com/golang-jwt/jwt",
+  "version": "v3.2.0+incompatible",
+  "ecosystem": "go",
+  "clean": false
+}

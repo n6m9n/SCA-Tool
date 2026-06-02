@@ -1,0 +1,7 @@
+{
+  "label": "js_ejs_2_7_0",
+  "name": "ejs",
+  "version": "2.7.0",
+  "ecosystem": "javascript",
+  "clean": false
+}

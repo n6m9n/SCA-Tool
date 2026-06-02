@@ -1,0 +1,154 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:50.834371+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_numpy_1_16_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2021-41495",
+          "PkgName": "numpy",
+          "InstalledVersion": "1.16.0",
+          "FixedVersion": "1.19",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "NumPy NULL Pointer Dereference",
+          "Description": "Null Pointer Dereference vulnerability exists in numpy.sort in NumPy &lt and 1.19 in the PyArray_DescrNew function due to missing return-value validation, which allows attackers to conduct DoS attacks by repetitively creating sort arrays. NOTE: While correct that validation is missing, an error can only occur due to an exhaustion of memory. If the user can exhaust memory, they are already privileged. Further, it should be practically impossible to construct an attack which can target the memory ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-41495",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2021-12-17T19:25:19.000Z",
+          "LastModifiedDate": "2024-08-04T03:15:28.284Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-33430",
+          "PkgName": "numpy",
+          "InstalledVersion": "1.16.0",
+          "FixedVersion": "1.21",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "NumPy Buffer Overflow (Disputed)",
+          "Description": "A Buffer Overflow vulnerability exists in NumPy 1.9.x in the PyArray_NewFromDescr_int function of ctors.c when specifying arrays of large dimensions (over 32) from Python code, which could let a malicious user cause a Denial of Service. NOTE: The vendor does not agree this is a vulneraility; In (very limited) circumstances a user may be able provoke the buffer overflow, the user is most likely already privileged to at least provoke denial of service by exhausting memory. Triggering this further ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-33430",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-12-17T18:36:51.000Z",
+          "LastModifiedDate": "2024-08-03T23:50:42.972Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2019-6446",
+          "PkgName": "numpy",
+          "InstalledVersion": "1.16.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "CRITICAL",
+          "Title": "Numpy Deserialization of Untrusted Data",
+          "Description": "An issue was discovered in NumPy before 1.16.3. It uses the pickle Python module unsafely, which allows remote attackers to execute arbitrary code via a crafted serialized object, as demonstrated by a numpy.load call. NOTE: third parties dispute this issue because it is a behavior that might have legitimate applications in (for example) loading serialized Python object arrays from trusted and authenticated sources.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-6446",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2019-01-16T05:00:00.000Z",
+          "LastModifiedDate": "2025-07-21T22:10:51.613Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-41496",
+          "PkgName": "numpy",
+          "InstalledVersion": "1.16.0",
+          "FixedVersion": "1.19",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Buffer Copy without Checking Size of Input in NumPy",
+          "Description": "Buffer overflow in the array_from_pyobj function of fortranobject.c in NumPy < 1.19, which allows attackers to conduct a Denial of Service attacks by carefully constructing an array with negative values. NOTE: The vendor does not agree this is a vulnerability; the negative dimensions can only be created by an already privileged user (or internally)",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-41496",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2021-12-17T19:56:35.000Z",
+          "LastModifiedDate": "2024-08-04T03:15:28.678Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-34141",
+          "PkgName": "numpy",
+          "InstalledVersion": "1.16.0",
+          "FixedVersion": "1.22",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Incorrect Comparison in NumPy",
+          "Description": "An incomplete string comparison in the numpy.core component in NumPy before 1.22.0 allows attackers to trigger slightly incorrect copying by constructing specific string objects. NOTE: the vendor states that this reported code behavior is \"completely harmless.\"",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-34141",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-12-17T18:43:17.000Z",
+          "LastModifiedDate": "2024-08-04T00:05:52.187Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2019-38",
+          "PkgName": "numpy",
+          "InstalledVersion": "1.16.0",
+          "FixedVersion": "1.16.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "numpy@1.16.0",
+          "Name": "numpy",
+          "Version": "1.16.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 6,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 1,
+      "HIGH": 1,
+      "MEDIUM": 3,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

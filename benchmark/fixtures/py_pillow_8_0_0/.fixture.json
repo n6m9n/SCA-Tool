@@ -1,0 +1,7 @@
+{
+  "label": "py_pillow_8_0_0",
+  "name": "pillow",
+  "version": "8.0.0",
+  "ecosystem": "python",
+  "clean": false
+}

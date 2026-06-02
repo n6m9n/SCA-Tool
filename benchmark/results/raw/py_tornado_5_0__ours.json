@@ -1,0 +1,220 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:53:32.688518+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_tornado_5_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "GHSA-753j-mpmx-qq6g",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.4.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling') in tornado",
+          "Description": "Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling') in tornado",
+          "PrimaryURL": "https://github.com/advisories/GHSA-753j-mpmx-qq6g",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-78cv-mqj4-43f7",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.5.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Tornado has incomplete validation of cookie attributes",
+          "Description": "Tornado has incomplete validation of cookie attributes",
+          "PrimaryURL": "https://github.com/advisories/GHSA-78cv-mqj4-43f7",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.4
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-47287",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Tornado vulnerable to excessive logging caused by malformed multipart form data",
+          "Description": "Tornado vulnerable to excessive logging caused by malformed multipart form data",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-47287",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2025-05-15T21:17:55.188Z",
+          "LastModifiedDate": "2025-05-29T06:04:05.899Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-52804",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.4.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Tornado has an HTTP cookie parsing DoS vulnerability",
+          "Description": "Tornado is a Python web framework and asynchronous networking library. The algorithm used for parsing HTTP cookies in Tornado versions prior to 6.4.2 sometimes has quadratic complexity, leading to excessive CPU consumption when parsing maliciously-crafted cookie headers. This parsing occurs in the event loop thread and may block the processing of other requests. Version 6.4.2 fixes the issue.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-52804",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-11-22T15:43:38.572Z",
+          "LastModifiedDate": "2025-11-03T22:28:40.235Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-35536",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.5.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Tornado has cookie attribute injection via ",
+          "Description": "Tornado has cookie attribute injection via .RequestHandler.set_cookie",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-35536",
+          "CweIDs": [
+            "CWE-159"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2026-04-03T02:25:57.427Z",
+          "LastModifiedDate": "2026-04-03T13:12:16.105Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-28370",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.3.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Open redirect in Tornado",
+          "Description": "Open redirect vulnerability in Tornado versions 6.3.1 and earlier allows a remote unauthenticated attacker to redirect a user to an arbitrary web site and conduct a phishing attack by having user access a specially crafted URL.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-28370",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2023-05-25T00:00:00.000Z",
+          "LastModifiedDate": "2025-11-03T21:47:34.583Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-31958",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.5.5",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Tornado is vulnerable to DoS due to too many multipart parts",
+          "Description": "Tornado is vulnerable to DoS due to too many multipart parts",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-31958",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-03-11T19:27:23.380Z",
+          "LastModifiedDate": "2026-04-01T14:32:33.146Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-qppv-j76h-2rpx",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.3.3",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Tornado vulnerable to HTTP request smuggling via improper parsing of `Content-Length` fields and chunk lengths",
+          "Description": "Tornado vulnerable to HTTP request smuggling via improper parsing of `Content-Length` fields and chunk lengths",
+          "PrimaryURL": "https://github.com/advisories/GHSA-qppv-j76h-2rpx",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-w235-7p84-xx57",
+          "PkgName": "tornado",
+          "InstalledVersion": "5.0",
+          "FixedVersion": "6.4.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Tornado has a CRLF injection in CurlAsyncHTTPClient headers",
+          "Description": "Tornado has a CRLF injection in CurlAsyncHTTPClient headers",
+          "PrimaryURL": "https://github.com/advisories/GHSA-w235-7p84-xx57",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "tornado@5.0",
+          "Name": "tornado",
+          "Version": "5.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 9,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 4,
+      "MEDIUM": 4,
+      "LOW": 0,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

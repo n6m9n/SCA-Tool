@@ -1,0 +1,7 @@
+{
+  "name": "js_semver_5_6_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "semver": "5.6.0"
+  }
+}

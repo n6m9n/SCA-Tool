@@ -1,0 +1,7 @@
+{
+  "name": "js_y18n_4_0_0",
+  "version": "1.0.0",
+  "dependencies": {
+    "y18n": "4.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "label": "py_pip_19_0_0",
+  "name": "pip",
+  "version": "19.0",
+  "ecosystem": "python",
+  "clean": false
+}

@@ -1,0 +1,7 @@
+{
+  "label": "py_lxml_4_5_0",
+  "name": "lxml",
+  "version": "4.5.0",
+  "ecosystem": "python",
+  "clean": false
+}

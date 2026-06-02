@@ -1,0 +1,4032 @@
+{
+  "py_pillow_8_0_0": {
+    "name": "pillow",
+    "version": "8.0.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2020-35653",
+      "CVE-2020-35654",
+      "CVE-2020-35655",
+      "CVE-2021-23437",
+      "CVE-2021-25287",
+      "CVE-2021-25288",
+      "CVE-2021-25289",
+      "CVE-2021-25290",
+      "CVE-2021-25291",
+      "CVE-2021-25292",
+      "CVE-2021-25293",
+      "CVE-2021-27921",
+      "CVE-2021-27922",
+      "CVE-2021-27923",
+      "CVE-2021-28675",
+      "CVE-2021-28676",
+      "CVE-2021-28677",
+      "CVE-2021-28678",
+      "CVE-2021-34552",
+      "CVE-2022-22815",
+      "CVE-2022-22816",
+      "CVE-2022-22817",
+      "CVE-2022-24303",
+      "CVE-2022-45198",
+      "CVE-2023-44271",
+      "CVE-2023-4863",
+      "CVE-2023-50447",
+      "CVE-2024-28219",
+      "CVE-2026-42308",
+      "CVE-2026-42310"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-3f63-hfp8-52jq",
+        "canonical": "CVE-2023-50447",
+        "summary": "Arbitrary Code Execution in Pillow",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-3wvg-mj6g-m9cv",
+        "canonical": "CVE-2021-27922",
+        "summary": "Pillow Uncontrolled Resource Consumption",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-44wm-f244-xhp3",
+        "canonical": "CVE-2024-28219",
+        "summary": "Pillow buffer overflow vulnerability",
+        "severity": "MEDIUM",
+        "cvss_score": 6.7
+      },
+      {
+        "id": "GHSA-4fx9-vc88-q2xc",
+        "canonical": "GHSA-4fx9-vc88-q2xc",
+        "summary": "Infinite loop in Pillow",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-56pw-mpj4-fxww",
+        "canonical": "GHSA-56pw-mpj4-fxww",
+        "summary": "Duplicate Advisory: Bundled libwebp in Pillow vulnerable",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-57h3-9rgr-c24m",
+        "canonical": "CVE-2021-25289",
+        "summary": "Out of bounds write in Pillow",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-7534-mm45-c74v",
+        "canonical": "CVE-2021-34552",
+        "summary": "Buffer Overflow in Pillow",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-77gc-v2xv-rvvh",
+        "canonical": "CVE-2021-25287",
+        "summary": "Out-of-bounds Read in Pillow",
+        "severity": "CRITICAL",
+        "cvss_score": 9.1
+      },
+      {
+        "id": "GHSA-7r7m-5h27-29hp",
+        "canonical": "CVE-2021-28676",
+        "summary": "Potential infinite loop in Pillow",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-8ghj-p4vj-mr35",
+        "canonical": "CVE-2023-44271",
+        "summary": "Pillow Denial of Service vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-8vj2-vxx3-667w",
+        "canonical": "CVE-2022-22817",
+        "summary": "Arbitrary expression injection in Pillow",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-8xjq-8fcg-g5hw",
+        "canonical": "CVE-2021-25290",
+        "summary": "Out-of-bounds Write in Pillow",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-95q3-8gr9-gm8w",
+        "canonical": "CVE-2021-27923",
+        "summary": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-98vv-pw6r-q6q4",
+        "canonical": "CVE-2021-23437",
+        "summary": "Uncontrolled Resource Consumption in pillow",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-9hx2-hgq2-2g4f",
+        "canonical": "CVE-2021-25292",
+        "summary": "Regular Expression Denial of Service (ReDoS) in Pillow",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-9j59-75qj-795w",
+        "canonical": "CVE-2022-24303",
+        "summary": "Path traversal in Pillow",
+        "severity": "CRITICAL",
+        "cvss_score": 9.1
+      },
+      {
+        "id": "GHSA-f4w8-cv6p-x6r5",
+        "canonical": "CVE-2021-27921",
+        "summary": "Pillow Denial of Service by Uncontrolled Resource Consumption",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-f5g8-5qq7-938w",
+        "canonical": "CVE-2020-35653",
+        "summary": "Pillow Out-of-bounds Read",
+        "severity": "HIGH",
+        "cvss_score": 7.1
+      },
+      {
+        "id": "GHSA-g6rj-rv7j-xwp4",
+        "canonical": "CVE-2021-28675",
+        "summary": "Pillow denial of service",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-hf64-x4gq-p99h",
+        "canonical": "CVE-2020-35655",
+        "summary": "Pillow Out-of-bounds Read",
+        "severity": "MEDIUM",
+        "cvss_score": 5.4
+      },
+      {
+        "id": "GHSA-hjfx-8p6c-g7gx",
+        "canonical": "CVE-2021-28678",
+        "summary": "Insufficient Verification of Data Authenticity in Pillow",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-j7hp-h8jx-5ppr",
+        "canonical": "CVE-2023-4863",
+        "summary": "libwebp: OOB write in BuildHuffmanTable",
+        "severity": "HIGH",
+        "cvss_score": 8.8
+      },
+      {
+        "id": "GHSA-jgpv-4h4c-xhw3",
+        "canonical": "GHSA-jgpv-4h4c-xhw3",
+        "summary": "Uncontrolled Resource Consumption in pillow",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-m2vv-5vj5-2hm7",
+        "canonical": "CVE-2022-45198",
+        "summary": "Pillow vulnerable to Data Amplification attack.",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-mvg9-xffr-p774",
+        "canonical": "CVE-2021-25291",
+        "summary": "Out of bounds read in Pillow",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-p43w-g3c5-g5mq",
+        "canonical": "CVE-2021-25293",
+        "summary": "Out of bounds read in Pillow",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-pw3c-h7wp-cvhx",
+        "canonical": "CVE-2022-22815",
+        "summary": "Improper Initialization in Pillow",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-q5hq-fp76-qmrc",
+        "canonical": "CVE-2021-28677",
+        "summary": "Uncontrolled Resource Consumption in Pillow",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-r73j-pqj5-w3x7",
+        "canonical": "CVE-2026-42310",
+        "summary": "Pillow has a PDF Parsing Trailer Infinite Loop (DoS)",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-rwv7-3v45-hg29",
+        "canonical": "CVE-2021-25288",
+        "summary": "Pillow Out-of-bounds Read vulnerability",
+        "severity": "CRITICAL",
+        "cvss_score": 9.1
+      },
+      {
+        "id": "GHSA-vqcj-wrf2-7v73",
+        "canonical": "CVE-2020-35654",
+        "summary": "Pillow Out-of-bounds Write",
+        "severity": "HIGH",
+        "cvss_score": 8.8
+      },
+      {
+        "id": "GHSA-wjx4-4jcj-g98j",
+        "canonical": "CVE-2026-42308",
+        "summary": "Pillow has an integer overflow when processing fonts",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-xrcv-f9gm-v42c",
+        "canonical": "CVE-2022-22816",
+        "summary": "Out-of-bounds Read in Pillow",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "PYSEC-2023-175",
+        "canonical": "PYSEC-2023-175",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "py_requests_2_19_0": {
+    "name": "requests",
+    "version": "2.19.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2018-18074",
+      "CVE-2023-32681",
+      "CVE-2024-35195",
+      "CVE-2024-47081",
+      "CVE-2026-25645"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-9hjg-9r4m-mvj7",
+        "canonical": "CVE-2024-47081",
+        "summary": "Requests vulnerable to .netrc credentials leak via malicious URLs",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-9wx4-h78v-vm56",
+        "canonical": "CVE-2024-35195",
+        "summary": "Requests `Session` object does not verify requests after making first request with verify=False",
+        "severity": "MEDIUM",
+        "cvss_score": 5.6
+      },
+      {
+        "id": "GHSA-gc5v-m9x4-r6x2",
+        "canonical": "CVE-2026-25645",
+        "summary": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function",
+        "severity": "MEDIUM",
+        "cvss_score": 4.4
+      },
+      {
+        "id": "GHSA-j8r2-6x86-q33q",
+        "canonical": "CVE-2023-32681",
+        "summary": "Unintended leak of Proxy-Authorization header in requests",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-x84v-xcm2-53pg",
+        "canonical": "CVE-2018-18074",
+        "summary": "Insufficiently Protected Credentials in Requests",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "py_urllib3_1_25_0": {
+    "name": "urllib3",
+    "version": "1.25.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2020-26137",
+      "CVE-2021-33503",
+      "CVE-2023-43804",
+      "CVE-2023-45803",
+      "CVE-2024-37891",
+      "CVE-2025-50181",
+      "CVE-2025-66418",
+      "CVE-2025-66471",
+      "CVE-2026-21441",
+      "CVE-2026-44431"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-2xpw-w6gg-jr37",
+        "canonical": "CVE-2025-66471",
+        "summary": "urllib3 streaming API improperly handles highly compressed data",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-34jh-p97f-mpxf",
+        "canonical": "CVE-2024-37891",
+        "summary": "urllib3's Proxy-Authorization request header isn't stripped during cross-origin redirects",
+        "severity": "MEDIUM",
+        "cvss_score": 4.4
+      },
+      {
+        "id": "GHSA-38jv-5279-wg99",
+        "canonical": "CVE-2026-21441",
+        "summary": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API)",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-g4mx-q9vg-27p4",
+        "canonical": "CVE-2023-45803",
+        "summary": "urllib3's request body not stripped after redirect from 303 status changes request method to GET",
+        "severity": "MEDIUM",
+        "cvss_score": 4.2
+      },
+      {
+        "id": "GHSA-gm62-xv2j-4w53",
+        "canonical": "CVE-2025-66418",
+        "summary": "urllib3 allows an unbounded number of links in the decompression chain",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-pq67-6m6q-mj2v",
+        "canonical": "CVE-2025-50181",
+        "summary": "urllib3 redirects are not disabled when retries are disabled on PoolManager instantiation",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-qccp-gfcp-xxvc",
+        "canonical": "CVE-2026-44431",
+        "summary": "urllib3: Sensitive headers forwarded across origins in proxied low-level redirects",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-v845-jxx5-vc9f",
+        "canonical": "CVE-2023-43804",
+        "summary": "`Cookie` HTTP header isn't stripped on cross-origin redirects",
+        "severity": "MEDIUM",
+        "cvss_score": 5.9
+      },
+      {
+        "id": "GHSA-wqvq-5m8c-6g24",
+        "canonical": "CVE-2020-26137",
+        "summary": "CRLF injection in urllib3",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "PYSEC-2021-108",
+        "canonical": "CVE-2021-33503",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "py_django_2_2_0": {
+    "name": "django",
+    "version": "2.2.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2019-11358",
+      "CVE-2019-12308",
+      "CVE-2019-12781",
+      "CVE-2019-14232",
+      "CVE-2019-14233",
+      "CVE-2019-14234",
+      "CVE-2019-14235",
+      "CVE-2019-19118",
+      "CVE-2019-19844",
+      "CVE-2020-13254",
+      "CVE-2020-13596",
+      "CVE-2020-24583",
+      "CVE-2020-24584",
+      "CVE-2020-7471",
+      "CVE-2020-9402",
+      "CVE-2021-28658",
+      "CVE-2021-31542",
+      "CVE-2021-32052",
+      "CVE-2021-3281",
+      "CVE-2021-33203",
+      "CVE-2021-33571",
+      "CVE-2021-44420",
+      "CVE-2021-45115",
+      "CVE-2021-45116",
+      "CVE-2021-45452",
+      "CVE-2022-22818",
+      "CVE-2022-23833",
+      "CVE-2022-28346",
+      "CVE-2022-28347",
+      "CVE-2022-36359",
+      "CVE-2024-45231",
+      "CVE-2025-48432",
+      "CVE-2025-57833",
+      "CVE-2025-64458",
+      "CVE-2025-64459"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-2gwj-7jmv-h26r",
+        "canonical": "CVE-2022-28346",
+        "summary": "SQL Injection in Django",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-2m34-jcjv-45xf",
+        "canonical": "CVE-2020-13596",
+        "summary": "XSS in Django",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-3gh2-xw74-jmcw",
+        "canonical": "CVE-2020-9402",
+        "summary": "SQL injection in Django",
+        "severity": "HIGH",
+        "cvss_score": 8.8
+      },
+      {
+        "id": "GHSA-53qw-q765-4fww",
+        "canonical": "CVE-2021-45115",
+        "summary": "Denial-of-service in Django",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-68w8-qjq3-2gfm",
+        "canonical": "CVE-2021-33203",
+        "summary": "Path Traversal in Django",
+        "severity": "MEDIUM",
+        "cvss_score": 4.9
+      },
+      {
+        "id": "GHSA-6c3j-c64m-qhgq",
+        "canonical": "CVE-2019-11358",
+        "summary": "XSS in jQuery as used in Drupal, Backdrop CMS, and other products",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-6c7v-2f49-8h26",
+        "canonical": "CVE-2019-12781",
+        "summary": "Django Incorrect HTTP detection with reverse-proxy connecting via HTTPS",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-6cw3-g6wv-c2xv",
+        "canonical": "CVE-2022-23833",
+        "summary": "Infinite Loop in Django",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-6r97-cj55-9hrq",
+        "canonical": "CVE-2019-14234",
+        "summary": "SQL Injection in Django",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-6w2r-r2m5-xq5w",
+        "canonical": "CVE-2025-57833",
+        "summary": "Django is subject to SQL injection through its column aliases",
+        "severity": "HIGH",
+        "cvss_score": 7.1
+      },
+      {
+        "id": "GHSA-7rp2-fm2h-wchj",
+        "canonical": "CVE-2019-12308",
+        "summary": "Django Cross-site Scripting in AdminURLFieldWidget",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-7xr5-9hcq-chf9",
+        "canonical": "CVE-2025-48432",
+        "summary": "Django Improper Output Neutralization for Logs vulnerability",
+        "severity": "MEDIUM",
+        "cvss_score": 4.0
+      },
+      {
+        "id": "GHSA-8c5j-9r9f-c6w8",
+        "canonical": "CVE-2021-45116",
+        "summary": "Information disclosure in Django",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-8x94-hmjh-97hq",
+        "canonical": "CVE-2022-36359",
+        "summary": "Django vulnerable to Reflected File Download attack",
+        "severity": "HIGH",
+        "cvss_score": 8.8
+      },
+      {
+        "id": "GHSA-95rw-fx8r-36v6",
+        "canonical": "CVE-2022-22818",
+        "summary": "Cross-site Scripting in Django",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-c4qh-4vgv-qc6g",
+        "canonical": "CVE-2019-14232",
+        "summary": "Django Denial-of-service in django.utils.text.Truncator",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-fr28-569j-53c4",
+        "canonical": "CVE-2020-24584",
+        "summary": "Django Incorrect Default Permissions",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-frmv-pr5f-9mcr",
+        "canonical": "CVE-2025-64459",
+        "summary": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+        "severity": "CRITICAL",
+        "cvss_score": 9.1
+      },
+      {
+        "id": "GHSA-fvgf-6h6h-3322",
+        "canonical": "CVE-2021-3281",
+        "summary": "Django Directory Traversal via archive.extract",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-h5jv-4p7w-64jg",
+        "canonical": "CVE-2019-14233",
+        "summary": "Django Denial-of-service in strip_tags()",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-hmr4-m2h5-33qx",
+        "canonical": "CVE-2020-7471",
+        "summary": "SQL injection in Django",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-hvmf-r92r-27hr",
+        "canonical": "CVE-2019-19118",
+        "summary": "Django allows unintended model editing",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-jrh2-hc4r-7jwx",
+        "canonical": "CVE-2021-45452",
+        "summary": "Directory-traversal in Django",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-m6gj-h9gm-gw44",
+        "canonical": "CVE-2020-24583",
+        "summary": "Django Incorrect Default Permissions",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-p99v-5w3c-jqq9",
+        "canonical": "CVE-2021-33571",
+        "summary": "Django Access Control Bypass possibly leading to SSRF, RFI, and LFI attacks ",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-qm57-vhq3-3fwf",
+        "canonical": "CVE-2021-32052",
+        "summary": "Header injection possible in Django",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-qw25-v68c-qjf3",
+        "canonical": "CVE-2025-64458",
+        "summary": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-rrqc-c2jx-6jgv",
+        "canonical": "CVE-2024-45231",
+        "summary": "Django allows enumeration of user e-mail addresses",
+        "severity": "LOW",
+        "cvss_score": 3.7
+      },
+      {
+        "id": "GHSA-rxjp-mfm9-w4wr",
+        "canonical": "CVE-2021-31542",
+        "summary": "Path Traversal in Django",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-v6rh-hp5x-86rv",
+        "canonical": "CVE-2021-44420",
+        "summary": "Potential bypass of an upstream access control based on URL paths in Django",
+        "severity": "HIGH",
+        "cvss_score": 7.3
+      },
+      {
+        "id": "GHSA-v9qg-3j8p-r63v",
+        "canonical": "CVE-2019-14235",
+        "summary": "Uncontrolled Recursion in Django",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-vfq6-hq5r-27r6",
+        "canonical": "CVE-2019-19844",
+        "summary": "Django Potential account hijack via password reset form",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-w24h-v9qh-8gxj",
+        "canonical": "CVE-2022-28347",
+        "summary": "SQL Injection in Django",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-wpjr-j57x-wxfw",
+        "canonical": "CVE-2020-13254",
+        "summary": "Data leakage via cache key collision in Django",
+        "severity": "MEDIUM",
+        "cvss_score": 5.9
+      },
+      {
+        "id": "GHSA-xgxc-v2qg-chmh",
+        "canonical": "CVE-2021-28658",
+        "summary": "Directory Traversal in Django",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "PYSEC-2019-80",
+        "canonical": "PYSEC-2019-80",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2019-81",
+        "canonical": "PYSEC-2019-81",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2019-82",
+        "canonical": "PYSEC-2019-82",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2019-83",
+        "canonical": "PYSEC-2019-83",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2019-84",
+        "canonical": "PYSEC-2019-84",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2019-85",
+        "canonical": "PYSEC-2019-85",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2019-86",
+        "canonical": "PYSEC-2019-86",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2019-9",
+        "canonical": "PYSEC-2019-9",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "py_flask_0_12_0": {
+    "name": "flask",
+    "version": "0.12.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2018-1000656",
+      "CVE-2019-1010083",
+      "CVE-2023-30861",
+      "CVE-2026-27205"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-562c-5r94-xh97",
+        "canonical": "CVE-2018-1000656",
+        "summary": "Flask is vulnerable to Denial of Service via incorrect encoding of JSON data",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-5wv5-4vpf-pj6m",
+        "canonical": "CVE-2019-1010083",
+        "summary": "Pallets Project Flask is vulnerable to Denial of Service via Unexpected memory usage",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-68rp-wp8r-4726",
+        "canonical": "CVE-2026-27205",
+        "summary": "Flask session does not add `Vary: Cookie` header when accessed in some ways",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-m2qf-hxjv-5gpq",
+        "canonical": "CVE-2023-30861",
+        "summary": "Flask vulnerable to possible disclosure of permanent session cookie due to missing Vary: Cookie header",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "py_jinja2_2_10": {
+    "name": "jinja2",
+    "version": "2.10",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2019-10906",
+      "CVE-2020-28493",
+      "CVE-2024-22195",
+      "CVE-2024-34064",
+      "CVE-2024-56326",
+      "CVE-2025-27516"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-462w-v97r-4m45",
+        "canonical": "CVE-2019-10906",
+        "summary": "Jinja2 sandbox escape via string formatting",
+        "severity": "HIGH",
+        "cvss_score": 8.6
+      },
+      {
+        "id": "GHSA-cpwx-vrp4-4pq7",
+        "canonical": "CVE-2025-27516",
+        "summary": "Jinja2 vulnerable to sandbox breakout through attr filter selecting format method",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-g3rq-g295-4j3m",
+        "canonical": "CVE-2020-28493",
+        "summary": "Regular Expression Denial of Service (ReDoS) in Jinja2",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-h5c8-rqwp-cp95",
+        "canonical": "CVE-2024-22195",
+        "summary": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter",
+        "severity": "MEDIUM",
+        "cvss_score": 5.4
+      },
+      {
+        "id": "GHSA-h75v-3vvj-5mfj",
+        "canonical": "CVE-2024-34064",
+        "summary": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter",
+        "severity": "MEDIUM",
+        "cvss_score": 5.4
+      },
+      {
+        "id": "GHSA-q2x7-8rv6-6q7h",
+        "canonical": "CVE-2024-56326",
+        "summary": "Jinja has a sandbox breakout through indirect reference to format method",
+        "severity": "HIGH",
+        "cvss_score": 7.8
+      }
+    ]
+  },
+  "py_pyyaml_5_1": {
+    "name": "pyyaml",
+    "version": "5.1",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2019-20477",
+      "CVE-2020-14343",
+      "CVE-2020-1747"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-3pqx-4fqf-j49f",
+        "canonical": "CVE-2019-20477",
+        "summary": "Deserialization of Untrusted Data in PyYAML",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-6757-jp84-gxfx",
+        "canonical": "CVE-2020-1747",
+        "summary": "Improper Input Validation in PyYAML",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-8q59-q68h-6hv4",
+        "canonical": "CVE-2020-14343",
+        "summary": "Improper Input Validation in PyYAML",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "PYSEC-2020-195",
+        "canonical": "PYSEC-2020-195",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "py_lxml_4_5_0": {
+    "name": "lxml",
+    "version": "4.5.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2020-27783",
+      "CVE-2021-28957",
+      "CVE-2021-43818",
+      "CVE-2022-2309",
+      "CVE-2026-41066"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-55x5-fj6c-h6m8",
+        "canonical": "CVE-2021-43818",
+        "summary": "lxml's HTML Cleaner allows crafted and SVG embedded scripts to pass through",
+        "severity": "HIGH",
+        "cvss_score": 8.2
+      },
+      {
+        "id": "GHSA-jq4v-f5q6-mjqq",
+        "canonical": "CVE-2021-28957",
+        "summary": "lxml vulnerable to Cross-Site Scripting ",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-pgww-xf46-h92r",
+        "canonical": "CVE-2020-27783",
+        "summary": "lxml vulnerable to Cross-site Scripting",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-vfmq-68hx-4jfw",
+        "canonical": "CVE-2026-41066",
+        "summary": "lxml: Default configuration of iterparse() and ETCompatXMLParser() allows XXE to local files",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-wrxv-2j5q-m38w",
+        "canonical": "CVE-2022-2309",
+        "summary": "lxml NULL Pointer Dereference allows attackers to cause a denial of service",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      }
+    ]
+  },
+  "py_tornado_5_0": {
+    "name": "tornado",
+    "version": "5.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2023-28370",
+      "CVE-2024-52804",
+      "CVE-2025-47287",
+      "CVE-2026-31958",
+      "CVE-2026-35536"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-753j-mpmx-qq6g",
+        "canonical": "GHSA-753j-mpmx-qq6g",
+        "summary": "Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling') in tornado",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-78cv-mqj4-43f7",
+        "canonical": "GHSA-78cv-mqj4-43f7",
+        "summary": "Tornado has incomplete validation of cookie attributes",
+        "severity": "MEDIUM",
+        "cvss_score": 5.4
+      },
+      {
+        "id": "GHSA-7cx3-6m66-7c5m",
+        "canonical": "CVE-2025-47287",
+        "summary": "Tornado vulnerable to excessive logging caused by malformed multipart form data",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-8w49-h785-mj3c",
+        "canonical": "CVE-2024-52804",
+        "summary": "Tornado has an HTTP cookie parsing DoS vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-fqwm-6jpj-5wxc",
+        "canonical": "CVE-2026-35536",
+        "summary": "Tornado has cookie attribute injection via .RequestHandler.set_cookie",
+        "severity": "HIGH",
+        "cvss_score": 7.2
+      },
+      {
+        "id": "GHSA-hj3f-6gcp-jg8j",
+        "canonical": "CVE-2023-28370",
+        "summary": "Open redirect in Tornado",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-qjxf-f2mg-c6mc",
+        "canonical": "CVE-2026-31958",
+        "summary": "Tornado is vulnerable to DoS due to too many multipart parts",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-qppv-j76h-2rpx",
+        "canonical": "GHSA-qppv-j76h-2rpx",
+        "summary": "Tornado vulnerable to HTTP request smuggling via improper parsing of `Content-Length` fields and chunk lengths",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-w235-7p84-xx57",
+        "canonical": "GHSA-w235-7p84-xx57",
+        "summary": "Tornado has a CRLF injection in CurlAsyncHTTPClient headers",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      }
+    ]
+  },
+  "py_cryptography_2_7": {
+    "name": "cryptography",
+    "version": "2.7",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2020-25659",
+      "CVE-2023-0286",
+      "CVE-2023-23931",
+      "CVE-2023-50782",
+      "CVE-2024-0727",
+      "CVE-2026-26007",
+      "CVE-2026-34073"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-3ww4-gg4f-jr7f",
+        "canonical": "CVE-2023-50782",
+        "summary": "Python Cryptography package vulnerable to Bleichenbacher timing oracle attack",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-5cpq-8wj7-hf2v",
+        "canonical": "GHSA-5cpq-8wj7-hf2v",
+        "summary": "Vulnerable OpenSSL included in cryptography wheels",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-9v9h-cgj8-h64p",
+        "canonical": "CVE-2024-0727",
+        "summary": "Null pointer dereference in PKCS12 parsing",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-hggm-jpg3-v476",
+        "canonical": "CVE-2020-25659",
+        "summary": "RSA decryption vulnerable to Bleichenbacher timing vulnerability",
+        "severity": "MEDIUM",
+        "cvss_score": 5.9
+      },
+      {
+        "id": "GHSA-jm77-qphf-c4w8",
+        "canonical": "GHSA-jm77-qphf-c4w8",
+        "summary": "pyca/cryptography's wheels include vulnerable OpenSSL",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-m959-cc7f-wv43",
+        "canonical": "CVE-2026-34073",
+        "summary": "cryptography has incomplete DNS name constraint enforcement on peer names",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-r6ph-v2qm-q3c2",
+        "canonical": "CVE-2026-26007",
+        "summary": "cryptography Vulnerable to a Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-v8gr-m533-ghj9",
+        "canonical": "GHSA-v8gr-m533-ghj9",
+        "summary": "Vulnerable OpenSSL included in cryptography wheels",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-w7pp-m8wf-vj6r",
+        "canonical": "CVE-2023-23931",
+        "summary": "Cipher.update_into can corrupt memory if passed an immutable python object as the outbuf",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-x4qr-2fvf-3mr5",
+        "canonical": "CVE-2023-0286",
+        "summary": "Vulnerable OpenSSL included in cryptography wheels",
+        "severity": "HIGH",
+        "cvss_score": 7.4
+      }
+    ]
+  },
+  "py_paramiko_2_4_0": {
+    "name": "paramiko",
+    "version": "2.4.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2018-1000805",
+      "CVE-2018-7750",
+      "CVE-2022-24302",
+      "CVE-2026-44405"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-232r-66cg-79px",
+        "canonical": "CVE-2018-7750",
+        "summary": "Paramiko not properly checking authentication before processing other requests",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-f2j6-wrhh-v25m",
+        "canonical": "CVE-2018-1000805",
+        "summary": "Paramiko Authentication Bypass vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 8.8
+      },
+      {
+        "id": "GHSA-r374-rxx8-8654",
+        "canonical": "CVE-2026-44405",
+        "summary": "Paramiko rsakey.py allows the SHA-1 algorithm",
+        "severity": "LOW",
+        "cvss_score": 3.4
+      },
+      {
+        "id": "PYSEC-2022-166",
+        "canonical": "CVE-2022-24302",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "py_twisted_19_7_0": {
+    "name": "twisted",
+    "version": "19.7.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2020-10108",
+      "CVE-2020-10109",
+      "CVE-2022-21712",
+      "CVE-2022-24801",
+      "CVE-2022-39348",
+      "CVE-2023-46137",
+      "CVE-2024-41671",
+      "CVE-2024-41810",
+      "CVE-2026-42304"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-32gv-6cf3-wcmq",
+        "canonical": "GHSA-32gv-6cf3-wcmq",
+        "summary": "HTTP/2 DoS Attacks: Ping, Reset, and Settings Floods",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-8r99-h8j2-rw64",
+        "canonical": "GHSA-8r99-h8j2-rw64",
+        "summary": "Twisted vulnerable to HTTP Request Smuggling Attacks",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-92x2-jw7w-xvvx",
+        "canonical": "CVE-2022-21712",
+        "summary": "Cookie and header exposure in twisted",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-c2jg-hw38-jrqq",
+        "canonical": "CVE-2022-24801",
+        "summary": "Inconsistent Interpretation of HTTP Requests in twisted.web",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-c8m8-j448-xjx7",
+        "canonical": "CVE-2024-41671",
+        "summary": "twisted.web has disordered HTTP pipeline response",
+        "severity": "HIGH",
+        "cvss_score": 8.3
+      },
+      {
+        "id": "GHSA-cf56-g6w6-pqq2",
+        "canonical": "CVE-2024-41810",
+        "summary": "Twisted vulnerable to HTML injection in HTTP redirect body",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-grgv-6hw6-v9g4",
+        "canonical": "CVE-2026-42304",
+        "summary": "Twisted has a Denial of Service (DoS) in twisted.names via Crafted DNS Compression Pointer Chains",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-h96w-mmrf-2h6v",
+        "canonical": "CVE-2020-10108",
+        "summary": "Improper Input Validation in Twisted",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-p5xh-vx83-mxcj",
+        "canonical": "CVE-2020-10109",
+        "summary": "HTTP Request Smuggling in Twisted",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-vg46-2rrj-3647",
+        "canonical": "CVE-2022-39348",
+        "summary": "Twisted vulnerable to NameVirtualHost Host header injection",
+        "severity": "MEDIUM",
+        "cvss_score": 5.4
+      },
+      {
+        "id": "GHSA-xc8x-vp79-p3wm",
+        "canonical": "CVE-2023-46137",
+        "summary": "twisted.web has disordered HTTP pipeline response",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      }
+    ]
+  },
+  "py_celery_4_3_0": {
+    "name": "celery",
+    "version": "4.3.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2021-23727"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-q4xr-rc97-m4xx",
+        "canonical": "CVE-2021-23727",
+        "summary": "OS Command Injection in celery",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "py_fastapi_0_65_0": {
+    "name": "fastapi",
+    "version": "0.65.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2021-32677",
+      "CVE-2024-24762"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-8h2j-cgx8-6xv7",
+        "canonical": "CVE-2021-32677",
+        "summary": "Cross-Site Request Forgery (CSRF) in FastAPI",
+        "severity": "HIGH",
+        "cvss_score": 8.2
+      },
+      {
+        "id": "GHSA-qf9m-vfgh-m389",
+        "canonical": "CVE-2024-24762",
+        "summary": "Duplicate Advisory: FastAPI Content-Type Header ReDoS",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "py_ansible_2_9_0": {
+    "name": "ansible",
+    "version": "2.9.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2019-14864",
+      "CVE-2019-14904",
+      "CVE-2019-14905",
+      "CVE-2020-10684",
+      "CVE-2020-10685",
+      "CVE-2020-10691",
+      "CVE-2020-10729",
+      "CVE-2020-10744",
+      "CVE-2020-14330",
+      "CVE-2020-14332",
+      "CVE-2020-14365",
+      "CVE-2020-1733",
+      "CVE-2020-1734",
+      "CVE-2020-1735",
+      "CVE-2020-1736",
+      "CVE-2020-1737",
+      "CVE-2020-1738",
+      "CVE-2020-1739",
+      "CVE-2020-1740",
+      "CVE-2020-1746",
+      "CVE-2020-1753",
+      "CVE-2020-25635",
+      "CVE-2021-20178",
+      "CVE-2021-20180",
+      "CVE-2021-20191",
+      "CVE-2021-20228",
+      "CVE-2021-3533",
+      "CVE-2021-3583",
+      "CVE-2021-3620",
+      "CVE-2022-3697",
+      "CVE-2023-5115",
+      "CVE-2025-14010"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-2pfh-q76x-gwvm",
+        "canonical": "CVE-2021-3583",
+        "summary": "Improper Input Validation and Command Injection in Ansible",
+        "severity": "HIGH",
+        "cvss_score": 7.1
+      },
+      {
+        "id": "GHSA-3c67-gc48-983w",
+        "canonical": "CVE-2020-10691",
+        "summary": "Path Traversal in Ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.2
+      },
+      {
+        "id": "GHSA-3m93-m4q6-mc6v",
+        "canonical": "CVE-2019-14864",
+        "summary": "Inclusion of Sensitive Information in Log Files and Improper Output Neutralization for Logs in Ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-4r65-35qq-ch8j",
+        "canonical": "CVE-2021-3620",
+        "summary": "Ansible discloses sensitive information in traceback error message",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-5rrg-rr89-x9mv",
+        "canonical": "CVE-2021-20228",
+        "summary": "Ansible Exposes Sensitive Information",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-77g3-3j5w-64w4",
+        "canonical": "CVE-2020-10685",
+        "summary": "Exposure of Resource to Wrong Sphere and Insecure Temporary File in Ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-785x-qw4v-6872",
+        "canonical": "CVE-2020-14330",
+        "summary": "Improper Output Neutralization and Improper Encoding or Escaping of Output for Logs in ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-86hp-cj9j-33vv",
+        "canonical": "CVE-2020-1753",
+        "summary": "Insertion of Sensitive Information into Log File, Invocation of Process Using Visible Sensitive Information, and \tExposure of Sensitive Information to an Unauth",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-893h-35v4-mxqx",
+        "canonical": "CVE-2020-1737",
+        "summary": "Path Traversal in Ansible",
+        "severity": "HIGH",
+        "cvss_score": 7.8
+      },
+      {
+        "id": "GHSA-8f4m-hccc-8qph",
+        "canonical": "CVE-2021-20191",
+        "summary": "Insertion of Sensitive Information into Log File in ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-8ggh-xwr9-3373",
+        "canonical": "CVE-2025-14010",
+        "summary": "Ansible Community General Collection is vulnerable to exposure of sensitive information",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-923p-fr2c-g5m2",
+        "canonical": "CVE-2020-1739",
+        "summary": "Exposure of Sensitive Information to an Unauthorized Actor in Ansible",
+        "severity": "LOW",
+        "cvss_score": 3.9
+      },
+      {
+        "id": "GHSA-cpx3-93w7-457x",
+        "canonical": "CVE-2022-3697",
+        "summary": "Ansible leaks password to logs",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-f556-49jc-4rvc",
+        "canonical": "CVE-2020-25635",
+        "summary": "Ansible does not collect garbage after playbook run",
+        "severity": "MEDIUM",
+        "cvss_score": 5.0
+      },
+      {
+        "id": "GHSA-f85h-23mf-2fwh",
+        "canonical": "CVE-2020-1738",
+        "summary": "Argument Injection in Ansible",
+        "severity": "LOW",
+        "cvss_score": 3.9
+      },
+      {
+        "id": "GHSA-fh5v-5f35-2rv2",
+        "canonical": "CVE-2021-20180",
+        "summary": "Insertion of Sensitive Information into Log File in ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-frxj-5j27-f8rf",
+        "canonical": "CVE-2019-14905",
+        "summary": "Externally Controlled Reference to a Resource in Another Sphere, Improper Input Validation, and External Control of File Name or Path in Ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.6
+      },
+      {
+        "id": "GHSA-g4mq-6fp5-qwcf",
+        "canonical": "CVE-2020-1733",
+        "summary": "Ansible vulnerable to Exposure of Resource to Wrong Sphere and Insecure Temporary File",
+        "severity": "MEDIUM",
+        "cvss_score": 5.0
+      },
+      {
+        "id": "GHSA-gfr2-qpxh-qj9m",
+        "canonical": "CVE-2020-1735",
+        "summary": "Path Traversal in Ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 4.6
+      },
+      {
+        "id": "GHSA-gwr8-5j83-483c",
+        "canonical": "CVE-2019-14904",
+        "summary": "OS Command Injection and Improper Input Validation in ansible",
+        "severity": "HIGH",
+        "cvss_score": 7.3
+      },
+      {
+        "id": "GHSA-h39q-95q5-9jfp",
+        "canonical": "CVE-2020-1734",
+        "summary": "OS Command Injection in ansible",
+        "severity": "HIGH",
+        "cvss_score": 7.4
+      },
+      {
+        "id": "GHSA-j2h6-73x8-22c4",
+        "canonical": "CVE-2020-1746",
+        "summary": "Exposure of Sensitive Information to an Unauthorized Actor in ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.0
+      },
+      {
+        "id": "GHSA-j667-c2hm-f2wp",
+        "canonical": "CVE-2020-14332",
+        "summary": "Insertion of Sensitive Information into Log File and Improper Output Neutralization for Logs in ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-jpvw-p8pr-9g2x",
+        "canonical": "CVE-2023-5115",
+        "summary": "Ansible symlink attack vulnerability",
+        "severity": "MEDIUM",
+        "cvss_score": 6.3
+      },
+      {
+        "id": "GHSA-m429-fhmv-c6q2",
+        "canonical": "CVE-2020-14365",
+        "summary": "Improper Verification of Cryptographic Signature in ansible",
+        "severity": "HIGH",
+        "cvss_score": 7.1
+      },
+      {
+        "id": "GHSA-p62g-jhg6-v3rq",
+        "canonical": "CVE-2020-10684",
+        "summary": "Code Injection, Race Condition, and Execution with Unnecessary Privileges in Ansible",
+        "severity": "HIGH",
+        "cvss_score": 7.1
+      },
+      {
+        "id": "GHSA-r6h7-5pq2-j77h",
+        "canonical": "CVE-2020-10729",
+        "summary": "Insufficiently random values in Ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.0
+      },
+      {
+        "id": "GHSA-vcg8-98q8-g7mj",
+        "canonical": "CVE-2020-1740",
+        "summary": "Exposure of Sensitive Information to an Unauthorized Actor and Insecure Temporary File in Ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 4.7
+      },
+      {
+        "id": "GHSA-vp9j-rghq-8jhh",
+        "canonical": "CVE-2020-10744",
+        "summary": "Exposure of Resource to Wrong Sphere and Insecure Temporary File in Ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.0
+      },
+      {
+        "id": "GHSA-wv5p-gmmv-wh9v",
+        "canonical": "CVE-2021-20178",
+        "summary": "Insertion of Sensitive Information into Log File in ansible",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-x7jh-595q-wq82",
+        "canonical": "CVE-2020-1736",
+        "summary": "Incorrect Permission Assignment for Critical Resource in Ansible",
+        "severity": "LOW",
+        "cvss_score": 3.3
+      },
+      {
+        "id": "PYSEC-2020-179",
+        "canonical": "PYSEC-2020-179",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2020-180",
+        "canonical": "PYSEC-2020-180",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2020-221",
+        "canonical": "PYSEC-2020-221",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2021-125",
+        "canonical": "PYSEC-2021-125",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2021-126",
+        "canonical": "CVE-2021-3533",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "py_numpy_1_16_0": {
+    "name": "numpy",
+    "version": "1.16.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2019-6446",
+      "CVE-2021-33430",
+      "CVE-2021-34141",
+      "CVE-2021-41495",
+      "CVE-2021-41496"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-5545-2q6w-2gh6",
+        "canonical": "CVE-2021-41495",
+        "summary": "NumPy NULL Pointer Dereference",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-6p56-wp2h-9hxr",
+        "canonical": "CVE-2021-33430",
+        "summary": "NumPy Buffer Overflow (Disputed)",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-9fq2-x9r6-wfmf",
+        "canonical": "CVE-2019-6446",
+        "summary": "Numpy Deserialization of Untrusted Data",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-f7c7-j99h-c22f",
+        "canonical": "CVE-2021-41496",
+        "summary": "Buffer Copy without Checking Size of Input in NumPy",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-fpfv-jqm9-f5jm",
+        "canonical": "CVE-2021-34141",
+        "summary": "Incorrect Comparison in NumPy",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "PYSEC-2019-38",
+        "canonical": "PYSEC-2019-38",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "py_sqlalchemy_1_3_0": {
+    "name": "sqlalchemy",
+    "version": "1.3.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [],
+    "advisories": []
+  },
+  "py_werkzeug_1_0_0": {
+    "name": "werkzeug",
+    "version": "1.0.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2022-29361",
+      "CVE-2023-23934",
+      "CVE-2023-25577",
+      "CVE-2023-46136",
+      "CVE-2024-34069",
+      "CVE-2024-49766",
+      "CVE-2025-66221",
+      "CVE-2026-21860",
+      "CVE-2026-27199"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-29vq-49wr-vm6x",
+        "canonical": "CVE-2026-27199",
+        "summary": " Werkzeug safe_join() allows Windows special device names",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-2g68-c3qc-8985",
+        "canonical": "CVE-2024-34069",
+        "summary": "Werkzeug debugger vulnerable to remote execution when interacting with attacker controlled domain",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-87hc-h4r5-73f7",
+        "canonical": "CVE-2026-21860",
+        "summary": " Werkzeug safe_join() allows Windows special device names with compound extensions",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-f9vj-2wh5-fj8j",
+        "canonical": "CVE-2024-49766",
+        "summary": "Werkzeug safe_join not safe on Windows",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-hgf8-39gv-g3f2",
+        "canonical": "CVE-2025-66221",
+        "summary": "Werkzeug safe_join() allows Windows special device names",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-px8h-6qxv-m22q",
+        "canonical": "CVE-2023-23934",
+        "summary": "Incorrect parsing of nameless cookies leads to __Host- cookies bypass",
+        "severity": "LOW",
+        "cvss_score": 2.6
+      },
+      {
+        "id": "GHSA-xg9f-g7g7-2323",
+        "canonical": "CVE-2023-25577",
+        "summary": "High resource usage when parsing multipart form data with many fields",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "PYSEC-2022-203",
+        "canonical": "CVE-2022-29361",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "PYSEC-2023-221",
+        "canonical": "CVE-2023-46136",
+        "summary": "",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "py_gunicorn_19_9_0": {
+    "name": "gunicorn",
+    "version": "19.9.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2024-1135",
+      "CVE-2024-6827"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-hc5x-x2vx-497g",
+        "canonical": "CVE-2024-6827",
+        "summary": "Gunicorn HTTP Request/Response Smuggling vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-w3h3-4rj7-4ph4",
+        "canonical": "CVE-2024-1135",
+        "summary": "Request smuggling leading to endpoint restriction bypass in Gunicorn",
+        "severity": "HIGH",
+        "cvss_score": 8.2
+      }
+    ]
+  },
+  "py_pymongo_3_7_0": {
+    "name": "pymongo",
+    "version": "3.7.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2024-5629"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-cr6f-gf5w-vhrc",
+        "canonical": "GHSA-cr6f-gf5w-vhrc",
+        "summary": "PyMongo Out-of-bounds Read in the bson module ",
+        "severity": "MEDIUM",
+        "cvss_score": 5.2
+      },
+      {
+        "id": "GHSA-m87m-mmvp-v9qm",
+        "canonical": "CVE-2024-5629",
+        "summary": "PyMongo Out-of-bounds Read in the bson module ",
+        "severity": "MEDIUM",
+        "cvss_score": 4.7
+      }
+    ]
+  },
+  "py_scrapy_1_6_0": {
+    "name": "scrapy",
+    "version": "1.6.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2017-14158",
+      "CVE-2021-41125",
+      "CVE-2022-0577",
+      "CVE-2024-1892",
+      "CVE-2024-1968",
+      "CVE-2024-3572",
+      "CVE-2024-3574",
+      "CVE-2025-6176"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-23j4-mw76-5v7h",
+        "canonical": "GHSA-23j4-mw76-5v7h",
+        "summary": "Scrapy allows redirect following in protocols other than HTTP",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-2qfp-q593-8484",
+        "canonical": "CVE-2025-6176",
+        "summary": "Scrapy is vulnerable to a denial of service (DoS) attack due to flaws in brotli decompression implementation",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-4q82-j5c2-g2c5",
+        "canonical": "GHSA-4q82-j5c2-g2c5",
+        "summary": "Duplicate Advisory: Scrapy authorization header leakage on cross-domain redirect",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-4qqq-9vqf-3h3f",
+        "canonical": "CVE-2024-1968",
+        "summary": "Scrapy leaks the authorization header on same-domain but cross-origin redirects",
+        "severity": "MEDIUM",
+        "cvss_score": 5.9
+      },
+      {
+        "id": "GHSA-7c9g-vj9m-8pm6",
+        "canonical": "GHSA-7c9g-vj9m-8pm6",
+        "summary": "Duplicate Advisory: ReDos vulnerability of XMLFeedSpider",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-7j7m-v7m3-jqm7",
+        "canonical": "CVE-2024-3572",
+        "summary": "Scrapy decompression bomb vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-9x8m-2xpf-crp3",
+        "canonical": "GHSA-9x8m-2xpf-crp3",
+        "summary": "Scrapy before 2.6.2 and 1.8.3 vulnerable to one proxy sending credentials to another",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-cc65-xxvf-f7r9",
+        "canonical": "CVE-2024-1892",
+        "summary": "Scrapy vulnerable to ReDoS via XMLFeedSpider",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-cg34-w3fm-82h3",
+        "canonical": "GHSA-cg34-w3fm-82h3",
+        "summary": "Duplicate Advisory: Scrapy leaks the authorization header on same-domain but cross-origin redirects ",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-cjvr-mfj7-j4j8",
+        "canonical": "CVE-2022-0577",
+        "summary": "Incorrect Authorization and Exposure of Sensitive Information to an Unauthorized Actor in scrapy",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-cw9j-q3vf-hrrv",
+        "canonical": "CVE-2024-3574",
+        "summary": "Scrapy authorization header leakage on cross-domain redirect",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-cwxj-rr6w-m6w7",
+        "canonical": "GHSA-cwxj-rr6w-m6w7",
+        "summary": "Scrapy: Arbitrary Module Import via Referrer-Policy Header in RefererMiddleware",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-h7wm-ph43-c39p",
+        "canonical": "CVE-2017-14158",
+        "summary": "Scrapy denial of service vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-jm3v-qxmh-hxwv",
+        "canonical": "GHSA-jm3v-qxmh-hxwv",
+        "summary": "Scrapy's redirects ignoring scheme-specific proxy settings",
+        "severity": "MEDIUM",
+        "cvss_score": 4.3
+      },
+      {
+        "id": "GHSA-jwqp-28gf-p498",
+        "canonical": "CVE-2021-41125",
+        "summary": "Scrapy HTTP authentication credentials potentially leaked to target websites ",
+        "severity": "MEDIUM",
+        "cvss_score": 5.7
+      },
+      {
+        "id": "GHSA-mfjm-vh54-3f96",
+        "canonical": "GHSA-mfjm-vh54-3f96",
+        "summary": "Scrapy cookie-setting is not restricted based on the public suffix list",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-rmqv-7v3j-mr7p",
+        "canonical": "GHSA-rmqv-7v3j-mr7p",
+        "summary": "Duplicate Advisory: Scrapy decompression bomb vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "py_babel_2_7_0": {
+    "name": "babel",
+    "version": "2.7.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2021-42771"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-h4m5-qpfp-3mpv",
+        "canonical": "CVE-2021-42771",
+        "summary": "Directory Traversal in Babel",
+        "severity": "HIGH",
+        "cvss_score": 7.8
+      }
+    ]
+  },
+  "py_setuptools_39_0_0": {
+    "name": "setuptools",
+    "version": "39.0.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2022-40897",
+      "CVE-2024-6345",
+      "CVE-2025-47273"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-5rjg-fvgr-3xxf",
+        "canonical": "CVE-2025-47273",
+        "summary": "setuptools has a path traversal vulnerability in PackageIndex.download that leads to Arbitrary File Write",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-cx63-2mw6-8hw5",
+        "canonical": "CVE-2024-6345",
+        "summary": "setuptools vulnerable to Command Injection via package URL",
+        "severity": "HIGH",
+        "cvss_score": 8.8
+      },
+      {
+        "id": "GHSA-r9hx-vwmv-q579",
+        "canonical": "CVE-2022-40897",
+        "summary": "pypa/setuptools vulnerable to Regular Expression Denial of Service (ReDoS)",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "py_markupsafe_1_0": {
+    "name": "markupsafe",
+    "version": "1.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [],
+    "advisories": []
+  },
+  "py_bleach_3_1_0": {
+    "name": "bleach",
+    "version": "3.1.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2020-6802",
+      "CVE-2020-6816",
+      "CVE-2020-6817",
+      "CVE-2021-23980"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-m6xf-fq7q-8743",
+        "canonical": "CVE-2020-6816",
+        "summary": "Bleach vulnerable to mutation XSS via whitelisted math or svg and raw tag",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-q65m-pv3f-wr5r",
+        "canonical": "CVE-2020-6802",
+        "summary": "XSS in Bleach when noscript and raw tag whitelisted",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-vqhp-cxgc-6wmm",
+        "canonical": "CVE-2020-6817",
+        "summary": "regular expression denial-of-service (ReDoS) in Bleach",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-vv2x-vrpj-qqpq",
+        "canonical": "CVE-2021-23980",
+        "summary": "Cross-site scripting in Bleach",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      }
+    ]
+  },
+  "py_aiohttp_3_7_0": {
+    "name": "aiohttp",
+    "version": "3.7.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2021-21330",
+      "CVE-2023-37276",
+      "CVE-2023-47627",
+      "CVE-2023-47641",
+      "CVE-2023-49081",
+      "CVE-2023-49082",
+      "CVE-2024-23334",
+      "CVE-2024-23829",
+      "CVE-2024-27306",
+      "CVE-2024-30251",
+      "CVE-2024-52304",
+      "CVE-2025-53643",
+      "CVE-2025-69223",
+      "CVE-2025-69224",
+      "CVE-2025-69225",
+      "CVE-2025-69226",
+      "CVE-2025-69227",
+      "CVE-2025-69228",
+      "CVE-2025-69229",
+      "CVE-2025-69230",
+      "CVE-2026-22815",
+      "CVE-2026-34513",
+      "CVE-2026-34514",
+      "CVE-2026-34515",
+      "CVE-2026-34516",
+      "CVE-2026-34517",
+      "CVE-2026-34518",
+      "CVE-2026-34519",
+      "CVE-2026-34520",
+      "CVE-2026-34525"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-2vrm-gr82-f7m5",
+        "canonical": "CVE-2026-34514",
+        "summary": "AIOHTTP has CRLF injection through multipart part content type header construction",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-3wq7-rqq7-wx6j",
+        "canonical": "CVE-2026-34517",
+        "summary": "AIOHTTP has late size enforcement for non-file multipart fields causes memory DoS",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-45c4-8wx5-qw6w",
+        "canonical": "CVE-2023-37276",
+        "summary": "aiohttp.web.Application vulnerable to HTTP request smuggling via llhttp HTTP request parser",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-54jq-c3m8-4m76",
+        "canonical": "CVE-2025-69226",
+        "summary": "AIOHTTP vulnerable to brute-force leak of internal static \ufb01le path components",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-5h86-8mv2-jq9f",
+        "canonical": "CVE-2024-23334",
+        "summary": "aiohttp is vulnerable to directory traversal",
+        "severity": "MEDIUM",
+        "cvss_score": 5.9
+      },
+      {
+        "id": "GHSA-5m98-qgg9-wh84",
+        "canonical": "CVE-2024-30251",
+        "summary": "aiohttp vulnerable to Denial of Service when trying to parse malformed POST requests",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-63hf-3vf5-4wqf",
+        "canonical": "CVE-2026-34520",
+        "summary": "AIOHTTP's C parser (llhttp) accepts null bytes and control characters in response header values - header injection/security bypass",
+        "severity": "CRITICAL",
+        "cvss_score": 9.1
+      },
+      {
+        "id": "GHSA-69f9-5gxw-wvc2",
+        "canonical": "CVE-2025-69224",
+        "summary": "AIOHTTP's unicode processing of header values could cause parsing discrepancies",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-6jhg-hg63-jvvf",
+        "canonical": "CVE-2025-69228",
+        "summary": "AIOHTTP vulnerable to  denial of service through large payloads",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-6mq8-rvhq-8wgg",
+        "canonical": "CVE-2025-69223",
+        "summary": "AIOHTTP's HTTP Parser auto_decompress feature is vulnerable to zip bomb",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-7gpw-8wmc-pm8g",
+        "canonical": "CVE-2024-27306",
+        "summary": "aiohttp Cross-site Scripting vulnerability on index pages for static file handling",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-8495-4g3g-x7pr",
+        "canonical": "CVE-2024-52304",
+        "summary": "aiohttp allows request smuggling due to incorrect parsing of chunk extensions",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-8qpw-xqxj-h4r2",
+        "canonical": "CVE-2024-23829",
+        "summary": "aiohttp's HTTP parser (the python one, not llhttp) still overly lenient about separators",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-9548-qrrj-x5pj",
+        "canonical": "CVE-2025-53643",
+        "summary": " AIOHTTP is vulnerable to HTTP Request/Response Smuggling through incorrect parsing of chunked trailer sections",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-966j-vmvw-g2g9",
+        "canonical": "CVE-2026-34518",
+        "summary": "AIOHTTP leaks Cookie and Proxy-Authorization headers on cross-origin redirect",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-c427-h43c-vf67",
+        "canonical": "CVE-2026-34525",
+        "summary": "AIOHTTP accepts duplicate Host headers",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-fh55-r93g-j68g",
+        "canonical": "CVE-2025-69230",
+        "summary": "AIOHTTP Vulnerable to Cookie Parser Warning Storm",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-g84x-mcqj-x9qq",
+        "canonical": "CVE-2025-69229",
+        "summary": "AIOHTTP vulnerable to DoS through chunked messages",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-gfw2-4jvh-wgfg",
+        "canonical": "CVE-2023-47627",
+        "summary": "AIOHTTP has problems in HTTP parser (the python one, not llhttp)",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-hcc4-c3v8-rx92",
+        "canonical": "CVE-2026-34513",
+        "summary": "AIOHTTP Affected by Denial of Service (DoS) via Unbounded DNS Cache in TCPConnector",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-jj3x-wxrx-4x23",
+        "canonical": "CVE-2025-69227",
+        "summary": "AIOHTTP vulnerable to DoS when bypassing asserts",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-m5qp-6w8w-w647",
+        "canonical": "CVE-2026-34516",
+        "summary": "AIOHTTP has a Multipart Header Size Bypass",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-mqqc-3gqh-h2x8",
+        "canonical": "CVE-2025-69225",
+        "summary": "AIOHTTP has unicode match groups in regexes for ASCII protocol elements",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-mwh4-6h8g-pg8w",
+        "canonical": "CVE-2026-34519",
+        "summary": "AIOHTTP has HTTP response splitting via \\r in reason phrase",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-p998-jp59-783m",
+        "canonical": "CVE-2026-34515",
+        "summary": "AIOHTTP affected by UNC SSRF/NTLMv2 Credential Theft/Local File Read in static resource handler on Windows",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-pjjw-qhg8-p2p9",
+        "canonical": "GHSA-pjjw-qhg8-p2p9",
+        "summary": "aiohttp has vulnerable dependency that is vulnerable to request smuggling",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-q3qx-c6g2-7pw2",
+        "canonical": "CVE-2023-49081",
+        "summary": "aiohttp's ClientSession is vulnerable to CRLF injection via version",
+        "severity": "HIGH",
+        "cvss_score": 7.2
+      },
+      {
+        "id": "GHSA-qvrw-v9rv-5rjx",
+        "canonical": "CVE-2023-49082",
+        "summary": "aiohttp's ClientSession is vulnerable to CRLF injection via method",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-rwqr-c348-m5wr",
+        "canonical": "GHSA-rwqr-c348-m5wr",
+        "summary": "Withdrawn: Denial of Service in aiohttp",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "GHSA-v6wp-4m6f-gcjg",
+        "canonical": "CVE-2021-21330",
+        "summary": "`aiohttp` Open Redirect vulnerability (`normalize_path_middleware` middleware)",
+        "severity": "LOW",
+        "cvss_score": 3.1
+      },
+      {
+        "id": "GHSA-w2fm-2cpv-w7v5",
+        "canonical": "CVE-2026-22815",
+        "summary": "aiohttp allows unlimited trailer headers, leading to possible uncapped memory usage",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-xx9p-xxvh-7g8j",
+        "canonical": "CVE-2023-47641",
+        "summary": "Aiohttp has inconsistent interpretation of `Content-Length` vs. `Transfer-Encoding` differing in C and Python fallbacks",
+        "severity": "LOW",
+        "cvss_score": 3.4
+      },
+      {
+        "id": "PYSEC-2022-43059",
+        "canonical": "PYSEC-2022-43059",
+        "summary": "",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      }
+    ]
+  },
+  "py_pip_19_0_0": {
+    "name": "pip",
+    "version": "19.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2019-20916",
+      "CVE-2021-3572",
+      "CVE-2023-5752",
+      "CVE-2025-8869",
+      "CVE-2026-1703",
+      "CVE-2026-3219",
+      "CVE-2026-6357"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-4xh5-x5gv-qwph",
+        "canonical": "CVE-2025-8869",
+        "summary": "pip's fallback tar extraction doesn't check symbolic links point to extraction directory",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-58qw-9mgm-455v",
+        "canonical": "CVE-2026-3219",
+        "summary": "pip has an interpretation conflict due to handling both concatenated tar and ZIP files as ZIP files",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-5xp3-jfq3-5q8x",
+        "canonical": "CVE-2021-3572",
+        "summary": "Improper Input Validation in pip",
+        "severity": "MEDIUM",
+        "cvss_score": 5.7
+      },
+      {
+        "id": "GHSA-6vgw-5pg2-w6jp",
+        "canonical": "CVE-2026-1703",
+        "summary": "pip Path Traversal vulnerability",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-gpvv-69j7-gwj8",
+        "canonical": "CVE-2019-20916",
+        "summary": "Path Traversal in pip",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-jp4c-xjxw-mgf9",
+        "canonical": "CVE-2026-6357",
+        "summary": "pip Vulnerable to Inclusion of Functionality from Untrusted Control Sphere",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-mq26-g339-26xf",
+        "canonical": "CVE-2023-5752",
+        "summary": "Command Injection in pip when used with Mercurial",
+        "severity": "MEDIUM",
+        "cvss_score": 5.5
+      },
+      {
+        "id": "PYSEC-2020-192",
+        "canonical": "PYSEC-2020-192",
+        "summary": "",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "py_wheel_0_33_0": {
+    "name": "wheel",
+    "version": "0.33.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2022-40898"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-qwmp-2cf2-g9g6",
+        "canonical": "CVE-2022-40898",
+        "summary": "pypa/wheel vulnerable to Regular Expression denial of service (ReDoS)",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "py_dnspython_1_16_0": {
+    "name": "dnspython",
+    "version": "1.16.0",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2023-29483"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-3rq5-2g8h-59hc",
+        "canonical": "CVE-2023-29483",
+        "summary": "Potential DoS via the Tudoor mechanism in eventlet and dnspython",
+        "severity": "MEDIUM",
+        "cvss_score": 5.9
+      }
+    ]
+  },
+  "py_nltk_3_4_5": {
+    "name": "nltk",
+    "version": "3.4.5",
+    "ecosystem": "python",
+    "clean": false,
+    "cves": [
+      "CVE-2021-3828",
+      "CVE-2021-3842",
+      "CVE-2021-43854",
+      "CVE-2024-39705",
+      "CVE-2025-14009",
+      "CVE-2026-0846",
+      "CVE-2026-0847",
+      "CVE-2026-0848",
+      "CVE-2026-33230",
+      "CVE-2026-33231",
+      "CVE-2026-33236"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-2ww3-fxvq-293j",
+        "canonical": "CVE-2021-3828",
+        "summary": "NLTK Vulnerable to REDoS",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-469j-vmhf-r6v7",
+        "canonical": "CVE-2026-33236",
+        "summary": "NLTK has a Downloader Path Traversal Vulnerability (AFO) - Arbitrary File Overwrite",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-68j8-pq59-fqgm",
+        "canonical": "CVE-2026-0847",
+        "summary": "NLTK has a Path Traversal issue",
+        "severity": "HIGH",
+        "cvss_score": 8.6
+      },
+      {
+        "id": "GHSA-7p94-766c-hgjp",
+        "canonical": "CVE-2025-14009",
+        "summary": "NLTK has a Zip Slip Vulnerability",
+        "severity": "CRITICAL",
+        "cvss_score": 10.0
+      },
+      {
+        "id": "GHSA-cgvx-9447-vcch",
+        "canonical": "CVE-2024-39705",
+        "summary": "ntlk unsafe deserialization vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-f8m6-h2c7-8h9x",
+        "canonical": "CVE-2021-43854",
+        "summary": "Inefficient Regular Expression Complexity in nltk (word_tokenize, sent_tokenize)",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-gfwx-w7gr-fvh7",
+        "canonical": "CVE-2026-33230",
+        "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in nltk",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-h8wq-7xc4-p3qx",
+        "canonical": "CVE-2026-0846",
+        "summary": "NLTK has Arbitrary File Read via Absolute Path Input in nltk.util.filestring()",
+        "severity": "HIGH",
+        "cvss_score": 8.6
+      },
+      {
+        "id": "GHSA-jm6w-m3j8-898g",
+        "canonical": "CVE-2026-33231",
+        "summary": "Unauthenticated remote shutdown in nltk.app.wordnet_app",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-rf74-v2fm-23pw",
+        "canonical": "GHSA-rf74-v2fm-23pw",
+        "summary": "Natural Language Toolkit (NLTK) has unbounded recursion in JSONTaggedDecoder.decode_obj() may cause DoS",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-rqjh-jp2r-59cj",
+        "canonical": "CVE-2021-3842",
+        "summary": "NLTK Vulnerable to REDoS",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "PYSEC-2026-99",
+        "canonical": "CVE-2026-0848",
+        "summary": "",
+        "severity": "CRITICAL",
+        "cvss_score": 10.0
+      }
+    ]
+  },
+  "py_requests_2_32_5_clean": {
+    "name": "requests",
+    "version": "2.32.5",
+    "ecosystem": "python",
+    "clean": true,
+    "cves": [
+      "CVE-2026-25645"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-gc5v-m9x4-r6x2",
+        "canonical": "CVE-2026-25645",
+        "summary": "Requests has Insecure Temp File Reuse in its extract_zipped_paths() utility function",
+        "severity": "MEDIUM",
+        "cvss_score": 4.4
+      }
+    ]
+  },
+  "py_cryptography_42_clean": {
+    "name": "cryptography",
+    "version": "42.0.5",
+    "ecosystem": "python",
+    "clean": true,
+    "cves": [
+      "CVE-2024-12797",
+      "CVE-2026-26007",
+      "CVE-2026-34073"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-79v4-65xg-pq4g",
+        "canonical": "CVE-2024-12797",
+        "summary": "Vulnerable OpenSSL included in cryptography wheels",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-h4gh-qq45-vh27",
+        "canonical": "GHSA-h4gh-qq45-vh27",
+        "summary": "pyca/cryptography has a vulnerable OpenSSL included in cryptography wheels",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-m959-cc7f-wv43",
+        "canonical": "CVE-2026-34073",
+        "summary": "cryptography has incomplete DNS name constraint enforcement on peer names",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-r6ph-v2qm-q3c2",
+        "canonical": "CVE-2026-26007",
+        "summary": "cryptography Vulnerable to a Subgroup Attack Due to Missing Subgroup Validation for SECT Curves",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "js_lodash_4_17_0": {
+    "name": "lodash",
+    "version": "4.17.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2018-16487",
+      "CVE-2018-3721",
+      "CVE-2019-1010266",
+      "CVE-2019-10744",
+      "CVE-2020-28500",
+      "CVE-2020-8203",
+      "CVE-2021-23337",
+      "CVE-2025-13465",
+      "CVE-2026-2950",
+      "CVE-2026-4800"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-29mw-wpgm-hmr9",
+        "canonical": "CVE-2020-28500",
+        "summary": "Regular Expression Denial of Service (ReDoS) in lodash",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-35jh-r3h4-6jhm",
+        "canonical": "CVE-2021-23337",
+        "summary": "Command Injection in lodash",
+        "severity": "HIGH",
+        "cvss_score": 7.2
+      },
+      {
+        "id": "GHSA-4xc9-xhrj-v574",
+        "canonical": "CVE-2018-16487",
+        "summary": "Prototype Pollution in lodash",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-f23m-r3pf-42rh",
+        "canonical": "CVE-2026-2950",
+        "summary": "lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-fvqr-27wr-82fm",
+        "canonical": "CVE-2018-3721",
+        "summary": "Prototype Pollution in lodash",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-jf85-cpcp-j695",
+        "canonical": "CVE-2019-10744",
+        "summary": "Prototype Pollution in lodash",
+        "severity": "CRITICAL",
+        "cvss_score": 9.1
+      },
+      {
+        "id": "GHSA-p6mc-m468-83gw",
+        "canonical": "CVE-2020-8203",
+        "summary": "Prototype Pollution in lodash",
+        "severity": "HIGH",
+        "cvss_score": 7.4
+      },
+      {
+        "id": "GHSA-r5fr-rjxr-66jc",
+        "canonical": "CVE-2026-4800",
+        "summary": "lodash vulnerable to Code Injection via `_.template` imports key names",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-x5rq-j2xg-h7qm",
+        "canonical": "CVE-2019-1010266",
+        "summary": "Regular Expression Denial of Service (ReDoS) in lodash",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-xxjr-mmjv-4gpg",
+        "canonical": "CVE-2025-13465",
+        "summary": "Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      }
+    ]
+  },
+  "js_jquery_3_4_0": {
+    "name": "jquery",
+    "version": "3.4.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2020-11022",
+      "CVE-2020-11023"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-257q-pv89-v3xv",
+        "canonical": "GHSA-257q-pv89-v3xv",
+        "summary": "Duplicate Advisory: jQuery Cross Site Scripting vulnerability",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-gxr4-xjj5-5px2",
+        "canonical": "CVE-2020-11022",
+        "summary": "Potential XSS vulnerability in jQuery",
+        "severity": "MEDIUM",
+        "cvss_score": 6.9
+      },
+      {
+        "id": "GHSA-jpcq-cgw6-v4j6",
+        "canonical": "CVE-2020-11023",
+        "summary": "Potential XSS vulnerability in jQuery",
+        "severity": "MEDIUM",
+        "cvss_score": 6.9
+      }
+    ]
+  },
+  "js_axios_0_21_0": {
+    "name": "axios",
+    "version": "0.21.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2020-28168",
+      "CVE-2021-3749",
+      "CVE-2023-45857",
+      "CVE-2025-27152",
+      "CVE-2025-62718",
+      "CVE-2026-25639",
+      "CVE-2026-40175",
+      "CVE-2026-42033",
+      "CVE-2026-42034",
+      "CVE-2026-42035",
+      "CVE-2026-42036",
+      "CVE-2026-42038",
+      "CVE-2026-42039",
+      "CVE-2026-42040",
+      "CVE-2026-42041",
+      "CVE-2026-42042",
+      "CVE-2026-42043"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-3p68-rc4w-qgx5",
+        "canonical": "CVE-2025-62718",
+        "summary": "Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF",
+        "severity": "MEDIUM",
+        "cvss_score": 4.8
+      },
+      {
+        "id": "GHSA-43fc-jf86-j433",
+        "canonical": "CVE-2026-25639",
+        "summary": "Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-4w2v-q235-vp99",
+        "canonical": "CVE-2020-28168",
+        "summary": "Axios vulnerable to Server-Side Request Forgery",
+        "severity": "MEDIUM",
+        "cvss_score": 5.9
+      },
+      {
+        "id": "GHSA-5c9x-8gcm-mpgx",
+        "canonical": "CVE-2026-42034",
+        "summary": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-62hf-57xw-28j9",
+        "canonical": "CVE-2026-42039",
+        "summary": "Axios: unbounded recursion in toFormData causes DoS via deeply nested request data",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-6chq-wfr3-2hj9",
+        "canonical": "CVE-2026-42035",
+        "summary": "Axios: Header Injection via Prototype Pollution",
+        "severity": "HIGH",
+        "cvss_score": 7.4
+      },
+      {
+        "id": "GHSA-cph5-m8f7-6c5x",
+        "canonical": "CVE-2021-3749",
+        "summary": "axios Inefficient Regular Expression Complexity vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-fvcv-3m26-pcqx",
+        "canonical": "CVE-2026-40175",
+        "summary": "Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain",
+        "severity": "MEDIUM",
+        "cvss_score": 4.8
+      },
+      {
+        "id": "GHSA-jr5f-v2jv-69x6",
+        "canonical": "CVE-2025-27152",
+        "summary": "axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-m7pr-hjqh-92cm",
+        "canonical": "CVE-2026-42038",
+        "summary": "Axios: no_proxy bypass via IP alias allows SSRF",
+        "severity": "MEDIUM",
+        "cvss_score": 6.8
+      },
+      {
+        "id": "GHSA-pf86-5x62-jrwf",
+        "canonical": "CVE-2026-42033",
+        "summary": "Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking",
+        "severity": "HIGH",
+        "cvss_score": 7.4
+      },
+      {
+        "id": "GHSA-pmwg-cvhr-8vh7",
+        "canonical": "CVE-2026-42043",
+        "summary": "Axios: Incomplete Fix for CVE-2025-62718 \u2014 NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0",
+        "severity": "HIGH",
+        "cvss_score": 7.2
+      },
+      {
+        "id": "GHSA-vf2m-468p-8v99",
+        "canonical": "CVE-2026-42036",
+        "summary": "Axios: HTTP adapter streamed responses bypass maxContentLength",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-w9j2-pvgh-6h63",
+        "canonical": "CVE-2026-42041",
+        "summary": "Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy",
+        "severity": "MEDIUM",
+        "cvss_score": 4.8
+      },
+      {
+        "id": "GHSA-wf5p-g6vw-rhxx",
+        "canonical": "CVE-2023-45857",
+        "summary": "Axios Cross-Site Request Forgery Vulnerability",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-xhjh-pmcv-23jw",
+        "canonical": "CVE-2026-42040",
+        "summary": "Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams",
+        "severity": "LOW",
+        "cvss_score": 3.7
+      },
+      {
+        "id": "GHSA-xx6v-rp6x-q39c",
+        "canonical": "CVE-2026-42042",
+        "summary": "Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion",
+        "severity": "MEDIUM",
+        "cvss_score": 5.4
+      }
+    ]
+  },
+  "js_express_4_16_0": {
+    "name": "express",
+    "version": "4.16.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2024-29041",
+      "CVE-2024-43796",
+      "CVE-2024-51999"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-pj86-cfqh-vqx6",
+        "canonical": "CVE-2024-51999",
+        "summary": "Withdrawn Advisory: express improperly controls modification of query properties",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-qw6h-vgh9-j6wx",
+        "canonical": "CVE-2024-43796",
+        "summary": "express vulnerable to XSS via response.redirect()",
+        "severity": "MEDIUM",
+        "cvss_score": 5.0
+      },
+      {
+        "id": "GHSA-rv95-896h-c2vc",
+        "canonical": "CVE-2024-29041",
+        "summary": "Express.js Open Redirect in malformed URLs",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      }
+    ]
+  },
+  "js_minimist_1_2_0": {
+    "name": "minimist",
+    "version": "1.2.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2020-7598",
+      "CVE-2021-44906"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-7fhm-mqm4-2wp7",
+        "canonical": "GHSA-7fhm-mqm4-2wp7",
+        "summary": "Withdrawn: ESLint dependencies are vulnerable (ReDoS and Prototype Pollution)",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-vh95-rmgr-6w4m",
+        "canonical": "CVE-2020-7598",
+        "summary": "Prototype Pollution in minimist",
+        "severity": "MEDIUM",
+        "cvss_score": 5.6
+      },
+      {
+        "id": "GHSA-xvch-5gv4-984h",
+        "canonical": "CVE-2021-44906",
+        "summary": "Prototype Pollution in minimist",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      }
+    ]
+  },
+  "js_handlebars_4_0_0": {
+    "name": "handlebars",
+    "version": "4.0.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2019-19919",
+      "CVE-2019-20920",
+      "CVE-2019-20922",
+      "CVE-2021-23369",
+      "CVE-2021-23383",
+      "CVE-2026-33916",
+      "CVE-2026-33937",
+      "CVE-2026-33938",
+      "CVE-2026-33939",
+      "CVE-2026-33940",
+      "CVE-2026-33941"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-2cf5-4w76-r9qv",
+        "canonical": "GHSA-2cf5-4w76-r9qv",
+        "summary": "Arbitrary Code Execution in handlebars",
+        "severity": "HIGH",
+        "cvss_score": 7.3
+      },
+      {
+        "id": "GHSA-2qvq-rjwj-gvw9",
+        "canonical": "CVE-2026-33916",
+        "summary": "Handlebars.js has Prototype Pollution Leading to XSS through Partial Template Injection",
+        "severity": "MEDIUM",
+        "cvss_score": 4.7
+      },
+      {
+        "id": "GHSA-2w6w-674q-4c4q",
+        "canonical": "CVE-2026-33937",
+        "summary": "Handlebars.js has JavaScript Injection via AST Type Confusion",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-3cqr-58rm-57f8",
+        "canonical": "CVE-2019-20920",
+        "summary": "Arbitrary Code Execution in Handlebars",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-3mfm-83xf-c92r",
+        "canonical": "CVE-2026-33938",
+        "summary": "Handlebars.js has JavaScript Injection via AST Type Confusion by tampering @partial-block",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-442j-39wm-28r2",
+        "canonical": "GHSA-442j-39wm-28r2",
+        "summary": "Handlebars.js has a Property Access Validation Bypass in container.lookup",
+        "severity": "LOW",
+        "cvss_score": 3.7
+      },
+      {
+        "id": "GHSA-62gr-4qp9-h98f",
+        "canonical": "CVE-2019-20922",
+        "summary": "Regular Expression Denial of Service in Handlebars",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-6r5x-hmgg-7h53",
+        "canonical": "GHSA-6r5x-hmgg-7h53",
+        "summary": "Remote code execution in Handlebars.js",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-765h-qjxv-5f44",
+        "canonical": "CVE-2021-23383",
+        "summary": "Prototype Pollution in handlebars",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-9cx6-37pm-9jff",
+        "canonical": "CVE-2026-33939",
+        "summary": "Handlebars.js has Denial of Service via Malformed Decorator Syntax in Template Compilation",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-f2jv-r9rf-7988",
+        "canonical": "CVE-2021-23369",
+        "summary": "Remote code execution in handlebars when compiling templates",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-f52g-6jhx-586p",
+        "canonical": "GHSA-f52g-6jhx-586p",
+        "summary": "Denial of Service in handlebars",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-g9r4-xpmj-mj65",
+        "canonical": "GHSA-g9r4-xpmj-mj65",
+        "summary": "Prototype Pollution in handlebars",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-q2c6-c6pm-g3gh",
+        "canonical": "GHSA-q2c6-c6pm-g3gh",
+        "summary": "Arbitrary Code Execution in handlebars",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-q42p-pg8m-cqh6",
+        "canonical": "GHSA-q42p-pg8m-cqh6",
+        "summary": "Prototype Pollution in handlebars",
+        "severity": "HIGH",
+        "cvss_score": 7.3
+      },
+      {
+        "id": "GHSA-w457-6q6x-cgp9",
+        "canonical": "CVE-2019-19919",
+        "summary": "Prototype Pollution in handlebars",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      },
+      {
+        "id": "GHSA-xhpv-hc6g-r9c6",
+        "canonical": "CVE-2026-33940",
+        "summary": "Handlebars.js has JavaScript Injection via AST Type Confusion when passing an object as dynamic partial",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-xjpj-3mr7-gcpf",
+        "canonical": "CVE-2026-33941",
+        "summary": "Handlebars.js has JavaScript Injection in CLI Precompiler via Unescaped Names and Options",
+        "severity": "HIGH",
+        "cvss_score": 8.2
+      }
+    ]
+  },
+  "js_ws_6_2_0": {
+    "name": "ws",
+    "version": "6.2.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2021-32640",
+      "CVE-2024-37890"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-3h5v-q93c-6h6q",
+        "canonical": "CVE-2024-37890",
+        "summary": "ws affected by a DoS when handling a request with many HTTP headers",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-6fc8-4gx4-v693",
+        "canonical": "CVE-2021-32640",
+        "summary": "ReDoS in Sec-Websocket-Protocol header",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      }
+    ]
+  },
+  "js_debug_2_6_0": {
+    "name": "debug",
+    "version": "2.6.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2017-16137",
+      "CVE-2017-20165"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-9vvw-cc9w-f27h",
+        "canonical": "CVE-2017-20165",
+        "summary": "debug Inefficient Regular Expression Complexity vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-gxpj-cx7g-858c",
+        "canonical": "CVE-2017-16137",
+        "summary": "Regular Expression Denial of Service in debug",
+        "severity": "LOW",
+        "cvss_score": 3.7
+      }
+    ]
+  },
+  "js_ejs_2_7_0": {
+    "name": "ejs",
+    "version": "2.7.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2022-29078",
+      "CVE-2024-33883"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-ghr5-ch3p-vcr6",
+        "canonical": "CVE-2024-33883",
+        "summary": "ejs lacks certain pollution protection",
+        "severity": "MEDIUM",
+        "cvss_score": 4.0
+      },
+      {
+        "id": "GHSA-phwq-j96m-2c2q",
+        "canonical": "CVE-2022-29078",
+        "summary": "ejs template injection vulnerability",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      }
+    ]
+  },
+  "js_dompurify_2_0_0": {
+    "name": "dompurify",
+    "version": "2.0.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2019-16728",
+      "CVE-2020-26870",
+      "CVE-2024-45801",
+      "CVE-2024-47875",
+      "CVE-2024-48910",
+      "CVE-2025-26791",
+      "CVE-2026-41239",
+      "CVE-2026-41240"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-39q2-94rc-95cp",
+        "canonical": "GHSA-39q2-94rc-95cp",
+        "summary": "DOMPurify's ADD_TAGS function form bypasses FORBID_TAGS due to short-circuit evaluation",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-63q7-h895-m982",
+        "canonical": "CVE-2020-26870",
+        "summary": "Cross-site Scripting in dompurify",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-chqj-j4fh-rw7m",
+        "canonical": "CVE-2019-16728",
+        "summary": "Cross-Site Scripting in dompurify",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-cj63-jhhr-wcxv",
+        "canonical": "GHSA-cj63-jhhr-wcxv",
+        "summary": "DOMPurify USE_PROFILES prototype pollution allows event handlers",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-cjmm-f4jc-qw8r",
+        "canonical": "GHSA-cjmm-f4jc-qw8r",
+        "summary": "DOMPurify ADD_ATTR predicate skips URI validation",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-crv5-9vww-q3g8",
+        "canonical": "CVE-2026-41239",
+        "summary": "DOMPurify has a SAFE_FOR_TEMPLATES bypass in RETURN_DOM mode",
+        "severity": "MEDIUM",
+        "cvss_score": 6.8
+      },
+      {
+        "id": "GHSA-gx9m-whjm-85jf",
+        "canonical": "CVE-2024-47875",
+        "summary": "DOMpurify has a nesting-based mXSS",
+        "severity": "CRITICAL",
+        "cvss_score": 10.0
+      },
+      {
+        "id": "GHSA-h7mw-gpvr-xq4m",
+        "canonical": "CVE-2026-41240",
+        "summary": "DOMPurify: FORBID_TAGS bypassed by function-based ADD_TAGS predicate (asymmetry with FORBID_ATTR fix)",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-h8r8-wccr-v5f2",
+        "canonical": "GHSA-h8r8-wccr-v5f2",
+        "summary": "DOMPurify is vulnerable to mutation-XSS via Re-Contextualization ",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-mjjq-c88q-qhr6",
+        "canonical": "GHSA-mjjq-c88q-qhr6",
+        "summary": "Cross-Site Scripting in dompurify",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-mmhx-hmjr-r674",
+        "canonical": "CVE-2024-45801",
+        "summary": "DOMPurify allows tampering by prototype pollution",
+        "severity": "HIGH",
+        "cvss_score": 7.0
+      },
+      {
+        "id": "GHSA-p3vf-v8qc-cwcr",
+        "canonical": "CVE-2024-48910",
+        "summary": "DOMPurify vulnerable to tampering by prototype polution",
+        "severity": "CRITICAL",
+        "cvss_score": 9.1
+      },
+      {
+        "id": "GHSA-vhxf-7vqr-mrjg",
+        "canonical": "CVE-2025-26791",
+        "summary": "DOMPurify allows Cross-site Scripting (XSS)",
+        "severity": "MEDIUM",
+        "cvss_score": 4.5
+      }
+    ]
+  },
+  "js_semver_5_6_0": {
+    "name": "semver",
+    "version": "5.6.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2022-25883"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-c2qf-rxjj-qqgw",
+        "canonical": "CVE-2022-25883",
+        "summary": "semver vulnerable to Regular Expression Denial of Service",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "js_ansi_regex_4_1_0": {
+    "name": "ansi-regex",
+    "version": "4.1.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2021-3807"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-93q8-gq69-wqmw",
+        "canonical": "CVE-2021-3807",
+        "summary": "Inefficient Regular Expression Complexity in chalk/ansi-regex",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "js_json5_1_0_0": {
+    "name": "json5",
+    "version": "1.0.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2022-46175"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-9c47-m6qq-7p4h",
+        "canonical": "CVE-2022-46175",
+        "summary": "Prototype Pollution in JSON5 via Parse Method",
+        "severity": "HIGH",
+        "cvss_score": 7.1
+      }
+    ]
+  },
+  "js_decode_uri_0_2_0": {
+    "name": "decode-uri-component",
+    "version": "0.2.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2022-38900"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-w573-4hg7-7wgq",
+        "canonical": "CVE-2022-38900",
+        "summary": "decode-uri-component vulnerable to Denial of Service (DoS)",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "js_marked_0_6_0": {
+    "name": "marked",
+    "version": "0.6.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2022-21680",
+      "CVE-2022-21681"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-5v2h-r2cx-5xgj",
+        "canonical": "CVE-2022-21681",
+        "summary": "Inefficient Regular Expression Complexity in marked",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-7m7q-q53v-j47v",
+        "canonical": "GHSA-7m7q-q53v-j47v",
+        "summary": "Regular Expression Denial of Service",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-ch52-vgq2-943f",
+        "canonical": "GHSA-ch52-vgq2-943f",
+        "summary": "Regular Expression Denial of Service in marked",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-rrrm-qjm4-v8hf",
+        "canonical": "CVE-2022-21680",
+        "summary": "Inefficient Regular Expression Complexity in marked",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-xf5p-87ch-gxw2",
+        "canonical": "GHSA-xf5p-87ch-gxw2",
+        "summary": "Marked ReDoS due to email addresses being evaluated in quadratic time",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      }
+    ]
+  },
+  "js_moment_2_24_0": {
+    "name": "moment",
+    "version": "2.24.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2022-24785",
+      "CVE-2022-31129"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-8hfj-j24r-96c4",
+        "canonical": "CVE-2022-24785",
+        "summary": "Path Traversal: 'dir/../../filename' in moment.locale",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-wc69-rhjr-hc9g",
+        "canonical": "CVE-2022-31129",
+        "summary": "Moment.js vulnerable to Inefficient Regular Expression Complexity",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "js_node_fetch_2_6_0": {
+    "name": "node-fetch",
+    "version": "2.6.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2020-15168",
+      "CVE-2022-0235"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-r683-j2x4-v87g",
+        "canonical": "CVE-2022-0235",
+        "summary": "node-fetch forwards secure headers to untrusted sites",
+        "severity": "HIGH",
+        "cvss_score": 8.8
+      },
+      {
+        "id": "GHSA-w7rc-rwvf-8q5r",
+        "canonical": "CVE-2020-15168",
+        "summary": "The `size` option isn't honored after following a redirect in node-fetch",
+        "severity": "LOW",
+        "cvss_score": 2.6
+      }
+    ]
+  },
+  "js_ip_1_1_0": {
+    "name": "ip",
+    "version": "1.1.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2023-42282",
+      "CVE-2024-29415"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-2p57-rm9w-gvfp",
+        "canonical": "CVE-2024-29415",
+        "summary": "ip SSRF improper categorization in isPublic",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-78xj-cgh5-2h22",
+        "canonical": "CVE-2023-42282",
+        "summary": "NPM IP package incorrectly identifies some private IP addresses as public",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "js_follow_redirects": {
+    "name": "follow-redirects",
+    "version": "1.13.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2022-0155",
+      "CVE-2022-0536",
+      "CVE-2023-26159",
+      "CVE-2024-28849"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-74fj-2j2h-c42q",
+        "canonical": "CVE-2022-0155",
+        "summary": "Exposure of sensitive information in follow-redirects",
+        "severity": "HIGH",
+        "cvss_score": 8.0
+      },
+      {
+        "id": "GHSA-cxjh-pqwp-8mfp",
+        "canonical": "CVE-2024-28849",
+        "summary": "follow-redirects' Proxy-Authorization header kept across hosts",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-jchw-25xp-jwwc",
+        "canonical": "CVE-2023-26159",
+        "summary": "Follow Redirects improperly handles URLs in the url.parse() function",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-pw2r-vq6v-hr8c",
+        "canonical": "CVE-2022-0536",
+        "summary": "Exposure of Sensitive Information to an Unauthorized Actor in follow-redirects",
+        "severity": "MEDIUM",
+        "cvss_score": 5.9
+      },
+      {
+        "id": "GHSA-r4q5-vmmm-2653",
+        "canonical": "GHSA-r4q5-vmmm-2653",
+        "summary": "follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "js_y18n_4_0_0": {
+    "name": "y18n",
+    "version": "4.0.0",
+    "ecosystem": "javascript",
+    "clean": false,
+    "cves": [
+      "CVE-2020-7774"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-c4w7-xm78-47vh",
+        "canonical": "CVE-2020-7774",
+        "summary": "Prototype Pollution in y18n",
+        "severity": "HIGH",
+        "cvss_score": 7.3
+      }
+    ]
+  },
+  "js_lodash_4_17_21_clean": {
+    "name": "lodash",
+    "version": "4.17.21",
+    "ecosystem": "javascript",
+    "clean": true,
+    "cves": [
+      "CVE-2025-13465",
+      "CVE-2026-2950",
+      "CVE-2026-4800"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-f23m-r3pf-42rh",
+        "canonical": "CVE-2026-2950",
+        "summary": "lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-r5fr-rjxr-66jc",
+        "canonical": "CVE-2026-4800",
+        "summary": "lodash vulnerable to Code Injection via `_.template` imports key names",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "GHSA-xxjr-mmjv-4gpg",
+        "canonical": "CVE-2025-13465",
+        "summary": "Lodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      }
+    ]
+  },
+  "js_express_4_19_0_clean": {
+    "name": "express",
+    "version": "4.19.2",
+    "ecosystem": "javascript",
+    "clean": true,
+    "cves": [
+      "CVE-2024-43796",
+      "CVE-2024-51999"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-pj86-cfqh-vqx6",
+        "canonical": "CVE-2024-51999",
+        "summary": "Withdrawn Advisory: express improperly controls modification of query properties",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-qw6h-vgh9-j6wx",
+        "canonical": "CVE-2024-43796",
+        "summary": "express vulnerable to XSS via response.redirect()",
+        "severity": "MEDIUM",
+        "cvss_score": 5.0
+      }
+    ]
+  },
+  "go_gin_1_6_0": {
+    "name": "github.com/gin-gonic/gin",
+    "version": "v1.6.0",
+    "ecosystem": "go",
+    "clean": false,
+    "cves": [
+      "CVE-2020-28483",
+      "CVE-2023-26125",
+      "CVE-2023-29401"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-2c4m-59x9-fr2g",
+        "canonical": "CVE-2023-29401",
+        "summary": "Gin Web Framework does not properly sanitize filename parameter of Context.FileAttachment function",
+        "severity": "MEDIUM",
+        "cvss_score": 4.3
+      },
+      {
+        "id": "GHSA-3vp4-m3rf-835h",
+        "canonical": "CVE-2023-26125",
+        "summary": "Improper input validation in github.com/gin-gonic/gin",
+        "severity": "MEDIUM",
+        "cvss_score": 5.6
+      },
+      {
+        "id": "GHSA-h395-qcrw-5vmq",
+        "canonical": "CVE-2020-28483",
+        "summary": "Inconsistent Interpretation of HTTP Requests in github.com/gin-gonic/gin",
+        "severity": "HIGH",
+        "cvss_score": 7.1
+      }
+    ]
+  },
+  "go_gorilla_ws_1_4_0": {
+    "name": "github.com/gorilla/websocket",
+    "version": "v1.4.0",
+    "ecosystem": "go",
+    "clean": false,
+    "cves": [
+      "CVE-2020-27813"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-3xh2-74w9-5vxm",
+        "canonical": "CVE-2020-27813",
+        "summary": "Integer overflow in github.com/gorilla/websocket",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "go_jwt_3_2_0": {
+    "name": "github.com/golang-jwt/jwt",
+    "version": "v3.2.0+incompatible",
+    "ecosystem": "go",
+    "clean": false,
+    "cves": [
+      "CVE-2025-30204"
+    ],
+    "advisories": [
+      {
+        "id": "GO-2025-3553",
+        "canonical": "CVE-2025-30204",
+        "summary": "Excessive memory allocation during header parsing in github.com/golang-jwt/jwt",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "go_viper_1_7_0": {
+    "name": "github.com/spf13/viper",
+    "version": "v1.7.0",
+    "ecosystem": "go",
+    "clean": false,
+    "cves": [],
+    "advisories": []
+  },
+  "go_consul_1_6_0": {
+    "name": "github.com/hashicorp/consul",
+    "version": "v1.6.0",
+    "ecosystem": "go",
+    "clean": false,
+    "cves": [
+      "CVE-2020-12758",
+      "CVE-2020-12797",
+      "CVE-2020-13170",
+      "CVE-2020-13250",
+      "CVE-2020-25864",
+      "CVE-2020-28053",
+      "CVE-2020-7219",
+      "CVE-2020-7955",
+      "CVE-2021-32574",
+      "CVE-2021-36213",
+      "CVE-2021-37219",
+      "CVE-2021-38698",
+      "CVE-2022-29153",
+      "CVE-2022-40716",
+      "CVE-2023-1297",
+      "CVE-2024-10086",
+      "CVE-2025-11374",
+      "CVE-2025-11375",
+      "CVE-2026-2808"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-23jv-v6qj-3fhh",
+        "canonical": "CVE-2020-7219",
+        "summary": "Denial of Service (DoS) in HashiCorp Consul",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-25gf-8qrr-g78r",
+        "canonical": "CVE-2021-32574",
+        "summary": "Hashicorp Consul Missing SSL Certificate Validation",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-6hw5-6gcx-phmw",
+        "canonical": "CVE-2021-38698",
+        "summary": "HashiCorp Consul and Consul Enterprise 1.10.1 Txn.Apply endpoint allowed services to register proxies for other services, enabling access to service traffic.",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-6m72-467w-94rh",
+        "canonical": "CVE-2020-28053",
+        "summary": "Privilege Escalation in HashiCorp Consul",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-7g3r-8c6v-hfmr",
+        "canonical": "CVE-2025-11374",
+        "summary": "Consul key/value endpoint is vulnerable to denial of service",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-8h2g-r292-j8xh",
+        "canonical": "CVE-2021-36213",
+        "summary": "HashiCorp Consul L7 deny intention results in an allow action",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-8xmx-h8rq-h94j",
+        "canonical": "CVE-2020-25864",
+        "summary": "HashiCorp Consul Cross-site Scripting vulnerability",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-99wr-c2px-grmh",
+        "canonical": "CVE-2024-10086",
+        "summary": "Hashicorp Consul Cross-site Scripting vulnerability",
+        "severity": "MEDIUM",
+        "cvss_score": 6.1
+      },
+      {
+        "id": "GHSA-c57c-7hrj-6q6v",
+        "canonical": "CVE-2023-1297",
+        "summary": "Hashicorp Consul vulnerable to denial of service",
+        "severity": "MEDIUM",
+        "cvss_score": 4.9
+      },
+      {
+        "id": "GHSA-ccw8-7688-vqx4",
+        "canonical": "CVE-2021-37219",
+        "summary": "HashiCorp Consul Privilege Escalation Vulnerability",
+        "severity": "HIGH",
+        "cvss_score": 8.8
+      },
+      {
+        "id": "GHSA-cpfq-66p2-336j",
+        "canonical": "CVE-2026-2808",
+        "summary": "Consul is vulnerable to arbitrary file read when configured with Kubernetes authentication",
+        "severity": "MEDIUM",
+        "cvss_score": 6.8
+      },
+      {
+        "id": "GHSA-hwqm-x785-qh8p",
+        "canonical": "CVE-2020-12797",
+        "summary": "Incorrect Permission Assignment for Critical Resource\tin Hashicorp Consul",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-m69r-9g56-7mv8",
+        "canonical": "CVE-2022-40716",
+        "summary": "HashiCorp Consul vulnerable to authorization bypass",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-p2j5-3f4c-224r",
+        "canonical": "CVE-2020-13170",
+        "summary": "Improper Input Validation in HashiCorp Consul",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-q2qr-3c2p-9235",
+        "canonical": "CVE-2020-12758",
+        "summary": "Denial of Service (DoS) in HashiCorp Consul",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-q6h7-4qgw-2j9p",
+        "canonical": "CVE-2022-29153",
+        "summary": "Hashicorp Consul HTTP health check endpoints returning an HTTP redirect may be abused as SSRF vector",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      },
+      {
+        "id": "GHSA-qh7p-pfq3-677h",
+        "canonical": "CVE-2025-11375",
+        "summary": "Consul event endpoint is vulnerable to denial of service",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-r9w6-rhh9-7v53",
+        "canonical": "CVE-2020-7955",
+        "summary": "Incorrect Authorization in HashiCorp Consul",
+        "severity": "MEDIUM",
+        "cvss_score": 5.3
+      },
+      {
+        "id": "GHSA-rqjq-mrgx-85hp",
+        "canonical": "CVE-2020-13250",
+        "summary": "Allocation of Resources Without Limits or Throttling in Hashicorp Consul",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "rust_tokio_0_2_0": {
+    "name": "tokio",
+    "version": "0.2.0",
+    "ecosystem": "rust",
+    "clean": false,
+    "cves": [
+      "CVE-2021-45710"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-4q83-7cq4-p6wg",
+        "canonical": "GHSA-4q83-7cq4-p6wg",
+        "summary": "`tokio::io::ReadHalf<T>::unsplit` is Unsound",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-fg7r-2g4j-5cgr",
+        "canonical": "CVE-2021-45710",
+        "summary": "Race Condition in tokio",
+        "severity": "HIGH",
+        "cvss_score": 8.1
+      },
+      {
+        "id": "RUSTSEC-2023-0005",
+        "canonical": "RUSTSEC-2023-0005",
+        "summary": "`tokio::io::ReadHalf<T>::unsplit` is Unsound",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "rust_regex_1_3_0": {
+    "name": "regex",
+    "version": "1.3.0",
+    "ecosystem": "rust",
+    "clean": false,
+    "cves": [
+      "CVE-2022-24713"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-m5pq-gvj9-9vr8",
+        "canonical": "CVE-2022-24713",
+        "summary": "Rust's regex crate vulnerable to regular expression denial of service",
+        "severity": "HIGH",
+        "cvss_score": 7.5
+      }
+    ]
+  },
+  "rust_openssl_0_10": {
+    "name": "openssl",
+    "version": "0.10.30",
+    "ecosystem": "rust",
+    "clean": false,
+    "cves": [
+      "CVE-2023-53159",
+      "CVE-2025-24898",
+      "CVE-2026-41676",
+      "CVE-2026-41677",
+      "CVE-2026-41678",
+      "CVE-2026-41898",
+      "CVE-2026-42327",
+      "CVE-2026-44662"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-3gxf-9r58-2ghg",
+        "canonical": "GHSA-3gxf-9r58-2ghg",
+        "summary": "`openssl` `X509NameBuilder::build` returned object is not thread safe",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-6hcf-g6gr-hhcr",
+        "canonical": "GHSA-6hcf-g6gr-hhcr",
+        "summary": "`openssl` `X509Extension::new` and `X509Extension::new_nid` null pointer dereference",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-8c75-8mhr-p7r9",
+        "canonical": "CVE-2026-41678",
+        "summary": "rust-openssl has incorrect bounds assertion in aes key wrap",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-9qwg-crg9-m2vc",
+        "canonical": "GHSA-9qwg-crg9-m2vc",
+        "summary": "`openssl` `SubjectAlternativeName` and `ExtendedKeyUsage::other` allow arbitrary file read",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-gw89-822v-8v8g",
+        "canonical": "GHSA-gw89-822v-8v8g",
+        "summary": "Duplicate Advisory: `openssl` `X509VerifyParamRef::set_host` buffer over-read",
+        "severity": "MEDIUM",
+        "cvss_score": 4.5
+      },
+      {
+        "id": "GHSA-hppc-g8h3-xhp3",
+        "canonical": "CVE-2026-41898",
+        "summary": "rust-openssl: Unchecked callback length in PSK/cookie trampolines leaks adjacent memory to peer",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-pqf5-4pqq-29f5",
+        "canonical": "CVE-2026-41676",
+        "summary": "rust-openssl: Deriver::derive and PkeyCtxRef::derive can overflow short buffers on OpenSSL 1.1.1",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-q445-7m23-qrmw",
+        "canonical": "GHSA-q445-7m23-qrmw",
+        "summary": "openssl's `MemBio::get_buf` has undefined behavior with empty buffers",
+        "severity": "MEDIUM",
+        "cvss_score": 6.5
+      },
+      {
+        "id": "GHSA-rpmj-rpgj-qmpm",
+        "canonical": "CVE-2025-24898",
+        "summary": "rust-openssl ssl::select_next_proto use after free",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-xcf7-rvmh-g6q4",
+        "canonical": "CVE-2023-53159",
+        "summary": "`openssl` `X509VerifyParamRef::set_host` buffer over-read",
+        "severity": "MEDIUM",
+        "cvss_score": 4.5
+      },
+      {
+        "id": "GHSA-xmgf-hq76-4vx2",
+        "canonical": "CVE-2026-41677",
+        "summary": "rust-opennssl has an Out-of-bounds read in PEM password callback when returning an oversized length",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-xp3w-r5p5-63rr",
+        "canonical": "CVE-2026-42327",
+        "summary": "rust-openssl has undefined behavior in X509Ref::ocsp_responders for certificates with non-UTF-8 OCSP URLs",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-xphf-cx8h-7q9g",
+        "canonical": "GHSA-xphf-cx8h-7q9g",
+        "summary": "`openssl` `X509StoreRef::objects` is unsound",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "GHSA-xv59-967r-8726",
+        "canonical": "CVE-2026-44662",
+        "summary": "rust-openssl vulnerable to heap buffer overflow when encrypting with AES key-wrap-with-padding",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "RUSTSEC-2023-0022",
+        "canonical": "RUSTSEC-2023-0022",
+        "summary": "`openssl` `X509NameBuilder::build` returned object is not thread safe",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "RUSTSEC-2023-0023",
+        "canonical": "RUSTSEC-2023-0023",
+        "summary": "`openssl` `SubjectAlternativeName` and `ExtendedKeyUsage::other` allow arbitrary file read",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "RUSTSEC-2023-0024",
+        "canonical": "RUSTSEC-2023-0024",
+        "summary": "`openssl` `X509Extension::new` and `X509Extension::new_nid` null pointer dereference",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "RUSTSEC-2023-0072",
+        "canonical": "RUSTSEC-2023-0072",
+        "summary": "`openssl` `X509StoreRef::objects` is unsound",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      },
+      {
+        "id": "RUSTSEC-2024-0357",
+        "canonical": "RUSTSEC-2024-0357",
+        "summary": "`MemBio::get_buf` has undefined behavior with empty buffers",
+        "severity": "UNKNOWN",
+        "cvss_score": 0.0
+      }
+    ]
+  },
+  "rust_smallvec_1_0": {
+    "name": "smallvec",
+    "version": "1.0.0",
+    "ecosystem": "rust",
+    "clean": false,
+    "cves": [
+      "CVE-2021-25900"
+    ],
+    "advisories": [
+      {
+        "id": "GHSA-43w2-9j62-hq99",
+        "canonical": "CVE-2021-25900",
+        "summary": "Buffer overflow in SmallVec::insert_many",
+        "severity": "CRITICAL",
+        "cvss_score": 9.8
+      }
+    ]
+  }
+}

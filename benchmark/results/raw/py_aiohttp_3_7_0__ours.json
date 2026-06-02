@@ -1,0 +1,784 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:54:15.517068+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/py_aiohttp_3_7_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-34514",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "AIOHTTP has CRLF injection through multipart part content type header construction",
+          "Description": "AIOHTTP has CRLF injection through multipart part content type header construction",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34514",
+          "CweIDs": [
+            "CWE-113"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.7
+            }
+          },
+          "PublishedDate": "2026-04-01T20:09:50.936Z",
+          "LastModifiedDate": "2026-04-02T14:07:17.671Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34517",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "AIOHTTP has late size enforcement for non-file multipart fields causes memory DoS",
+          "Description": "AIOHTTP has late size enforcement for non-file multipart fields causes memory DoS",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34517",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.7
+            }
+          },
+          "PublishedDate": "2026-04-01T20:14:15.830Z",
+          "LastModifiedDate": "2026-04-02T16:24:18.699Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-37276",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.8.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "aiohttp",
+          "Description": "aiohttp.web.Application vulnerable to HTTP request smuggling via llhttp HTTP request parser",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-37276",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2023-07-19T19:39:19.240Z",
+          "LastModifiedDate": "2024-10-18T17:14:03.863Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-69226",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP vulnerable to brute-force leak of internal static \ufb01le path components",
+          "Description": "AIOHTTP vulnerable to brute-force leak of internal static \ufb01le path components",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-69226",
+          "CweIDs": [
+            "CWE-22",
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2026-01-05T22:52:38.467Z",
+          "LastModifiedDate": "2026-01-06T19:03:21.505Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-23334",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.9.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "aiohttp is vulnerable to directory traversal",
+          "Description": "aiohttp is an asynchronous HTTP client/server framework for asyncio and Python. When using aiohttp as a web server and configuring static routes, it is necessary to specify the root path for static files. Additionally, the option 'follow_symlinks' can be used to determine whether to follow symbolic links outside the static root directory. When 'follow_symlinks' is set to True, there is no validation to check if reading a file is within the root directory. This can lead to directory traversal vul",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-23334",
+          "CweIDs": [
+            "CWE-22"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "PublishedDate": "2024-01-29T22:41:39.584Z",
+          "LastModifiedDate": "2026-02-04T19:22:36.853Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-30251",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.9.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "aiohttp vulnerable to Denial of Service when trying to parse malformed POST requests",
+          "Description": "aiohttp vulnerable to Denial of Service when trying to parse malformed POST requests",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-30251",
+          "CweIDs": [
+            "CWE-835"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2024-05-02T13:55:06.135Z",
+          "LastModifiedDate": "2025-11-03T20:37:11.081Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34520",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "AIOHTTP's C parser (llhttp) accepts null bytes and control characters in response header values - header injection/secur",
+          "Description": "AIOHTTP's C parser (llhttp) accepts null bytes and control characters in response header values - header injection/security bypass",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34520",
+          "CweIDs": [
+            "CWE-113"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2026-04-01T20:27:48.350Z",
+          "LastModifiedDate": "2026-04-04T03:13:48.418Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-69224",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP's unicode processing of header values could cause parsing discrepancies",
+          "Description": "AIOHTTP's unicode processing of header values could cause parsing discrepancies",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-69224",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2026-01-05T22:35:42.084Z",
+          "LastModifiedDate": "2026-01-06T19:03:34.338Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-69228",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP vulnerable to  denial of service through large payloads",
+          "Description": "AIOHTTP vulnerable to  denial of service through large payloads",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-69228",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.6
+            }
+          },
+          "PublishedDate": "2026-01-05T23:30:33.440Z",
+          "LastModifiedDate": "2026-01-06T19:02:29.889Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-69223",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "AIOHTTP's HTTP Parser auto_decompress feature is vulnerable to zip bomb",
+          "Description": "AIOHTTP's HTTP Parser auto_decompress feature is vulnerable to zip bomb",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-69223",
+          "CweIDs": [
+            "CWE-409",
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-01-05T22:00:17.715Z",
+          "LastModifiedDate": "2026-01-06T19:04:01.249Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-27306",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.9.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "aiohttp Cross-site Scripting vulnerability on index pages for static file handling",
+          "Description": "aiohttp Cross-site Scripting vulnerability on index pages for static file handling",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-27306",
+          "CweIDs": [
+            "CWE-79",
+            "CWE-80"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2024-04-18T14:23:25.325Z",
+          "LastModifiedDate": "2025-11-03T20:37:02.696Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-52304",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.10.11",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "aiohttp allows request smuggling due to incorrect parsing of chunk extensions",
+          "Description": "aiohttp allows request smuggling due to incorrect parsing of chunk extensions",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-52304",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2024-11-18T20:12:48.612Z",
+          "LastModifiedDate": "2025-11-03T20:45:25.646Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2024-23829",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.9.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "aiohttp's HTTP parser (the python one, not llhttp) still overly lenient about separators",
+          "Description": "aiohttp's HTTP parser (the python one, not llhttp) still overly lenient about separators",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-23829",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2024-01-29T22:41:35.032Z",
+          "LastModifiedDate": "2025-11-03T20:36:49.579Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-53643",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.12.14",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": " AIOHTTP is vulnerable to HTTP Request/Response Smuggling through incorrect parsing of chunked trailer sections",
+          "Description": " AIOHTTP is vulnerable to HTTP Request/Response Smuggling through incorrect parsing of chunked trailer sections",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-53643",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 1.7
+            }
+          },
+          "PublishedDate": "2025-07-14T20:17:18.247Z",
+          "LastModifiedDate": "2025-07-15T19:50:40.717Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34518",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP leaks Cookie and Proxy-Authorization headers on cross-origin redirect",
+          "Description": "AIOHTTP leaks Cookie and Proxy-Authorization headers on cross-origin redirect",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34518",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2026-04-01T20:15:22.426Z",
+          "LastModifiedDate": "2026-04-02T14:06:07.930Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34525",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP accepts duplicate Host headers",
+          "Description": "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, multiple Host headers were allowed in aiohttp. This issue has been patched in version 3.13.4.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34525",
+          "CweIDs": [
+            "CWE-20",
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.3
+            }
+          },
+          "PublishedDate": "2026-04-01T20:28:46.652Z",
+          "LastModifiedDate": "2026-04-02T16:24:11.311Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-69230",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.3",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "AIOHTTP Vulnerable to Cookie Parser Warning Storm",
+          "Description": "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. In versions 3.13.2 and below, reading multiple invalid cookies can lead to a logging storm. If the cookies attribute is accessed in an application, then an attacker may be able to trigger a storm of warning-level logs using a specially crafted Cookie header. This issue is fixed in 3.13.3.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-69230",
+          "CweIDs": [
+            "CWE-779"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.7
+            }
+          },
+          "PublishedDate": "2026-01-05T23:47:38.873Z",
+          "LastModifiedDate": "2026-01-06T19:01:58.928Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-69229",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP vulnerable to DoS through chunked messages",
+          "Description": "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. In versions 3.13.2 and below, handling of chunked messages can result in excessive blocking CPU usage when receiving a large number of chunks. If an application makes use of the request.read() method in an endpoint, it may be possible for an attacker to cause the server to spend a moderate amount of blocking CPU time (e.g. 1 second) while processing the request. This could potentially lead to DoS as the server would ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-69229",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.6
+            }
+          },
+          "PublishedDate": "2026-01-05T23:37:52.955Z",
+          "LastModifiedDate": "2026-01-06T19:02:09.630Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-47627",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.8.6",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP has problems in HTTP parser (the python one, not llhttp)",
+          "Description": "AIOHTTP has problems in HTTP parser (the python one, not llhttp)",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-47627",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2023-11-14T20:48:48.076Z",
+          "LastModifiedDate": "2025-11-03T20:36:06.806Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34513",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "AIOHTTP Affected by Denial of Service (DoS) via Unbounded DNS Cache in TCPConnector",
+          "Description": "AIOHTTP Affected by Denial of Service (DoS) via Unbounded DNS Cache in TCPConnector",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34513",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.7
+            }
+          },
+          "PublishedDate": "2026-04-01T20:06:13.718Z",
+          "LastModifiedDate": "2026-04-02T16:24:25.476Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-69227",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP vulnerable to DoS when bypassing asserts",
+          "Description": "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Versions 3.13.2 and below allow for an infinite loop to occur when assert statements are bypassed, resulting in a DoS attack when processing a POST body. If optimizations are enabled (-O or PYTHONOPTIMIZE=1), and the application includes a handler that uses the Request.post() method, then an attacker may be able to execute a DoS attack with a specially crafted message. This issue is fixed in version 3.13.3.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-69227",
+          "CweIDs": [
+            "CWE-835"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.6
+            }
+          },
+          "PublishedDate": "2026-01-05T23:19:31.396Z",
+          "LastModifiedDate": "2026-01-06T19:02:48.192Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34516",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "AIOHTTP has a Multipart Header Size Bypass",
+          "Description": "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, a response with an excessive number of multipart headers may be allowed to use more memory than intended, potentially allowing a DoS vulnerability. This issue has been patched in version 3.13.4.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34516",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-04-01T20:13:04.893Z",
+          "LastModifiedDate": "2026-04-04T03:11:58.583Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2025-69225",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.3",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "AIOHTTP has unicode match groups in regexes for ASCII protocol elements",
+          "Description": "AIOHTTP has unicode match groups in regexes for ASCII protocol elements",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-69225",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.7
+            }
+          },
+          "PublishedDate": "2026-01-05T23:16:19.158Z",
+          "LastModifiedDate": "2026-01-06T19:02:59.048Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34519",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "AIOHTTP has HTTP response splitting via \\r in reason phrase",
+          "Description": "AIOHTTP is an asynchronous HTTP client/server framework for asyncio and Python. Prior to version 3.13.4, an attacker who controls the reason parameter when creating a Response may be able to inject extra headers or similar exploits. This issue has been patched in version 3.13.4.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34519",
+          "CweIDs": [
+            "CWE-113"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.7
+            }
+          },
+          "PublishedDate": "2026-04-01T20:26:25.553Z",
+          "LastModifiedDate": "2026-04-02T15:40:13.945Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34515",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "AIOHTTP affected by UNC SSRF/NTLMv2 Credential Theft/Local File Read in static resource handler on Windows",
+          "Description": "AIOHTTP affected by UNC SSRF/NTLMv2 Credential Theft/Local File Read in static resource handler on Windows",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-34515",
+          "CweIDs": [
+            "CWE-36",
+            "CWE-918"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.6
+            }
+          },
+          "PublishedDate": "2026-04-01T20:10:48.164Z",
+          "LastModifiedDate": "2026-04-02T15:38:45.215Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-pjjw-qhg8-p2p9",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.8.6",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "aiohttp has vulnerable dependency that is vulnerable to request smuggling",
+          "Description": "aiohttp has vulnerable dependency that is vulnerable to request smuggling",
+          "PrimaryURL": "https://github.com/advisories/GHSA-pjjw-qhg8-p2p9",
+          "CweIDs": [],
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-49081",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.9.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "aiohttp's ClientSession is vulnerable to CRLF injection via version",
+          "Description": "aiohttp's ClientSession is vulnerable to CRLF injection via version",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-49081",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2023-11-30T06:56:26.348Z",
+          "LastModifiedDate": "2025-11-04T18:19:34.328Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-49082",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.9.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "aiohttp's ClientSession is vulnerable to CRLF injection via method",
+          "Description": "aiohttp's ClientSession is vulnerable to CRLF injection via method",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-49082",
+          "CweIDs": [
+            "CWE-93",
+            "CWE-20"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2023-11-29T20:07:29.341Z",
+          "LastModifiedDate": "2025-11-04T18:19:35.587Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "GHSA-rwqr-c348-m5wr",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "MEDIUM",
+          "Title": "Withdrawn: Denial of Service in aiohttp",
+          "Description": "Withdrawn: Denial of Service in aiohttp",
+          "PrimaryURL": "https://github.com/advisories/GHSA-rwqr-c348-m5wr",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2021-21330",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.7.4",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "`aiohttp` Open Redirect vulnerability (`normalize_path_middleware` middleware)",
+          "Description": "`aiohttp` Open Redirect vulnerability (`normalize_path_middleware` middleware)",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-21330",
+          "CweIDs": [
+            "CWE-601"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.1
+            }
+          },
+          "PublishedDate": "2021-02-26T02:15:15.000Z",
+          "LastModifiedDate": "2024-08-03T18:09:15.080Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-22815",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.13.4",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "aiohttp allows unlimited trailer headers, leading to possible uncapped memory usage",
+          "Description": "aiohttp allows unlimited trailer headers, leading to possible uncapped memory usage",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-22815",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-770"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.9
+            }
+          },
+          "PublishedDate": "2026-04-01T20:08:08.800Z",
+          "LastModifiedDate": "2026-04-04T03:10:24.396Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "CVE-2023-47641",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "3.8.0",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "Aiohttp has inconsistent interpretation of `Content-Length` vs",
+          "Description": "Aiohttp has inconsistent interpretation of `Content-Length` vs. `Transfer-Encoding` differing in C and Python fallbacks",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-47641",
+          "CweIDs": [
+            "CWE-444"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.4
+            }
+          },
+          "PublishedDate": "2023-11-14T20:44:08.989Z",
+          "LastModifiedDate": "2025-11-03T20:36:08.200Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        },
+        {
+          "VulnerabilityID": "PYSEC-2022-43059",
+          "PkgName": "aiohttp",
+          "InstalledVersion": "3.7.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "MEDIUM",
+          "Title": "",
+          "Description": "",
+          "PrimaryURL": "",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "aiohttp@3.7.0",
+          "Name": "aiohttp",
+          "Version": "3.7.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 33,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 1,
+      "HIGH": 4,
+      "MEDIUM": 18,
+      "LOW": 9,
+      "UNKNOWN": 1
+    },
+    "ManualReview": []
+  }
+}

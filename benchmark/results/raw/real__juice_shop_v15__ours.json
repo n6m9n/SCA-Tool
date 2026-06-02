@@ -1,0 +1,2932 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T21:15:14.169785+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/real_repos/juice_shop_v15",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "source_imports",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2020-7791",
+          "PkgName": "i18n",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.1.15",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "This affects the package i18n before 2",
+          "Description": "This affects the package i18n before 2.1.15. Vulnerability arises out of insufficient handling of erroneous language tags in src/i18n/Concrete/TextLocalizer.cs and src/i18n/LocalizedApplication.cs.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-7791",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2020-12-11T16:55:13.146Z",
+          "LastModifiedDate": "2024-09-16T17:14:30.053Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package `i18n` was introduced in version 2.0, and the provided code snippet is consistent with a version prior to that."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-4231",
+          "PkgName": "@angular/core",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "11.0.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Angular vulnerable to Cross-site Scripting",
+          "Description": "A vulnerability was found in Angular up to 11.0.4/11.1.0-next.2. It has been classified as problematic. Affected is the handling of comments. The manipulation leads to cross site scripting. It is possible to launch the attack remotely but it might require an authentication first. Upgrading to version 11.0.5 and 11.1.0-next.3 is able to address this issue. The name of the patch is ba8da742e3b243e8f43d4c63aa842b44e14f2b09. It is recommended to upgrade the affected component.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-4231",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.4
+            }
+          },
+          "PublishedDate": "2022-05-26T07:10:14.000Z",
+          "LastModifiedDate": "2025-04-15T14:38:13.128Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of Angular's testing utilities, which are part of the `@angular/core/testing` package. The version range is constrained by the fact that it includes specific imports like `HttpClientTestingModule`, `MatToolbarModule`, and others, all of which were introduced in Angular 2.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-22610",
+          "PkgName": "@angular/core",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "21.1.0-rc.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Angular has XSS Vulnerability via Unsanitized SVG Script Attributes",
+          "Description": "Angular has XSS Vulnerability via Unsanitized SVG Script Attributes",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-22610",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.5
+            }
+          },
+          "PublishedDate": "2026-01-10T03:35:40.727Z",
+          "LastModifiedDate": "2026-02-26T15:04:50.480Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of Angular's testing utilities, which are part of the `@angular/core/testing` package. The version range is constrained by the fact that it includes specific imports like `HttpClientTestingModule`, `MatToolbarModule`, and others, all of which were introduced in Angular 2.x."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-27970",
+          "PkgName": "@angular/core",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "21.2.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Angular i18n vulnerable to Cross-Site Scripting",
+          "Description": "Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. Versions prior to 21.2.0, 21.1.16, 20.3.17, and 19.2.19 have a cross-Site scripting vulnerability in the Angular internationalization (i18n) pipeline. In ICU messages (International Components for Unicode), HTML from translated content was not properly sanitized and could execute arbitrary JavaScript. Angular i18n typically involves three steps, extracting all messa",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-27970",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2026-02-26T02:03:43.811Z",
+          "LastModifiedDate": "2026-02-26T14:47:38.387Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of Angular's testing utilities, which are part of the `@angular/core/testing` package. The version range is constrained by the fact that it includes specific imports like `HttpClientTestingModule`, `MatToolbarModule`, and others, all of which were introduced in Angular 2.x."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-2pr6-76vf-7546",
+          "PkgName": "js-yaml",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.13.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Denial of Service in js-yaml",
+          "Description": "Denial of Service in js-yaml",
+          "PrimaryURL": "https://github.com/advisories/GHSA-2pr6-76vf-7546",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          },
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package is imported and used in multiple files, including the `express-rate-limit` module which has a version range of <3,<4."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-8j8c-7jfh-h6hx",
+          "PkgName": "js-yaml",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.13.1",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Code Injection in js-yaml",
+          "Description": "Code Injection in js-yaml",
+          "PrimaryURL": "https://github.com/advisories/GHSA-8j8c-7jfh-h6hx",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package is imported and used in multiple files, including the `express-rate-limit` module which has a version range of <3,<4."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2025-64718",
+          "PkgName": "js-yaml",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.1.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "js-yaml has prototype pollution in merge (<<)",
+          "Description": "js-yaml is a JavaScript YAML parser and dumper. In js-yaml before 4.1.1 and 3.14.2, it's possible for an attacker to modify the prototype of the result of a parsed yaml document via prototype pollution (`__proto__`). All users who parse untrusted yaml documents may be impacted. The problem is patched in js-yaml 4.1.1 and 3.14.2. Users can protect against this kind of attack on the server by using `node --disable-proto=delete` or `deno` (in Deno, pollution protection is on by default).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-64718",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2025-11-13T15:32:44.634Z",
+          "LastModifiedDate": "2026-01-29T22:08:30.431Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package is imported and used in multiple files, including the `express-rate-limit` module which has a version range of <3,<4."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2013-4660",
+          "PkgName": "js-yaml",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.0.5",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Deserialization Code Execution in js-yaml",
+          "Description": "The JS-YAML module before 2.0.5 for Node.js parses input without properly considering the unsafe !!js/function tag, which allows remote attackers to execute arbitrary code via a crafted string that triggers an eval operation.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2013-4660",
+          "CweIDs": [],
+          "PublishedDate": "2013-06-28T14:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T02:11:39.386Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package is imported and used in multiple files, including the `express-rate-limit` module which has a version range of <3,<4."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-27h2-hvpr-p74q",
+          "PkgName": "jsonwebtoken",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "jsonwebtoken has insecure input validation in jwt",
+          "Description": "jsonwebtoken has insecure input validation in jwt.verify function",
+          "PrimaryURL": "https://github.com/advisories/GHSA-27h2-hvpr-p74q",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.6
+            }
+          },
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'jsonwebtoken' and the specific import statements indicate that the code is using an older version of `jsonwebtoken`."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-23539",
+          "PkgName": "jsonwebtoken",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "jsonwebtoken unrestricted key type could lead to legacy keys usage ",
+          "Description": "jsonwebtoken unrestricted key type could lead to legacy keys usage ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-23539",
+          "CweIDs": [
+            "CWE-327"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PublishedDate": "2022-12-22T23:20:47.855Z",
+          "LastModifiedDate": "2025-04-15T13:31:34.538Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'jsonwebtoken' and the specific import statements indicate that the code is using an older version of `jsonwebtoken`."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2015-9235",
+          "PkgName": "jsonwebtoken",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.2.2",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Verification Bypass in jsonwebtoken",
+          "Description": "In jsonwebtoken node module before 4.2.2 it is possible for an attacker to bypass verification when a token digitally signed with an asymmetric key (RS/ES family) of algorithms but instead the attacker send a token digitally signed with a symmetric algorithm (HS* family).",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2015-9235",
+          "CweIDs": [
+            "CWE-20"
+          ],
+          "PublishedDate": "2018-05-29T20:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T23:05:54.010Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'jsonwebtoken' and the specific import statements indicate that the code is using an older version of `jsonwebtoken`."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-23541",
+          "PkgName": "jsonwebtoken",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "jsonwebtoken's insecure implementation of key retrieval function could lead to Forgeable Public/Private Tokens from RSA ",
+          "Description": "jsonwebtoken's insecure implementation of key retrieval function could lead to Forgeable Public/Private Tokens from RSA to HMAC",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-23541",
+          "CweIDs": [
+            "CWE-287",
+            "CWE-1259"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          },
+          "PublishedDate": "2022-12-22T17:52:22.173Z",
+          "LastModifiedDate": "2025-02-13T16:32:22.327Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'jsonwebtoken' and the specific import statements indicate that the code is using an older version of `jsonwebtoken`."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-23540",
+          "PkgName": "jsonwebtoken",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "9.0.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "jsonwebtoken vulnerable to signature validation bypass due to insecure default algorithm in jwt",
+          "Description": "jsonwebtoken vulnerable to signature validation bypass due to insecure default algorithm in jwt.verify()",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-23540",
+          "CweIDs": [
+            "CWE-287"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.4
+            }
+          },
+          "PublishedDate": "2022-12-22T18:02:24.770Z",
+          "LastModifiedDate": "2025-02-13T16:32:21.578Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'jsonwebtoken' and the specific import statements indicate that the code is using an older version of `jsonwebtoken`."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-25537",
+          "PkgName": "jsonwebtoken",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "10.3.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "jsonwebtoken is a JWT lib in rust",
+          "Description": "jsonwebtoken is a JWT lib in rust. Prior to version 10.3.0, there is a Type Confusion vulnerability in jsonwebtoken, specifically, in its claim validation logic. When a standard claim (such as nbf or exp) is provided with an incorrect JSON type (Like a String instead of a Number), the library\u2019s internal parsing mechanism marks the claim as \u201cFailedToParse\u201d. Crucially, the validation logic treats this \u201cFailedToParse\u201d state identically to \u201cNotPresent\u201d. This means that if a check is enabled (like: v",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-25537",
+          "CweIDs": [
+            "CWE-843"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          },
+          "PublishedDate": "2026-02-04T21:31:53.511Z",
+          "LastModifiedDate": "2026-02-05T20:52:48.021Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'jsonwebtoken' and the specific import statements indicate that the code is using an older version of `jsonwebtoken`."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23337",
+          "PkgName": "lodash",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Command Injection in lodash",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Command Injection via the template function.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23337",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.2
+            }
+          },
+          "PublishedDate": "2021-02-15T12:15:14.715Z",
+          "LastModifiedDate": "2024-09-16T19:15:17.074Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The import statement `import { isString } from 'lodash'` suggests lodash version <2.0, as the `isString` method was added in that version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2018-16487",
+          "PkgName": "lodash",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.17.11",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "A prototype pollution vulnerability was found in lodash <4.17.11 where the functions merge, mergeWith, and defaultsDeep can be tricked into adding or modifying properties of Object.prototype.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-16487",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "PublishedDate": "2019-02-01T18:00:00.000Z",
+          "LastModifiedDate": "2024-08-05T10:24:32.702Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The import statement `import { isString } from 'lodash'` suggests lodash version <2.0, as the `isString` method was added in that version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-2950",
+          "PkgName": "lodash",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.18.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "lodash vulnerable to Prototype Pollution via array path bypass in `_",
+          "Description": "lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-2950",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2026-03-31T19:18:35.796Z",
+          "LastModifiedDate": "2026-04-01T13:43:21.491Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The import statement `import { isString } from 'lodash'` suggests lodash version <2.0, as the `isString` method was added in that version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2018-3721",
+          "PkgName": "lodash",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.17.5",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "lodash node module before 4.17.5 suffers from a Modification of Assumed-Immutable Data (MAID) vulnerability via defaultsDeep, merge, and mergeWith functions, which allows a malicious user to modify the prototype of \"Object\" via __proto__, causing the addition or modification of an existing property that will exist on all objects.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2018-3721",
+          "CweIDs": [
+            "CWE-471"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.5
+            }
+          },
+          "PublishedDate": "2018-06-07T02:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T22:34:54.590Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The import statement `import { isString } from 'lodash'` suggests lodash version <2.0, as the `isString` method was added in that version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2019-10744",
+          "PkgName": "lodash",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.17.12",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Prototype Pollution in lodash",
+          "Description": "Versions of lodash lower than 4.17.12 are vulnerable to Prototype Pollution. The function defaultsDeep could be tricked into adding or modifying properties of Object.prototype using a constructor payload.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-10744",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2019-07-25T23:43:03.000Z",
+          "LastModifiedDate": "2024-08-04T22:32:01.271Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The import statement `import { isString } from 'lodash'` suggests lodash version <2.0, as the `isString` method was added in that version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2019-1010266",
+          "PkgName": "lodash",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.17.11",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "lodash prior to 4",
+          "Description": "lodash prior to 4.17.11 is affected by: CWE-400: Uncontrolled Resource Consumption. The impact is: Denial of service. The component is: Date handler. The attack vector is: Attacker provides very long strings, which the library attempts to match using a regular expression. The fixed version is: 4.17.11.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-1010266",
+          "CweIDs": [
+            "CWE-400"
+          ],
+          "PublishedDate": "2019-07-17T20:25:30.000Z",
+          "LastModifiedDate": "2024-08-05T03:07:18.476Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The import statement `import { isString } from 'lodash'` suggests lodash version <2.0, as the `isString` method was added in that version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-8203",
+          "PkgName": "lodash",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.17.20",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Prototype pollution attack when using _",
+          "Description": "Prototype pollution attack when using _.zipObjectDeep in lodash before 4.17.20.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-8203",
+          "CweIDs": [
+            "CWE-770"
+          ],
+          "PublishedDate": "2020-07-15T16:10:27.000Z",
+          "LastModifiedDate": "2024-08-04T09:56:28.214Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The import statement `import { isString } from 'lodash'` suggests lodash version <2.0, as the `isString` method was added in that version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-28500",
+          "PkgName": "lodash",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.17.21",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Lodash versions prior to 4",
+          "Description": "Lodash versions prior to 4.17.21 are vulnerable to Regular Expression Denial of Service (ReDoS) via the toNumber, trim and trimEnd functions.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-28500",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-02-15T11:10:16.225Z",
+          "LastModifiedDate": "2024-09-16T22:15:52.206Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The import statement `import { isString } from 'lodash'` suggests lodash version <2.0, as the `isString` method was added in that version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-23567",
+          "PkgName": "colors",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "Infinite Loop in colors",
+          "Description": "The package colors after 1.4.0 are vulnerable to Denial of Service (DoS) that was introduced through an infinite loop in the americanFlag module. Unfortunately this appears to have been a purposeful attempt by a maintainer of colors to make the package unusable, other maintainers' controls over this package appear to have been revoked in an attempt to prevent them from fixing the issue. Vulnerable Code js for (let i = 666; i < Infinity; i++;) { Alternative Remediation Suggested * Pin dependancy ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-23567",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-01-14T20:05:12.771Z",
+          "LastModifiedDate": "2024-09-16T22:45:02.325Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the import statement for 'colors/safe', which suggests it is using an older version of the package that does not support newer features or changes."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-25887",
+          "PkgName": "sanitize-html",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.7.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Sanitize-html Vulnerable To REDoS Attacks",
+          "Description": "The package sanitize-html before 2.7.1 are vulnerable to Regular Expression Denial of Service (ReDoS) due to insecure global regular expression replacement logic of HTML comment removal.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-25887",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2022-08-30T05:00:20.149Z",
+          "LastModifiedDate": "2024-09-17T03:07:00.082Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package import statement for `sanitizeHtmlLib` shows version <2.0, indicating that the code is consistent with an older version of the `sanitize-html` package."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-26540",
+          "PkgName": "sanitize-html",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.3.2",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Improper Input Validation in sanitize-html",
+          "Description": "Apostrophe Technologies sanitize-html before 2.3.2 does not properly validate the hostnames set by the \"allowedIframeHostnames\" option when the \"allowIframeRelativeUrls\" is set to true, which allows attackers to bypass hostname whitelist for iframe element, related using an src value that starts with \"/\\\\example.com\".",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-26540",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-02-08T16:16:07.000Z",
+          "LastModifiedDate": "2024-08-03T20:26:25.388Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package import statement for `sanitizeHtmlLib` shows version <2.0, indicating that the code is consistent with an older version of the `sanitize-html` package."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-26539",
+          "PkgName": "sanitize-html",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.3.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Improper Input Validation in sanitize-html",
+          "Description": "Apostrophe Technologies sanitize-html before 2.3.1 does not properly handle internationalized domain name (IDN) which could allow an attacker to bypass hostname whitelist validation set by the \"allowedIframeHostnames\" option.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-26539",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2021-02-08T16:16:06.000Z",
+          "LastModifiedDate": "2024-08-03T20:26:25.401Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package import statement for `sanitizeHtmlLib` shows version <2.0, indicating that the code is consistent with an older version of the `sanitize-html` package."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-21501",
+          "PkgName": "sanitize-html",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.12.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "sanitize-html Information Exposure vulnerability",
+          "Description": "Versions of the package sanitize-html before 2.12.1 are vulnerable to Information Exposure when used on the backend and with the style attribute allowed, allowing enumeration of files in the system (including project dependencies). An attacker could exploit this vulnerability to gather details about the file system structure and dependencies of the targeted server.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-21501",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2024-02-24T05:00:02.731Z",
+          "LastModifiedDate": "2025-02-13T17:33:15.082Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package import statement for `sanitizeHtmlLib` shows version <2.0, indicating that the code is consistent with an older version of the `sanitize-html` package."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-40186",
+          "PkgName": "sanitize-html",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.17.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "ApostropheCMS is an open-source Node",
+          "Description": "ApostropheCMS is an open-source Node.js content management system. A regression introduced in commit 49d0bb7, included in versions 2.17.1 of the ApostropheCMS-maintained sanitize-html package bypasses allowedTags enforcement for text inside nonTextTagsArray elements (textarea and option). ApostropheCMS version 4.28.0 is affected through its dependency on the vulnerable sanitize-html version. The code at packages/sanitize-html/index.js:569-573 incorrectly assumes that htmlparser2 does not decode ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-40186",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.1
+            }
+          },
+          "PublishedDate": "2026-04-15T20:15:12.333Z",
+          "LastModifiedDate": "2026-04-16T14:15:41.275Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package import statement for `sanitizeHtmlLib` shows version <2.0, indicating that the code is consistent with an older version of the `sanitize-html` package."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-24001",
+          "PkgName": "diff",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "8.0.3",
+          "Status": "fixed",
+          "Severity": "LOW",
+          "Title": "jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch",
+          "Description": "jsdiff has a Denial of Service vulnerability in parsePatch and applyPatch",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-24001",
+          "CweIDs": [
+            "CWE-400",
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 2.7
+            }
+          },
+          "PublishedDate": "2026-01-22T02:23:44.059Z",
+          "LastModifiedDate": "2026-02-03T16:03:16.859Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `require('diff')`, which indicates it is using an older version of the `diff` package that does not support newer features or changes in behavior."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-h6ch-v84p-w6p9",
+          "PkgName": "diff",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.5.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Regular Expression Denial of Service (ReDoS)",
+          "Description": "Regular Expression Denial of Service (ReDoS)",
+          "PrimaryURL": "https://github.com/advisories/GHSA-h6ch-v84p-w6p9",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `require('diff')`, which indicates it is using an older version of the `diff` package that does not support newer features or changes in behavior."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-13278",
+          "PkgName": "diff",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.0.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Incorrect Authorization vulnerability in Drupal Diff allows Functionality Misuse",
+          "Description": "Incorrect Authorization vulnerability in Drupal Diff allows Functionality Misuse.This issue affects Diff: from 0.0.0 before 1.8.0.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-13278",
+          "CweIDs": [
+            "CWE-863"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          },
+          "PublishedDate": "2025-01-09T19:31:12.862Z",
+          "LastModifiedDate": "2025-01-10T16:31:14.194Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `require('diff')`, which indicates it is using an older version of the `diff` package that does not support newer features or changes in behavior."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-15084",
+          "PkgName": "express-jwt",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Authorization bypass in express-jwt",
+          "Description": "In express-jwt (NPM package) up and including version 5.3.3, the algorithms entry to be specified in the configuration is not being enforced. When algorithms is not specified in the configuration, with the combination of jwks-rsa, it may lead to authorization bypass. You are affected by this vulnerability if all of the following conditions apply: - You are using express-jwt - You do not have **algorithms** configured in your express-jwt configuration. - You are using libraries such as jwks-rsa a",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-15084",
+          "CweIDs": [
+            "CWE-285"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.7
+            }
+          },
+          "PublishedDate": "2020-06-30T16:10:12.000Z",
+          "LastModifiedDate": "2024-08-04T13:08:21.793Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package uses the 'express-jwt' import, which indicates it is being used in an older version of express-jwt."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-36361",
+          "PkgName": "pug",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.0.3",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Pug allows JavaScript code execution if an application accepts untrusted input",
+          "Description": "Pug allows JavaScript code execution if an application accepts untrusted input",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-36361",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.8
+            }
+          },
+          "PublishedDate": "2024-05-24T06:04:19.211Z",
+          "LastModifiedDate": "2025-02-13T15:59:18.755Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet exercises the `pug` package, which suggests it is using an older version of Pug that does not support features present in newer versions."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2021-21353",
+          "PkgName": "pug",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.0.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Remote code execution via the `pretty` option",
+          "Description": "Pug is an npm package which is a high-performance template engine.  In pug before version 3.0.1, if a remote attacker was able to control the `pretty` option of the pug compiler, e.g. if you spread a user provided object such as the query parameters of a request into the pug template inputs, it was possible for them to achieve remote code execution on the node.js backend. This is fixed in version 3.0.1.  This advisory applies to multiple pug packages including \"pug\", \"pug-code-gen\".  pug-code-ge",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2021-21353",
+          "CweIDs": [
+            "CWE-74"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 6.8
+            }
+          },
+          "PublishedDate": "2021-03-03T01:50:18.000Z",
+          "LastModifiedDate": "2025-04-16T22:10:03.957Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet exercises the `pug` package, which suggests it is using an older version of Pug that does not support features present in newer versions."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-25883",
+          "PkgName": "semver",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "7.5.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "semver vulnerable to Regular Expression Denial of Service",
+          "Description": "Versions of the package semver before 7.5.2 are vulnerable to Regular Expression Denial of Service (ReDoS) via the function new Range, when untrusted user data is provided as a range.\r\r\r",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-25883",
+          "CweIDs": [
+            "CWE-1333"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2023-06-21T05:00:03.352Z",
+          "LastModifiedDate": "2024-12-06T16:55:09.228Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'semver' is imported and used in the snippets, indicating it is being utilized by the codebase. The specific version range of semver (16 - 20) is checked for consistency with the supported Node.js versions."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2015-8855",
+          "PkgName": "semver",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.3.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Regular Expression Denial of Service in semver",
+          "Description": "The semver package before 4.3.2 for Node.js allows attackers to cause a denial of service (CPU consumption) via a long version string, aka a \"regular expression denial of service (ReDoS).\"",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2015-8855",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2017-01-23T21:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T08:29:22.086Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'semver' is imported and used in the snippets, indicating it is being utilized by the codebase. The specific version range of semver (16 - 20) is checked for consistency with the supported Node.js versions."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2024-38355",
+          "PkgName": "socket.io",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.5.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "socket",
+          "Description": "Socket.IO is an open source, real-time, bidirectional, event-based, communication framework. A specially crafted Socket.IO packet can trigger an uncaught exception on the Socket.IO server, thus killing the Node.js process. This issue is fixed by commit `15af22fc22` which has been included in `socket.io@4.6.2` (released in May 2023). The fix was backported in the 2.x branch as well with commit `d30630ba10`. Users are advised to upgrade. Users unable to upgrade may attach a listener for the \"error",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2024-38355",
+          "CweIDs": [
+            "CWE-20",
+            "CWE-754"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.3
+            }
+          },
+          "PublishedDate": "2024-06-19T19:48:50.193Z",
+          "LastModifiedDate": "2024-09-03T20:35:40.515Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `require('socket.io')(server)` and `global.io = io`, which are specific to versions <2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-28481",
+          "PkgName": "socket.io",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.4.0",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "CORS misconfiguration in socket",
+          "Description": "The package socket.io before 2.4.0 are vulnerable to Insecure Defaults due to CORS Misconfiguration. All domains are whitelisted by default.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2020-28481",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 4.3
+            }
+          },
+          "PublishedDate": "2021-01-19T14:45:17.064Z",
+          "LastModifiedDate": "2024-09-16T20:11:33.987Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `require('socket.io')(server)` and `global.io = io`, which are specific to versions <2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2007-2405",
+          "PkgName": "pdfkit",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "UNKNOWN",
+          "Title": "Integer underflow in Preview in PDFKit on Apple Mac OS X 10",
+          "Description": "Integer underflow in Preview in PDFKit on Apple Mac OS X 10.4.10 allows remote attackers to execute arbitrary code via a crafted PDF file.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2007-2405",
+          "CweIDs": [],
+          "PublishedDate": "2007-08-03T10:00:00.000Z",
+          "LastModifiedDate": "2024-08-07T13:33:28.679Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'pdfkit' was introduced in version 1.0, and the provided code snippet shows usage that is consistent with this earlier version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2022-25765",
+          "PkgName": "pdfkit",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "",
+          "Status": "affected",
+          "Severity": "HIGH",
+          "Title": "The package pdfkit from 0",
+          "Description": "The package pdfkit from 0.0.0 are vulnerable to Command Injection where the URL is not properly sanitized.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-25765",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.3
+            }
+          },
+          "PublishedDate": "2022-09-09T05:00:15.097Z",
+          "LastModifiedDate": "2024-09-16T16:47:50.441Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package 'pdfkit' was introduced in version 1.0, and the provided code snippet shows usage that is consistent with this earlier version."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2025-66035",
+          "PkgName": "@angular/common",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "21.0.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Angular is Vulnerable to XSRF Token Leakage via Protocol-Relative URLs in Angular HTTP Client",
+          "Description": "Angular is Vulnerable to XSRF Token Leakage via Protocol-Relative URLs in Angular HTTP Client",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-66035",
+          "CweIDs": [
+            "CWE-201",
+            "CWE-359"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.7
+            }
+          },
+          "PublishedDate": "2025-11-26T22:18:35.692Z",
+          "LastModifiedDate": "2025-11-28T18:29:18.578Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of specific Angular modules and services that are only available in versions prior to 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2025-65945",
+          "PkgName": "jws",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.2.3",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "auth0/node-jws Improperly Verifies HMAC Signature",
+          "Description": "auth0/node-jws is a JSON Web Signature implementation for Node.js. In versions 3.2.2 and earlier and version 4.0.0, auth0/node-jws has an improper signature verification vulnerability when using the HS256 algorithm under specific conditions. Applications are affected when they use the jws.createVerify() function for HMAC algorithms and use user-provided data from the JSON Web Signature protected header or payload in HMAC secret lookup routines, which can allow attackers to bypass signature verif",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-65945",
+          "CweIDs": [
+            "CWE-347"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2025-12-04T18:45:37.517Z",
+          "LastModifiedDate": "2025-12-05T18:31:52.043Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package `jws` was introduced in version 1.0, and the provided snippets are from versions prior to that."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-1000223",
+          "PkgName": "jws",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.0.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Forgeable Public/Private Tokens in jws",
+          "Description": "Forgeable Public/Private Tokens in jws",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-1000223",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.7
+            }
+          },
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package `jws` was introduced in version 1.0, and the provided snippets are from versions prior to that."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-3520",
+          "PkgName": "multer",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.1.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Multer Vulnerable to Denial of Service via Uncontrolled Recursion",
+          "Description": "Multer Vulnerable to Denial of Service via Uncontrolled Recursion",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-3520",
+          "CweIDs": [
+            "CWE-674"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.7
+            }
+          },
+          "PublishedDate": "2026-03-04T16:17:18.962Z",
+          "LastModifiedDate": "2026-03-04T17:12:25.815Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `multer`, which is a versioned package that has specific methods and attributes for handling file uploads. The presence of `multer` in this context indicates it is being used with an older version, likely less than 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2025-7338",
+          "PkgName": "multer",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.0.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Multer vulnerable to Denial of Service via unhandled exception from malformed request",
+          "Description": "Multer vulnerable to Denial of Service via unhandled exception from malformed request",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-7338",
+          "CweIDs": [
+            "CWE-248"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2025-07-17T15:26:45.427Z",
+          "LastModifiedDate": "2025-07-17T16:48:43.154Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `multer`, which is a versioned package that has specific methods and attributes for handling file uploads. The presence of `multer` in this context indicates it is being used with an older version, likely less than 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2025-48997",
+          "PkgName": "multer",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.0.1",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Multer vulnerable to Denial of Service via unhandled exception",
+          "Description": "Multer vulnerable to Denial of Service via unhandled exception",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2025-48997",
+          "CweIDs": [
+            "CWE-248"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.7
+            }
+          },
+          "PublishedDate": "2025-06-03T18:21:59.527Z",
+          "LastModifiedDate": "2025-06-03T18:30:13.178Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `multer`, which is a versioned package that has specific methods and attributes for handling file uploads. The presence of `multer` in this context indicates it is being used with an older version, likely less than 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-2359",
+          "PkgName": "multer",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Multer vulnerable to Denial of Service via resource exhaustion",
+          "Description": "Multer vulnerable to Denial of Service via resource exhaustion",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-2359",
+          "CweIDs": [
+            "CWE-772"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.7
+            }
+          },
+          "PublishedDate": "2026-02-27T15:42:08.088Z",
+          "LastModifiedDate": "2026-02-27T17:13:17.930Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `multer`, which is a versioned package that has specific methods and attributes for handling file uploads. The presence of `multer` in this context indicates it is being used with an older version, likely less than 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-3304",
+          "PkgName": "multer",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.1.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Multer vulnerable to Denial of Service via incomplete cleanup",
+          "Description": "Multer vulnerable to Denial of Service via incomplete cleanup",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-3304",
+          "CweIDs": [
+            "CWE-459"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.7
+            }
+          },
+          "PublishedDate": "2026-02-27T15:44:37.187Z",
+          "LastModifiedDate": "2026-02-27T17:12:45.375Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The code snippet shows the use of `multer`, which is a versioned package that has specific methods and attributes for handling file uploads. The presence of `multer` in this context indicates it is being used with an older version, likely less than 2.0."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2019-10749",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.35.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "SQL Injection in sequelize",
+          "Description": "sequelize before version 3.35.1 allows attackers to perform a SQL Injection due to the JSON path keys not being properly sanitized in the Postgres dialect.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-10749",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2019-10-29T16:06:05.000Z",
+          "LastModifiedDate": "2024-08-04T22:32:01.594Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-10553",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.0.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Potential SQL Injection in sequelize",
+          "Description": "sequelize is an Object-relational mapping, or a middleman to convert things from Postgres, MySQL, MariaDB, SQLite and Microsoft SQL Server into usable data for NodeJS. A fix was pushed out that fixed potential SQL injection in sequelize 2.1.3 and earlier.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-10553",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "PublishedDate": "2018-05-31T20:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T00:16:46.372Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-22580",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.28.1",
+          "Status": "fixed",
+          "Severity": "MEDIUM",
+          "Title": "Sequelize information disclosure vulnerability",
+          "Description": "Due to improper input filtering in the sequalize js library, can malicious queries lead to sensitive information disclosure.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-22580",
+          "CweIDs": [
+            "CWE-200"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.3
+            }
+          },
+          "PublishedDate": "2023-02-16T14:11:35.881Z",
+          "LastModifiedDate": "2025-04-01T04:48:15.605Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-8mwq-mj73-qv68",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.29.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Duplicate advisory: Sequelize vulnerable to Improper Filtering of Special Elements",
+          "Description": "Duplicate advisory: Sequelize vulnerable to Improper Filtering of Special Elements",
+          "PrimaryURL": "https://github.com/advisories/GHSA-8mwq-mj73-qv68",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 10.0
+            }
+          },
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-10550",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.17.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "SQL Injection in sequelize",
+          "Description": "sequelize is an Object-relational mapping, or a middleman to convert things from Postgres, MySQL, MariaDB, SQLite and Microsoft SQL Server into usable data for NodeJS If user input goes into the `limit` or `order` parameters, a malicious user can put in their own SQL statements. This affects sequelize 3.16.0 and earlier.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-10550",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "PublishedDate": "2018-05-31T20:00:00.000Z",
+          "LastModifiedDate": "2024-09-16T23:31:50.320Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2016-10556",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.20.0",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "SQL Injection in sequelize",
+          "Description": "sequelize is an Object-relational mapping, or a middleman to convert things from Postgres, MySQL, MariaDB, SQLite and Microsoft SQL Server into usable data for NodeJS In Postgres, SQLite, and Microsoft SQL Server there is an issue where arrays are treated as strings and improperly escaped. This causes potential SQL injection in sequelize 3.19.3 and earlier, where a malicious user could put `[\"test\", \"'); DELETE TestTable WHERE Id = 1 --')\"]` inside of ``` database.query('SELECT * FROM TestTable ",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2016-10556",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2018-05-29T20:00:00.000Z",
+          "LastModifiedDate": "2024-09-17T03:47:51.757Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-22578",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.29.0",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Sequelize - Default support for \u201craw attributes\u201d when using parentheses",
+          "Description": "Sequelize - Default support for \u201craw attributes\u201d when using parentheses",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-22578",
+          "CweIDs": [
+            "CWE-790"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 10.0
+            }
+          },
+          "PublishedDate": "2023-02-16T14:11:36.631Z",
+          "LastModifiedDate": "2025-04-01T04:48:17.055Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-fw4p-36j9-rrj3",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.44.4",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "Denial of Service in sequelize",
+          "Description": "Denial of Service in sequelize",
+          "PrimaryURL": "https://github.com/advisories/GHSA-fw4p-36j9-rrj3",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2019-10748",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "3.35.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "SQL Injection in sequelize",
+          "Description": "Sequelize all versions prior to 3.35.1, 4.44.3, and 5.8.11 are vulnerable to SQL Injection due to JSON path keys not being properly escaped for the MySQL/MariaDB dialects.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-10748",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2019-10-28T21:42:45.000Z",
+          "LastModifiedDate": "2024-08-04T22:32:01.529Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2019-10752",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.44.3",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "SQL Injection in sequelize",
+          "Description": "Sequelize, all versions prior to version 4.44.3 and 5.15.1, is vulnerable to SQL Injection due to sequelize.json() helper function not escaping values properly when formatting sub paths for JSON queries for MySQL, MariaDB and SQLite.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2019-10752",
+          "CweIDs": [],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          },
+          "PublishedDate": "2019-10-17T18:12:43.000Z",
+          "LastModifiedDate": "2024-08-04T22:32:01.546Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-22579",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.28.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Unsafe fall-through in getWhereConditions",
+          "Description": "Due to improper parameter filtering in the sequalize js library, can a attacker peform injection.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-22579",
+          "CweIDs": [
+            "CWE-843"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.9
+            }
+          },
+          "PublishedDate": "2023-02-16T14:11:37.235Z",
+          "LastModifiedDate": "2025-04-01T04:48:14.582Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "GHSA-wfp9-vr4j-f49j",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "4.12.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "NoSQL Injection in sequelize",
+          "Description": "NoSQL Injection in sequelize",
+          "PrimaryURL": "https://github.com/advisories/GHSA-wfp9-vr4j-f49j",
+          "CweIDs": [],
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-25813",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.19.1",
+          "Status": "fixed",
+          "Severity": "CRITICAL",
+          "Title": "Sequelize vulnerable to SQL Injection via replacements",
+          "Description": "Sequelize is a Node.js ORM tool. In versions prior to 6.19.1 a SQL injection exploit exists related to replacements. Parameters which are passed through replacements are not properly escaped which can lead to arbitrary SQL injection depending on the specific queries in use. The issue has been fixed in Sequelize 6.19.1. Users are advised to upgrade. Users unable to upgrade should not use the `replacements` and the `where` option in the same query.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2023-25813",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 10.0
+            }
+          },
+          "PublishedDate": "2023-02-22T18:14:44.579Z",
+          "LastModifiedDate": "2025-03-10T21:07:11.770Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "osv",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2015-1369",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "2.0.0",
+          "Status": "fixed",
+          "Severity": "UNKNOWN",
+          "Title": "SQL injection vulnerability in Sequelize before 2",
+          "Description": "SQL injection vulnerability in Sequelize before 2.0.0-rc7 for Node.js allows remote attackers to execute arbitrary SQL commands via the order parameter.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2015-1369",
+          "CweIDs": [],
+          "PublishedDate": "2015-01-27T17:00:00.000Z",
+          "LastModifiedDate": "2024-08-06T04:40:18.703Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2026-30951",
+          "PkgName": "sequelize",
+          "InstalledVersion": "<2.0",
+          "FixedVersion": "6.37.8",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Sequelize is a Node",
+          "Description": "Sequelize is a Node.js ORM tool. Prior to 6.37.8, there is SQL injection via unescaped cast type in JSON/JSONB where clause processing. The _traverseJSON() function splits JSON path keys on :: to extract a cast type, which is interpolated raw into CAST(... AS <type>) SQL. An attacker who controls JSON object keys can inject arbitrary SQL and exfiltrate data from any table. This vulnerability is fixed in 6.37.8.",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2026-30951",
+          "CweIDs": [
+            "CWE-89"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          },
+          "PublishedDate": "2026-03-10T20:22:46.150Z",
+          "LastModifiedDate": "2026-03-11T14:40:34.034Z",
+          "X-Tier": "INFERRED",
+          "X-MatchSource": "cpe",
+          "X-Inference": {
+            "InferredVersion": "<2.0",
+            "Confidence": "high",
+            "Reasoning": "The package name 'sequelize' suggests the code is written for an older version of Sequelize, as newer versions typically have different API patterns and features."
+          }
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "canvas-confetti@unknown",
+          "Name": "canvas-confetti",
+          "Version": "unknown"
+        },
+        {
+          "ID": "i18n@unknown",
+          "Name": "i18n",
+          "Version": "unknown"
+        },
+        {
+          "ID": "karma-jasmine-html-reporter@unknown",
+          "Name": "karma-jasmine-html-reporter",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@ngx-translate/http-loader@unknown",
+          "Name": "@ngx-translate/http-loader",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sinon-chai@unknown",
+          "Name": "sinon-chai",
+          "Version": "unknown"
+        },
+        {
+          "ID": "check-dependencies@unknown",
+          "Name": "check-dependencies",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/core@unknown",
+          "Name": "@angular/core",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/forms@unknown",
+          "Name": "@angular/forms",
+          "Version": "unknown"
+        },
+        {
+          "ID": "js-yaml@unknown",
+          "Name": "js-yaml",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/flex-layout@unknown",
+          "Name": "@angular/flex-layout",
+          "Version": "unknown"
+        },
+        {
+          "ID": "config@unknown",
+          "Name": "config",
+          "Version": "unknown"
+        },
+        {
+          "ID": "juicy-chat-bot@unknown",
+          "Name": "juicy-chat-bot",
+          "Version": "unknown"
+        },
+        {
+          "ID": "morgan@unknown",
+          "Name": "morgan",
+          "Version": "unknown"
+        },
+        {
+          "ID": "marsdb@unknown",
+          "Name": "marsdb",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/router@unknown",
+          "Name": "@angular/router",
+          "Version": "unknown"
+        },
+        {
+          "ID": "winston@unknown",
+          "Name": "winston",
+          "Version": "unknown"
+        },
+        {
+          "ID": "fs-extra@unknown",
+          "Name": "fs-extra",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jsonwebtoken@unknown",
+          "Name": "jsonwebtoken",
+          "Version": "unknown"
+        },
+        {
+          "ID": "clarinet@unknown",
+          "Name": "clarinet",
+          "Version": "unknown"
+        },
+        {
+          "ID": "lodash@unknown",
+          "Name": "lodash",
+          "Version": "unknown"
+        },
+        {
+          "ID": "hashids@unknown",
+          "Name": "hashids",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/material@unknown",
+          "Name": "@angular/material",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-highlightjs@unknown",
+          "Name": "ngx-highlightjs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "portscanner@unknown",
+          "Name": "portscanner",
+          "Version": "unknown"
+        },
+        {
+          "ID": "html-entities@unknown",
+          "Name": "html-entities",
+          "Version": "unknown"
+        },
+        {
+          "ID": "models@unknown",
+          "Name": "models",
+          "Version": "unknown"
+        },
+        {
+          "ID": "yaml-schema-validator@unknown",
+          "Name": "yaml-schema-validator",
+          "Version": "unknown"
+        },
+        {
+          "ID": "finale-rest@unknown",
+          "Name": "finale-rest",
+          "Version": "unknown"
+        },
+        {
+          "ID": "download@unknown",
+          "Name": "download",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sinon@unknown",
+          "Name": "sinon",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ng-simple-slideshow@unknown",
+          "Name": "ng-simple-slideshow",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@fortawesome/fontawesome-svg-core@unknown",
+          "Name": "@fortawesome/fontawesome-svg-core",
+          "Version": "unknown"
+        },
+        {
+          "ID": "colors@unknown",
+          "Name": "colors",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-rate-limit@unknown",
+          "Name": "express-rate-limit",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@ngx-translate/core@unknown",
+          "Name": "@ngx-translate/core",
+          "Version": "unknown"
+        },
+        {
+          "ID": "graceful-fs@unknown",
+          "Name": "graceful-fs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular-devkit/build-angular@unknown",
+          "Name": "@angular-devkit/build-angular",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-clipboard@unknown",
+          "Name": "ngx-clipboard",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@fortawesome/free-regular-svg-icons@unknown",
+          "Name": "@fortawesome/free-regular-svg-icons",
+          "Version": "unknown"
+        },
+        {
+          "ID": "otplib@unknown",
+          "Name": "otplib",
+          "Version": "unknown"
+        },
+        {
+          "ID": "chai-as-promised@unknown",
+          "Name": "chai-as-promised",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sanitize-filename@unknown",
+          "Name": "sanitize-filename",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-ipfilter@unknown",
+          "Name": "express-ipfilter",
+          "Version": "unknown"
+        },
+        {
+          "ID": "serve-index@unknown",
+          "Name": "serve-index",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sanitize-html@unknown",
+          "Name": "sanitize-html",
+          "Version": "unknown"
+        },
+        {
+          "ID": "swagger-ui-express@unknown",
+          "Name": "swagger-ui-express",
+          "Version": "unknown"
+        },
+        {
+          "ID": "snarkdown@unknown",
+          "Name": "snarkdown",
+          "Version": "unknown"
+        },
+        {
+          "ID": "socket.io-client@unknown",
+          "Name": "socket.io-client",
+          "Version": "unknown"
+        },
+        {
+          "ID": "frisby@unknown",
+          "Name": "frisby",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-robots-txt@unknown",
+          "Name": "express-robots-txt",
+          "Version": "unknown"
+        },
+        {
+          "ID": "on-finished@unknown",
+          "Name": "on-finished",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/platform-browser@unknown",
+          "Name": "@angular/platform-browser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "file-saver@unknown",
+          "Name": "file-saver",
+          "Version": "unknown"
+        },
+        {
+          "ID": "rxjs@unknown",
+          "Name": "rxjs",
+          "Version": "unknown"
+        },
+        {
+          "ID": "anuglar2-qrcode@unknown",
+          "Name": "anuglar2-qrcode",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/cdk@unknown",
+          "Name": "@angular/cdk",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-security.txt@unknown",
+          "Name": "express-security.txt",
+          "Version": "unknown"
+        },
+        {
+          "ID": "helmet@unknown",
+          "Name": "helmet",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jssha@unknown",
+          "Name": "jssha",
+          "Version": "unknown"
+        },
+        {
+          "ID": "diff@unknown",
+          "Name": "diff",
+          "Version": "unknown"
+        },
+        {
+          "ID": "svg-captcha@unknown",
+          "Name": "svg-captcha",
+          "Version": "unknown"
+        },
+        {
+          "ID": "request@unknown",
+          "Name": "request",
+          "Version": "unknown"
+        },
+        {
+          "ID": "compression@unknown",
+          "Name": "compression",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express@unknown",
+          "Name": "express",
+          "Version": "unknown"
+        },
+        {
+          "ID": "errorhandler@unknown",
+          "Name": "errorhandler",
+          "Version": "unknown"
+        },
+        {
+          "ID": "glob@unknown",
+          "Name": "glob",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-spinner@unknown",
+          "Name": "ngx-spinner",
+          "Version": "unknown"
+        },
+        {
+          "ID": "is-gitpod@unknown",
+          "Name": "is-gitpod",
+          "Version": "unknown"
+        },
+        {
+          "ID": "karma-chrome-launcher@unknown",
+          "Name": "karma-chrome-launcher",
+          "Version": "unknown"
+        },
+        {
+          "ID": "replace@unknown",
+          "Name": "replace",
+          "Version": "unknown"
+        },
+        {
+          "ID": "express-jwt@unknown",
+          "Name": "express-jwt",
+          "Version": "unknown"
+        },
+        {
+          "ID": "body-parser@unknown",
+          "Name": "body-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "karma-jasmine@unknown",
+          "Name": "karma-jasmine",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ng2-file-upload@unknown",
+          "Name": "ng2-file-upload",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ng-mat-search-bar@unknown",
+          "Name": "ng-mat-search-bar",
+          "Version": "unknown"
+        },
+        {
+          "ID": "fuzzball@unknown",
+          "Name": "fuzzball",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular-material-extensions/password-strength@unknown",
+          "Name": "@angular-material-extensions/password-strength",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-cookie@unknown",
+          "Name": "ngx-cookie",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jwt-decode@unknown",
+          "Name": "jwt-decode",
+          "Version": "unknown"
+        },
+        {
+          "ID": "exif@unknown",
+          "Name": "exif",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pug@unknown",
+          "Name": "pug",
+          "Version": "unknown"
+        },
+        {
+          "ID": "prom-client@unknown",
+          "Name": "prom-client",
+          "Version": "unknown"
+        },
+        {
+          "ID": "file-stream-rotator@unknown",
+          "Name": "file-stream-rotator",
+          "Version": "unknown"
+        },
+        {
+          "ID": "semver@unknown",
+          "Name": "semver",
+          "Version": "unknown"
+        },
+        {
+          "ID": "socket.io@unknown",
+          "Name": "socket.io",
+          "Version": "unknown"
+        },
+        {
+          "ID": "feature-policy@unknown",
+          "Name": "feature-policy",
+          "Version": "unknown"
+        },
+        {
+          "ID": "node-fetch@unknown",
+          "Name": "node-fetch",
+          "Version": "unknown"
+        },
+        {
+          "ID": "ngx-text-diff@unknown",
+          "Name": "ngx-text-diff",
+          "Version": "unknown"
+        },
+        {
+          "ID": "karma-coverage@unknown",
+          "Name": "karma-coverage",
+          "Version": "unknown"
+        },
+        {
+          "ID": "pdfkit@unknown",
+          "Name": "pdfkit",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/platform-browser-dynamic@unknown",
+          "Name": "@angular/platform-browser-dynamic",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@fortawesome/free-brands-svg-icons@unknown",
+          "Name": "@fortawesome/free-brands-svg-icons",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@angular/common@unknown",
+          "Name": "@angular/common",
+          "Version": "unknown"
+        },
+        {
+          "ID": "jws@unknown",
+          "Name": "jws",
+          "Version": "unknown"
+        },
+        {
+          "ID": "src@unknown",
+          "Name": "src",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cookie-parser@unknown",
+          "Name": "cookie-parser",
+          "Version": "unknown"
+        },
+        {
+          "ID": "@fortawesome/free-solid-svg-icons@unknown",
+          "Name": "@fortawesome/free-solid-svg-icons",
+          "Version": "unknown"
+        },
+        {
+          "ID": "chai@unknown",
+          "Name": "chai",
+          "Version": "unknown"
+        },
+        {
+          "ID": "cors@unknown",
+          "Name": "cors",
+          "Version": "unknown"
+        },
+        {
+          "ID": "file-type@unknown",
+          "Name": "file-type",
+          "Version": "unknown"
+        },
+        {
+          "ID": "multer@unknown",
+          "Name": "multer",
+          "Version": "unknown"
+        },
+        {
+          "ID": "z85@unknown",
+          "Name": "z85",
+          "Version": "unknown"
+        },
+        {
+          "ID": "unzipper@unknown",
+          "Name": "unzipper",
+          "Version": "unknown"
+        },
+        {
+          "ID": "libxmljs2@unknown",
+          "Name": "libxmljs2",
+          "Version": "unknown"
+        },
+        {
+          "ID": "notevil@unknown",
+          "Name": "notevil",
+          "Version": "unknown"
+        },
+        {
+          "ID": "data@unknown",
+          "Name": "data",
+          "Version": "unknown"
+        },
+        {
+          "ID": "sequelize@unknown",
+          "Name": "sequelize",
+          "Version": "unknown"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 0,
+    "Tier2Inferred": 63,
+    "Tier3Unversioned": 90,
+    "BySeverity": {
+      "CRITICAL": 9,
+      "HIGH": 22,
+      "MEDIUM": 18,
+      "LOW": 1,
+      "UNKNOWN": 13
+    },
+    "ManualReview": [
+      {
+        "PkgName": "canvas-confetti",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package `canvas-confetti` was updated to version 2.0 in 2019, and the code snippet shows usage of features introduced in that version such as `resize: true`. The pattern of using `timeout` with a promise-based callback suggests compatibility with versions up to at least 3.x."
+      },
+      {
+        "PkgName": "karma-jasmine-html-reporter",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package version is explicitly listed as `require('karma-jasmine-html-reporter')`, indicating it's used in a specific minor version range."
+      },
+      {
+        "PkgName": "@ngx-translate/http-loader",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package is imported in the frontend module, indicating it is used at runtime and likely updated for new features or bug fixes."
+      },
+      {
+        "PkgName": "sinon-chai",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'sinon-chai' suggests it is a version-specific dependency, and the code snippets show usage of specific methods like `chai.use(sinonChai)` which are not present in versions <2.0."
+      },
+      {
+        "PkgName": "check-dependencies",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'check-dependencies' suggests it is a specific version of the `check-dependencies` library that has been used in this code snippet."
+      },
+      {
+        "PkgName": "@angular/forms",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package import and usage are consistent with the Angular Forms library version <2.0, as indicated by the specific imports like `ReactiveFormsModule` and `TranslateModule`. The code snippet also shows a minor change in the import order for `MatFormFieldModule`, which is common practice when updating versions."
+      },
+      {
+        "PkgName": "@angular/flex-layout",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package is imported in the frontend module, indicating it's used for Angular applications but not specifically versioned."
+      },
+      {
+        "PkgName": "config",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package `config` is imported in multiple places, including the server.ts file where it's used extensively. The code snippet from test/cypress/plugins/index.ts shows that version <2.0 of `config` is being used."
+      },
+      {
+        "PkgName": "juicy-chat-bot",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of `Bot`, which is a class introduced in version 2.0 of `juicy-chat-bot`. The method `train` and other related methods are also present, indicating that this version range is consistent with the package's API."
+      },
+      {
+        "PkgName": "morgan",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2019-5413",
+          "package_name": "morgan",
+          "severity": "CRITICAL",
+          "cvss_score": 9.8,
+          "description": "Code Injection in morgan"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of `morgan`, which suggests it is likely using an older version due to its removal in newer versions."
+      },
+      {
+        "PkgName": "marsdb",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "GHSA-5mrr-rgp6-x4gr",
+          "package_name": "marsdb",
+          "severity": "UNKNOWN",
+          "cvss_score": 0.0,
+          "description": "Command Injection in marsdb"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The import statement `import MarsDB = require('marsdb')` suggests the use of a version of `marsdb` that is either less than 2.0 (due to the `=`) or greater than or equal to 3.0."
+      },
+      {
+        "PkgName": "@angular/router",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the use of specific Angular Router features like `RouterTestingModule`, `HttpClientTestingModule`, and `Router`. These are part of the core Angular Router package, which is typically versioned in a major release cycle."
+      },
+      {
+        "PkgName": "winston",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The import statement uses the 'import * as winston' syntax, which was introduced in Winston version 2.0."
+      },
+      {
+        "PkgName": "fs-extra",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet uses the `glob` function, which was introduced in version 3 of `fs-extra`. The glob pattern is also present in versions 3 and later."
+      },
+      {
+        "PkgName": "clarinet",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'clarinet' suggests it is a versioned library, and the code snippet shows usage of `packageJson.dependencies` which indicates compatibility with versions prior to 3.0."
+      },
+      {
+        "PkgName": "hashids",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package `hashids/cjs` is imported and used in the provided snippets, indicating it is being utilized in a specific version range."
+      },
+      {
+        "PkgName": "@angular/material",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name and the specific import statements indicate that the code is using an older version of Angular Material (<2.0). The exact version range cannot be determined from the provided snippets."
+      },
+      {
+        "PkgName": "ngx-highlightjs",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package is imported in the frontend module, and there are specific imports like `NgxTextDiffModule` which suggests a version less than 3."
+      },
+      {
+        "PkgName": "portscanner",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet exercises the `checkIfPortIsAvailable` function, which checks if a port is available on the local machine. This function uses the `portscanner` package to perform this check. The version range `<2.0` indicates that the specific API call used in this snippet is consistent with an older version of the `portscanner` package."
+      },
+      {
+        "PkgName": "html-entities",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'html-entities' and the version range '<2.0' are present in all snippets, indicating consistent use of an older version."
+      },
+      {
+        "PkgName": "models",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the use of 'express-jwt' and 'jsonwebtoken', which are not present in versions <2.0."
+      },
+      {
+        "PkgName": "yaml-schema-validator",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'yaml-schema-validator' suggests a version less than 3, as the latest version is typically denoted by an underscore followed by digits."
+      },
+      {
+        "PkgName": "finale-rest",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'finale-rest' suggests it is a version of the Finale REST API, which typically includes specific features and methods that are not present in earlier versions."
+      },
+      {
+        "PkgName": "download",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'download' is imported in the snippets, indicating it is used consistently across major versions."
+      },
+      {
+        "PkgName": "sinon",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package import statement shows the use of an older version (<2.0) that has specific methods and patterns."
+      },
+      {
+        "PkgName": "ng-simple-slideshow",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'ng-simple-slideshow' suggests a version less than 2.0, as the latest stable release is 2.14.0."
+      },
+      {
+        "PkgName": "@fortawesome/fontawesome-svg-core",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package uses the `library.add()` method, which was introduced in version 2.0 of FontAwesome."
+      },
+      {
+        "PkgName": "express-rate-limit",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2026-30827",
+          "package_name": "express-rate-limit",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "express-rate-limit: IPv4-mapped IPv6 addresses bypass per-client rate limiting on servers with dual-stack network"
+        },
+        "WhyNoVersion": "The package requires the 'express-ipfilter' module, which was introduced in version 3.0 of Express."
+      },
+      {
+        "PkgName": "@ngx-translate/core",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package import and usage are consistent with the version range <2.0, as evidenced by the `TranslateModule` being imported from an older version."
+      },
+      {
+        "PkgName": "graceful-fs",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package import statement `import fs from 'graceful-fs'` is specific to versions prior to 2.0, as the `graceful-fs` package was updated in version 2.0."
+      },
+      {
+        "PkgName": "@angular-devkit/build-angular",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "MAL-2025-6901",
+          "package_name": "@angular-devkit/build-angular",
+          "severity": "UNKNOWN",
+          "cvss_score": 0.0,
+          "description": "Malicious code in @angular_devkit/build_angular (npm)"
+        },
+        "WhyNoVersion": "The provided snippet does not contain any specific API calls, signatures, or patterns that are version-discriminating."
+      },
+      {
+        "PkgName": "ngx-clipboard",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'ngx-clipboard' and the specific import statements indicate that the code is using an older version of the package, likely before it was updated to a more recent major version."
+      },
+      {
+        "PkgName": "@fortawesome/free-regular-svg-icons",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package version range `<2.0` is inferred from the import statement `import { faComments } from '@fortawesome/free-regular-svg-icons'`, which suggests a version less than 2.0."
+      },
+      {
+        "PkgName": "otplib",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'otplib' was introduced in version 1.0, and the provided snippets show usage that is consistent with this earlier version."
+      },
+      {
+        "PkgName": "chai-as-promised",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package version is not explicitly mentioned, but the use of `expect` and `void expect`, which are features introduced in Chai v3."
+      },
+      {
+        "PkgName": "sanitize-filename",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package uses the 'sanitize-filename' import, which suggests it's likely version <2.0."
+      },
+      {
+        "PkgName": "express-ipfilter",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package uses specific methods like `require('express-ipfilter').IpFilter` and `require('./routes/fileUpload')`, which are not present in earlier versions of the package."
+      },
+      {
+        "PkgName": "serve-index",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2015-8856",
+          "package_name": "serve-index",
+          "severity": "MEDIUM",
+          "cvss_score": 6.1,
+          "description": "Cross-Site Scripting in serve-index"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package uses specific methods like `express-security.txt`, `express-rate-limit`, and `prom-client` which are not present in the latest versions of serve-index."
+      },
+      {
+        "PkgName": "swagger-ui-express",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package uses specific methods like `require('express-rate-limit')` and `require('prom-client')`, which are not present in earlier versions of the package."
+      },
+      {
+        "PkgName": "snarkdown",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "SLM returned malformed JSON."
+      },
+      {
+        "PkgName": "socket.io-client",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the use of `require('socket.io-client')`, which indicates it is using an older version of `socket.io-client` that does not support newer features or changes in behavior."
+      },
+      {
+        "PkgName": "frisby",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package `frisby` has a version range of <2.0, indicating that the code is consistent with an older version."
+      },
+      {
+        "PkgName": "express-robots-txt",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "SLM returned malformed JSON."
+      },
+      {
+        "PkgName": "on-finished",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'on-finished' suggests it is part of a specific version range, likely earlier versions where the API was more stable and less prone to breaking changes."
+      },
+      {
+        "PkgName": "@angular/platform-browser",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package import statements and the specific version range `<2.0` indicate that the code is consistent with an older version of `@angular/platform-browser`, likely before it was updated to a more recent major version."
+      },
+      {
+        "PkgName": "file-saver",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the import statement for 'file-saver', which suggests it is using an older version of the package."
+      },
+      {
+        "PkgName": "rxjs",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the use of RxJS imports and components, but does not contain specific version-discriminating API calls or patterns that would indicate a particular version range."
+      },
+      {
+        "PkgName": "anuglar2-qrcode",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'anuglar2-qrcode' suggests it was likely used in Angular 2.x versions, where the specific version range is not explicitly stated but can be inferred from the code snippets."
+      },
+      {
+        "PkgName": "@angular/cdk",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the use of Angular-specific features like `@cdk/overlay`, `@cdk/collections`, and `@cdk/collections`. These are part of the Angular CDK, which is not available in versions prior to 2.0."
+      },
+      {
+        "PkgName": "express-security.txt",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package uses specific methods like `require('express-robots-txt')` and `require('js-yaml')`, which are not present in earlier versions of the package."
+      },
+      {
+        "PkgName": "helmet",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package version range is inferred based on the presence of specific methods and features that are commonly updated in major versions."
+      },
+      {
+        "PkgName": "jssha",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package `jssha` was introduced in version 1.0, and the provided code snippet is from version 2.0 or later."
+      },
+      {
+        "PkgName": "svg-captcha",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'svg-captcha' suggests it is an older version, as newer versions typically have more specific API calls and features."
+      },
+      {
+        "PkgName": "request",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 2,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2023-28155",
+          "package_name": "request",
+          "severity": "MEDIUM",
+          "cvss_score": 6.1,
+          "description": "Server-Side Request Forgery in Request"
+        },
+        "WhyNoVersion": "SLM returned malformed JSON."
+      },
+      {
+        "PkgName": "compression",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package is imported using the 'require' function, which suggests it is being used in a specific version range."
+      },
+      {
+        "PkgName": "express",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 6,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2014-6393",
+          "package_name": "express",
+          "severity": "MEDIUM",
+          "cvss_score": 6.1,
+          "description": "No Charset in Content-Type Header in express"
+        },
+        "WhyNoVersion": "SLM returned malformed JSON."
+      },
+      {
+        "PkgName": "errorhandler",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'errorhandler' suggests it was introduced in Node.js version 2.x, and the code snippet shows usage of features that were added in later versions."
+      },
+      {
+        "PkgName": "glob",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2025-64756",
+          "package_name": "glob",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "glob CLI: Command injection via -c/--cmd executes matches with shell:true"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The glob function is imported using the 'require' syntax, which indicates it is being used in a version range of 2.x or newer."
+      },
+      {
+        "PkgName": "ngx-spinner",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'ngx-spinner' and the import statements for components like `ScoreBoardComponent` indicate that this code is consistent with an older version of the `ngx-spinner` package, likely before version 2.0."
+      },
+      {
+        "PkgName": "is-gitpod",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'is-gitpod' suggests it is a versioned library, and the code snippet shows usage of `packageJson.dependencies` which indicates compatibility with versions prior to 3.0."
+      },
+      {
+        "PkgName": "karma-chrome-launcher",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package uses `require('karma-chrome-launcher')`, which is a specific import pattern that suggests the code is consistent with versions of Karma-Chrome Launcher that include this particular module."
+      },
+      {
+        "PkgName": "replace",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'replace' is imported and used in the snippets, indicating it is being utilized at a specific version range."
+      },
+      {
+        "PkgName": "body-parser",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 2,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2024-45590",
+          "package_name": "body-parser",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "body-parser vulnerable to denial of service when url encoding is enabled"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package is used in a variety of routes and middleware, including `express`, `http`, `cors`, `security.txt`, `express-security.txt`, `express-robots-txt`, `js-yaml`, `swagger-ui-express`, `prom-client`, `ipfilter`, `express-rate-limit`, `express-ipfilter`, `yaml`, `express-rate-limit`, and `express`. The presence of multiple versions suggests a range rather than a specific version."
+      },
+      {
+        "PkgName": "karma-jasmine",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of 'require' for importing modules, which is a common pattern in versions 2.x and 3.x of Karma."
+      },
+      {
+        "PkgName": "ng2-file-upload",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "MAL-2025-47196",
+          "package_name": "ng2-file-upload",
+          "severity": "UNKNOWN",
+          "cvss_score": 0.0,
+          "description": "Malicious code in ng2-file-upload (npm)"
+        },
+        "WhyNoVersion": "The code snippet shows the use of specific version-specific imports and methods, such as `FileUploader` from 'ng2-file-upload', which is a known limitation in earlier versions (<2.0). The presence of these specific API calls indicates that the code is consistent with an older version of the package."
+      },
+      {
+        "PkgName": "ng-mat-search-bar",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'ng-mat-search-bar' and the specific import statements for it are consistent with a version range of <2.0."
+      },
+      {
+        "PkgName": "fuzzball",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "SLM returned malformed JSON."
+      },
+      {
+        "PkgName": "@angular-material-extensions/password-strength",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package version is not explicitly mentioned in the provided snippets, and there are no specific API calls or patterns that indicate a particular major version."
+      },
+      {
+        "PkgName": "ngx-cookie",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'ngx-cookie' suggests it is an older version, as newer versions typically have more specific version numbers."
+      },
+      {
+        "PkgName": "jwt-decode",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'jwt-decode' suggests the code is using an older version of the library, as newer versions typically have more specific API calls and features."
+      },
+      {
+        "PkgName": "exif",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2009-1501",
+          "package_name": "exif",
+          "severity": "UNKNOWN",
+          "cvss_score": 0.0,
+          "description": "Cross-site scripting (XSS) vulnerability in the Exif module 5.x-1.x before 5.x-1.2 and 6.x-1.x-dev before April 13, 2009, a module for Drupal, allows remote attackers to inject arbitrary web script or HTML via EXIF tags in an image."
+        },
+        "WhyNoVersion": "The package `exif` was introduced in version 1.0, and the provided code snippet is consistent with this version."
+      },
+      {
+        "PkgName": "prom-client",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package uses specific methods like `require('express-ipfilter').IpFilter`, which are not present in the latest version (3.x). The code also shows usage of older features and patterns that align with earlier versions."
+      },
+      {
+        "PkgName": "file-stream-rotator",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'file-stream-rotator' suggests it is an older version, as newer versions typically have more specific API calls and features."
+      },
+      {
+        "PkgName": "feature-policy",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'feature-policy' was introduced in version 1.0, and the provided snippets do not show any evidence of using a specific version range or API calls that would indicate a later version."
+      },
+      {
+        "PkgName": "node-fetch",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 3,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2022-0235",
+          "package_name": "node-fetch",
+          "severity": "HIGH",
+          "cvss_score": 8.8,
+          "description": "node-fetch forwards secure headers to untrusted sites"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet exercises the `fetch` function, which is a part of Node.js's built-in HTTP client module. The version range `<2.0 or >=3,<4` indicates that this code is consistent with versions where `node-fetch` was either replaced by or integrated into Node.js."
+      },
+      {
+        "PkgName": "ngx-text-diff",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package name 'ngx-text-diff' and the import statements suggest that the code is using an older version of the package, as newer versions typically have more specific API calls and changes."
+      },
+      {
+        "PkgName": "karma-coverage",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package name 'karma-coverage' suggests it is a specific version of Karma, which typically has minor updates and changes between versions. The code snippet shows the use of `require('karma-coverage')`, indicating that this version or later was used."
+      },
+      {
+        "PkgName": "@angular/platform-browser-dynamic",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of `platformBrowserDynamic()` and `enableProdMode()`, which are specific to Angular versions 2.x and later, as well as versions 3.x and earlier."
+      },
+      {
+        "PkgName": "@fortawesome/free-brands-svg-icons",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package version range `<2.0` is inferred from the import statement `import { faGithub } from '@fortawesome/free-brands-svg-icons'`, which suggests a version less than 2.0."
+      },
+      {
+        "PkgName": "src",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The code snippet shows the use of specific Angular modules and services that are not present in versions prior to 2.0, such as `MatTooltipModule`, `MatIconModule`, `MatSlideToggleModule`, and `HttpClientTestingModule`. These features indicate a version range of <2.0."
+      },
+      {
+        "PkgName": "cookie-parser",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package is used in a server setup, which typically requires version-specific configurations and features."
+      },
+      {
+        "PkgName": "@fortawesome/free-solid-svg-icons",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package imports and uses the `faCheck` icon from version 1.x, which is consistent with a range of versions up to but not including 2.0."
+      },
+      {
+        "PkgName": "chai",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package `chai` is imported and used in the snippets, indicating it is being utilized consistently across versions."
+      },
+      {
+        "PkgName": "cors",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The package `cors` is imported and used in the server.ts file, which suggests it is being utilized in a specific version range of Node.js."
+      },
+      {
+        "PkgName": "file-type",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 3,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2022-36313",
+          "package_name": "file-type",
+          "severity": "HIGH",
+          "cvss_score": 7.5,
+          "description": "file-type vulnerable to Infinite Loop via malformed MKV file"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet uses the `await fileType.fromBuffer(buffer)` method, which was introduced in version 2.0 of the `file-type` package."
+      },
+      {
+        "PkgName": "z85",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'z85' is imported and used in the context of a security library, which suggests it is likely part of an older version that does not support newer features or changes."
+      },
+      {
+        "PkgName": "unzipper",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 1,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2018-1002203",
+          "package_name": "unzipper",
+          "severity": "MEDIUM",
+          "cvss_score": 5.5,
+          "description": "Arbitrary File Write via Archive Extraction in unzipper"
+        },
+        "WhyNoVersion": "The package `unzipper` was introduced in version 1.0, and the provided code snippet is using an older version (likely <2.0) of this package."
+      },
+      {
+        "PkgName": "libxmljs2",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 2,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2024-34394",
+          "package_name": "libxmljs2",
+          "severity": "HIGH",
+          "cvss_score": 8.1,
+          "description": "libxmljs2 vulnerable to type confusion when parsing specially crafted XML"
+        },
+        "WhyNoVersion": "(SLM emitted hedged multi-range answer \u2014 rejected; routing to Tier 3) The code snippet shows the use of `utils.endsWith`, which is a method added in version 3.0, and `challengeUtils.solveIf` with an argument that suggests it might be used for solving challenges, indicating potential changes or additions around this time."
+      },
+      {
+        "PkgName": "notevil",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 3,
+        "HighestSeverityExample": {
+          "cve_id": "CVE-2021-23771",
+          "package_name": "notevil",
+          "severity": "MEDIUM",
+          "cvss_score": 6.5,
+          "description": "Sandbox escape in notevil and argencoders-notevil"
+        },
+        "WhyNoVersion": "The package `notevil` was updated to version 2.0 in 2019, and the code snippet shows usage of features introduced in this version."
+      },
+      {
+        "PkgName": "data",
+        "Ecosystem": "javascript",
+        "HistoricalCveCount": 0,
+        "HighestSeverityExample": null,
+        "WhyNoVersion": "The package 'data' is imported in the snippets, indicating it was used before version 2.0."
+      }
+    ]
+  },
+  "X-HostPackage": {
+    "Name": "juice-shop",
+    "Version": "15.0.0",
+    "Findings": []
+  }
+}

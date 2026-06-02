@@ -1,0 +1,63 @@
+{
+  "SchemaVersion": 2,
+  "CreatedAt": "2026-06-02T20:55:30.228638+00:00",
+  "ArtifactName": "/Users/naman/Desktop/internship athrv cloud/athrv/benchmark/fixtures/js_json5_1_0_0",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "package.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2022-46175",
+          "PkgName": "json5",
+          "InstalledVersion": "1.0.0",
+          "FixedVersion": "2.2.2",
+          "Status": "fixed",
+          "Severity": "HIGH",
+          "Title": "Prototype Pollution in JSON5 via Parse Method",
+          "Description": "JSON5 is an extension to the popular JSON file format that aims to be easier to write and maintain by hand (e.g. for config files). The `parse` method of the JSON5 library before and including versions 1.0.1 and 2.2.1 does not restrict parsing of keys named `__proto__`, allowing specially crafted strings to pollute the prototype of the resulting object. This vulnerability pollutes the prototype of the object returned by `JSON5.parse` and not the global Object prototype, which is the commonly und",
+          "PrimaryURL": "https://nvd.nist.gov/vuln/detail/CVE-2022-46175",
+          "CweIDs": [
+            "CWE-1321"
+          ],
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.1
+            }
+          },
+          "PublishedDate": "2022-12-24T00:00:00.000Z",
+          "LastModifiedDate": "2024-08-03T14:24:03.459Z",
+          "X-Tier": "CONFIRMED",
+          "X-MatchSource": "osv"
+        }
+      ],
+      "Packages": [
+        {
+          "ID": "json5@1.0.0",
+          "Name": "json5",
+          "Version": "1.0.0"
+        }
+      ]
+    }
+  ],
+  "X-TierClassification": {
+    "Tier1Confirmed": 1,
+    "Tier2Inferred": 0,
+    "Tier3Unversioned": 0,
+    "BySeverity": {
+      "CRITICAL": 0,
+      "HIGH": 1,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "UNKNOWN": 0
+    },
+    "ManualReview": []
+  },
+  "X-HostPackage": {
+    "Name": "js_json5_1_0_0",
+    "Version": "1.0.0",
+    "Findings": []
+  }
+}
